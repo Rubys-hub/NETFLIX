@@ -9,9 +9,9 @@
       "pcLoginUrl": "https://netflix.com/?nftoken=Bgj8vOvcAxLCASArAJhV8eW8YhonAY0kWJqt3YEg7jIiod6r7eoCgdBpRZ2LbZkeEBNujePJxveZcCQ9X61c%2Fv8J28w%2Fb3nnfbWISBeo%2Bt4xuw07wzE2cuHTJD3X1IRcCus7H5bw2iPrpW6Nz5XaCqQisH%2FPZmjUpWSWkUJYK6YxgBEvPtDUxsrExWbZ5%2FDwEpFUSOAZo1A3qD5tdPfE%2F63CnxZW9mHdndm5wFgW6jku9aUlPdBy0foi3lKv7smfagQ9QuawMZbahGU8GAYiDgoMV7yCjHGJrMkZztwS",
       "phoneLoginUrl": "https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCASArAJhV8eW8YhonAY0kWJqt3YEg7jIiod6r7eoCgdBpRZ2LbZkeEBNujePJxveZcCQ9X61c%2Fv8J28w%2Fb3nnfbWISBeo%2Bt4xuw07wzE2cuHTJD3X1IRcCus7H5bw2iPrpW6Nz5XaCqQisH%2FPZmjUpWSWkUJYK6YxgBEvPtDUxsrExWbZ5%2FDwEpFUSOAZo1A3qD5tdPfE%2F63CnxZW9mHdndm5wFgW6jku9aUlPdBy0foi3lKv7smfagQ9QuawMZbahGU8GAYiDgoMV7yCjHGJrMkZztwS",
       "cookie": "ct%3DBgjHlOvcAxKxA-P35pBhUjURUSLi2yvemXAPHafDvd3hm9QYStLykvnuMi33flqORdT9ppoYmVQ7GY_-Bvtm8Qk11-INOivxRiLTxbBhO-vUOqBtA1cX_tGkDJvw2qAfe3f_rpwiKhwCN4yRUyI_vgorAmLN7xfaES4_o9XJFCr9Ct2l5DzfB7Lm_3ygXZoCWjIG9dxH1e_yrAhWqoffl-Fqfn8ZQrBIKXqp3eves5z8BXrnevvDLQ47AQm2PstVpKnO9Kdv6WeWAK70q12UU_5jGO59jhB1y7ZOHZz4J6rK3TN-sd99P67ZeKqbCBmE39MTgF7FqfKdoxHkcmJ5Si08WWlKkeD4FqC6PdQXSErxzZJWNJK_A-EjmjmFX77WCOLR_iUfVnj2K_CJpIPBvnbKG2-C7ct_O6YygoPRQWQEisMGWUqoy_gAD4CYbCpSt0z0eZfiCTptC1K9QR4b1OauoTmTQNFJMTQcNFKgJb5H4dcKFjEULU7ORZczXmggBGuMmOSaym-Mgf8SQq4PFsQnkzZDAQKjr1cO-bhV1zFuGNUyWW30schDtqw0H-nxgZ47J0yyZlAmdJsYBiIOCgwSoCG5L2mx38yQIYo.%26ch%3DAQEAEAABABQwyC_e9DwwKVM7U4fSLEk7ZsaN-EttJwQ.%26v%3D3%26pg%3DG7CODZ2JEJDNPLLFRUICJ4B6YQ;SecureNetflixId=v%3D3%26mac%3DAQEAEQABABRzzgHvME7gameEYmRE_8cgmYaNLkUa02w.%26dt%3D1781551221664;nfvdid=BQFmAAEBEGnQvezfr5kX0cWiNoSjI_NgqJQC3qU4BmBHzh-GbZQlmVVbSqRUEIjTckjxO724_732CbeBecEQixUKQrYKL7TCI3k6a14SjcLGT6GBzbuikvGgIbXkJfQ55i7IOifZ3W6QMoa3e9GupMTlZn6GSvK6",
-      "status": "available",
-      "assignedTo": null,
-      "assignedAt": null,
+      "status": "used",
+      "assignedTo": "8994898952",
+      "assignedAt": "2026-08-11T06:22:39.065Z",
       "id": "acc_000001"
     },
     {
@@ -23,9 +23,9 @@
       "pcLoginUrl": "https://netflix.com/?nftoken=Bgj8vOvcAxLCAWDM3AjBUTMSkfWEY9QJv%2BS6Ndyfpze68iHWxQucAMphfqm9YHICfv%2Bx0FXLrMgpLss%2FlsICXj0s1hMnwhiK7caQhcyxVSup2PGuBpdKUyYokH%2FKk%2BKQ3V89JtAey0EqLOWcS5VrmwYwrL5iNy0QTrNYA1qX2stmRP7%2FYqmxkJpOwOTzd1tSPPBX2fYCqdOgB84BBd3QKVUnCmiWBRMZVMqyFwCZfapzSSOZQwLOzPrhAD9QIpxu3kkNXmks5XZWGyxDGAYiDgoM3cyd0Me7L6c5MhBo",
       "phoneLoginUrl": "https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAWDM3AjBUTMSkfWEY9QJv%2BS6Ndyfpze68iHWxQucAMphfqm9YHICfv%2Bx0FXLrMgpLss%2FlsICXj0s1hMnwhiK7caQhcyxVSup2PGuBpdKUyYokH%2FKk%2BKQ3V89JtAey0EqLOWcS5VrmwYwrL5iNy0QTrNYA1qX2stmRP7%2FYqmxkJpOwOTzd1tSPPBX2fYCqdOgB84BBd3QKVUnCmiWBRMZVMqyFwCZfapzSSOZQwLOzPrhAD9QIpxu3kkNXmks5XZWGyxDGAYiDgoM3cyd0Me7L6c5MhBo",
       "cookie": "ct%3DBgjHlOvcAxK1A1zD4b29VzN6iOEdyOe76Id9Z6b9jxrvKYFSa5Kg-eNI9ngTHjKtzw2cunL5TvErkfSOw8n4K2CR1YvyNIiVpMF0-URcWvJ1XX6k_whT-6mCBr5alscD86xeszFcgy34aeUGI-lQLGwK163aYFm-uI-1zzkffr2G0e0NMgJ05X7zruKUyHRYNPLTFPVCBbgEnamqSGYO6XvKgIdUx15PiVLBu1cEYusLFS3iXY7MxHng6Oime7UDYK7_H8k64y6LdlXLyIf0_XEnVnWSbNd-av0agmV7MCp47-J55ccfahLcysoaDwZoJzXFEqNEV0BZ4VQfMFFIL2WtsfHsL-PjRHYjz3hziUGqEmiQaOc1qWg4iCFKEXxcL9Vz4e_u6ezl_S3feYFIrLXtPUeTPRHc0UIwq8l4jp_lVel7LoWEsqDhjMCbGrnS03DYMjch7C0Vg1ZZ9Ac59yahVCTORrja8iKM2uxdaNS_mWltNoHoHxVDiBk95jqdbDuAucFhJHLQCfVy1p5m81IyfeFGql3a4jSmzQrrT9zxh71WuP3-6jTBi5YzQHpjmmhRvz0ynB4ntmIs1ZcnGAYiDgoMyeMgG759x9NUCAnJ%26ch%3DAQEAEAABABSWBZs3QuJDR5z4yZcvMa2pZVr88_KGty8.%26v%3D3%26pg%3DW4L6UEMFPZGBNMIC4IZRTTDPGY;SecureNetflixId=v%3D3%26mac%3DAQEAEQABABQd5jTuzGrtSBHIP8IfrrqsYv79ieCf5Xg.%26dt%3D1782416429648;nfvdid=BQFmAAEBEPtaBbpvQOPqeM9neL8dggtgHmEuDXl-iqjQBqpIRHMGB-_4pH5ziTo7p32vjm7o5JlUGseMsf24hL_VWHHQfMW2_5rU-a7qiCob3U5RtkRt-1WweZ0oYcdLRDCQkT4Ztaq3b3Obs4A_pso8HMrEuBMi",
-      "status": "available",
-      "assignedTo": null,
-      "assignedAt": null,
+      "status": "used",
+      "assignedTo": "8994898952",
+      "assignedAt": "2026-08-11T06:26:08.090Z",
       "id": "acc_000002"
     },
     {

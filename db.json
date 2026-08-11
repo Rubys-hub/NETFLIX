@@ -22,17 +22,17 @@
       "isOwner": true,
       "ownerChatId": "8596300961",
       "createdAt": "2026-06-22T16:13:31.425Z",
-      "lastSeenAt": "2026-08-11T03:23:01.436Z"
+      "lastSeenAt": "2026-08-11T06:22:00.165Z"
     },
     "8994898952": {
       "telegramId": "8994898952",
       "firstName": "Ʀ̸ƲƁ̷̺Y",
       "username": "sin_username",
-      "balance": 7,
+      "balance": 5,
       "isOwner": false,
       "ownerChatId": null,
       "createdAt": "2026-06-22T16:31:45.266Z",
-      "lastSeenAt": "2026-08-11T02:01:28.701Z"
+      "lastSeenAt": "2026-08-11T06:26:08.064Z"
     },
     "6416083906": {
       "telegramId": "6416083906",
@@ -494,6 +494,33 @@
       "accountId": "acc_000001",
       "mode": "owner_preview",
       "createdAt": "2026-08-11T02:00:04.435Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000001",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-11T06:14:36.121Z"
+    },
+    {
+      "telegramId": "8994898952",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000001",
+      "mode": "user",
+      "createdAt": "2026-08-11T06:22:39.103Z"
+    },
+    {
+      "telegramId": "8994898952",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000002",
+      "mode": "user",
+      "createdAt": "2026-08-11T06:26:08.125Z"
     }
   ],
   "activityLogs": [
