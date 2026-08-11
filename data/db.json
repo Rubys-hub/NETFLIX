@@ -1,0 +1,28 @@
+{
+  "users": {
+    "8994898952": {
+      "telegramId": "8994898952",
+      "firstName": "Gg",
+      "username": "sin_username",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "createdAt": "2026-06-22T16:03:54.773Z",
+      "lastSeenAt": "2026-06-22T16:05:13.946Z"
+    },
+    "8596300961": {
+      "telegramId": "8596300961",
+      "firstName": "Capitomaxito",
+      "username": "sin_username",
+      "balance": 0,
+      "isOwner": true,
+      "ownerChatId": "8596300961",
+      "createdAt": "2026-06-22T16:05:44.238Z",
+      "lastSeenAt": "2026-06-22T16:06:36.988Z"
+    }
+  },
+  "purchaseRequests": [],
+  "redeemRequests": [],
+  "grantLogs": [],
+  "deliveryLogs": []
+}

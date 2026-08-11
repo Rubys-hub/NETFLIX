@@ -1,0 +1,105 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           sophia
+📧  Email:          qgr69@hotmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   abril de 2016
+📅  Next Billing:   4 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    0926
+💳  Pay Method:     CC
+
+📞  Phone:          646 128 6245
+✅  Phone Verified: No
+
+👥  Profiles (1):  Raul
+🆔  User GUID:      73VZM24RO5DWLJ53AVAAFITYCU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAei6LAaloS6oudYJE3GOElAdU%2FtBi91nTh%2FgTv2e3wYwkSPQPg0AHDVNR0TYazfZS3BHvgb3GARyceBuUwhkN4gkxpBfuwzeoPp2viX1wdtozdTlmC%2F196SYadJYLNIWCBQVE612cFZABkzDwKQE2pLk9m2F9UaCh52Jg6JCxuZA30SEOmyEvUQx37g9b4PI5kCh%2BqG2Zu2Pz2qnq7vorLnlCSZ%2BcwPCxjqJOYgCO0O4Zc%2FgGSea78PHh8Y9woRbdagAGAYiDgoMZX3VpXH7QoV3fafW
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAei6LAaloS6oudYJE3GOElAdU%2FtBi91nTh%2FgTv2e3wYwkSPQPg0AHDVNR0TYazfZS3BHvgb3GARyceBuUwhkN4gkxpBfuwzeoPp2viX1wdtozdTlmC%2F196SYadJYLNIWCBQVE612cFZABkzDwKQE2pLk9m2F9UaCh52Jg6JCxuZA30SEOmyEvUQx37g9b4PI5kCh%2BqG2Zu2Pz2qnq7vorLnlCSZ%2BcwPCxjqJOYgCO0O4Zc%2FgGSea78PHh8Y9woRbdagAGAYiDgoMZX3VpXH7QoV3fafW
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           sophia
+📧  Email:          qgr69@hotmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   abril de 2016
+📅  Next Billing:   4 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    0926
+💳  Pay Method:     CC
+
+📞  Phone:          646 128 6245
+✅  Phone Verified: No
+
+👥  Profiles (1):  Raul
+🆔  User GUID:      73VZM24RO5DWLJ53AVAAFITYCU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAdUaurMV7J6LTVBydW0CSeahFCuUI3pthQi7OykkwyQeLk%2FsfFJX3GDekCQPHvj7Ori%2FVjArsJK6v190exAUVk%2Fa9BaZi6FDhK0JYaQaZ%2BlclgDUt5SktkFS7USIA1rluT6Aj7Moadf8bUdN7tptqMFY%2Fb0qZ%2BO2FvL4e0TOf1fbGVdcOz8ZYCjOWXnm4wZjW0TzDUs1O8RTHN0JOTz4BHQIxfcqxJiJQ25FN8qVpxPw32CRBgFmxdc4VC1Lgw%2Bq%2BhznGAYiDgoMiryqkUH1BXkyz2d%2F
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAdUaurMV7J6LTVBydW0CSeahFCuUI3pthQi7OykkwyQeLk%2FsfFJX3GDekCQPHvj7Ori%2FVjArsJK6v190exAUVk%2Fa9BaZi6FDhK0JYaQaZ%2BlclgDUt5SktkFS7USIA1rluT6Aj7Moadf8bUdN7tptqMFY%2Fb0qZ%2BO2FvL4e0TOf1fbGVdcOz8ZYCjOWXnm4wZjW0TzDUs1O8RTHN0JOTz4BHQIxfcqxJiJQ25FN8qVpxPw32CRBgFmxdc4VC1Lgw%2Bq%2BhznGAYiDgoMiryqkUH1BXkyz2d%2F
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : sophia
+#EMAIL          : qgr69@hotmail.com
+#PHONE          : +526461286245
+#EMAIL VERIFIED : Yes
+#CREATED        : abril de 2016
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : CC (0926)
+#EXPIRE         : 2026-08-04
+#DAYS LEFT      : 0 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Raul
+#CHECKED AT     : 2026-08-04 08:56:58
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1776409582	nfvdid	BQFmAAEBEEBq-4JT4SkoPlfZezy0JoNgGlDQ3D-HZOViyryWbbXy4LDInstjPPqzg_o2QUQCtCp1p4EdIzJKJ6WRO-dwC5YBexpGkFvmtpV-KQX3naIKSGwMt3CqU6kIUG6fRE5LnqNMi0a7MAn6NwYlvpHWRJvU
+.netflix.com	TRUE	/	TRUE	1789998113	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTQeNqrIFYsao-6wuWr7zUyFwEebpNxh34.%26dt%3D1758462113518
+.netflix.com	TRUE	/	TRUE	1789998113	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKDA-ykKFrNMXhdEqpEK3CmP-UxCPnAEpdmPP6Q-XbeRAeTFaeicEmNEsgBTC4QI1R64r1uXp7Z52WeCL7arWkdXacd2BBoCrSZRbxeqjzZxpL9jAv5KxFHlf6JJWTyQWmj-9vSFXymZIPllYaJE8BCejU40nLQ6ZCuyxdrV0DCBTaICEg1AFNzWbiSr-KsuNOMRrje7JFgCwoA9eEcB42rLiNeTg4HKo9s4RHOBlp68jliPLQnbRg4xl_c2_eayKhu4hHb_eLyDYLlqn2nUDKciGeHvi5iUSVTnMUCRqWMLjpJRTcNYoJ16LLx4CIodKIRDeD855kx8C-pmsQfVwd6GOBda-Yym_4AeaDmmDv0dYF4goRrUEMlFI1Rj1_Y31qmP9uvHt5g87JQiP2q-FBGxE_YJwJBORomF-lSU7VC2Yzrb7ItrZeZcrx5vSfUVRp4rZIgWCa-JrHz9erCS6xxr8UUBESWQLt2Zi8RqB8DrWxnoim7sug0GNKNhR2sW55sTl16VBgGIg4KDFWYNRb_CtxhpX6Wzg..%26pg%3D73VZM24RO5DWLJ53AVAAFITYCU%26ch%3DAQEAEAABABSX20vHZk2Es_DczWUcmZvC5I4Mf8m4fr4.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

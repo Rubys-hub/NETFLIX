@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           El José
+📧  Email:          valeria.rg.2235@outlook.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   mayo de 2021
+📅  Next Billing:   17 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    1368
+💳  Pay Method:     CC
+
+📞  Phone:          55 6121 9654
+✅  Phone Verified: No
+
+👥  Profiles (1):  Valeria
+🆔  User GUID:      YL7NRK4K4JEP7KOBKA7IJECJZM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAc3JDBoyYy6zHAx7u93IDhhBJPcS3rpwtDNmsGowf1KMXFBJvSE6ztDDAmelYqDP6R%2FlFn2k31HfHRrvUuQmTi2ANWCqKcrL9aprYdSq4Qf9kG8gHhev0QDzTPogOX%2ByO1Ezk3KIkonDAbSWdiAQUFVvCxDS2L0MDK4TT4k6%2FSfRIzFVcsAvsKG28Xmzxi1213qjq5i9waWB2jewdF6PUU33AbjKwEWPvrr8oUk4vRVU5nPGaadquM%2FTv9fIyCFEiz5fGAYiDgoMqMZyY8zalcjheCS8
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAc3JDBoyYy6zHAx7u93IDhhBJPcS3rpwtDNmsGowf1KMXFBJvSE6ztDDAmelYqDP6R%2FlFn2k31HfHRrvUuQmTi2ANWCqKcrL9aprYdSq4Qf9kG8gHhev0QDzTPogOX%2ByO1Ezk3KIkonDAbSWdiAQUFVvCxDS2L0MDK4TT4k6%2FSfRIzFVcsAvsKG28Xmzxi1213qjq5i9waWB2jewdF6PUU33AbjKwEWPvrr8oUk4vRVU5nPGaadquM%2FTv9fIyCFEiz5fGAYiDgoMqMZyY8zalcjheCS8
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           El José
+📧  Email:          valeria.rg.2235@outlook.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   mayo de 2021
+📅  Next Billing:   17 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    1368
+💳  Pay Method:     CC
+
+📞  Phone:          55 6121 9654
+✅  Phone Verified: No
+
+👥  Profiles (1):  Valeria
+🆔  User GUID:      YL7NRK4K4JEP7KOBKA7IJECJZM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAUPaLkhni3MG6VZWiHaOiI863VLoxloNrgzeLHjobkMrJR6oHEUg407ZrnE5%2FvewDVBbYUYuPzxG7n2GgKG009NvR%2FVvjrYZIMDN%2BVkvXu7dlouOmVNKkhXtdGuGrHVwKOGu7iY44785mZ0xUvFBJ0m2MLgJf1r8dbk2%2Fx1VKic2YH2bpNJXPBoZIImaR6hpsE6v%2BewGazD6vKqrQt2SGX6lInupDulf3oTdlo01QZ0pTaGMvd9DRXd%2Fz3OxzAYjprzSGAYiDgoMSfOT4VUCRZplKuNu
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAUPaLkhni3MG6VZWiHaOiI863VLoxloNrgzeLHjobkMrJR6oHEUg407ZrnE5%2FvewDVBbYUYuPzxG7n2GgKG009NvR%2FVvjrYZIMDN%2BVkvXu7dlouOmVNKkhXtdGuGrHVwKOGu7iY44785mZ0xUvFBJ0m2MLgJf1r8dbk2%2Fx1VKic2YH2bpNJXPBoZIImaR6hpsE6v%2BewGazD6vKqrQt2SGX6lInupDulf3oTdlo01QZ0pTaGMvd9DRXd%2Fz3OxzAYjprzSGAYiDgoMSfOT4VUCRZplKuNu
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : El José
+#EMAIL          : valeria.rg.2235@outlook.com
+#PHONE          : +525561219654
+#EMAIL VERIFIED : Yes
+#CREATED        : mayo de 2021
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : CC (1368)
+#EXPIRE         : 2026-08-17
+#DAYS LEFT      : 12 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Valeria
+#CHECKED AT     : 2026-08-04 08:56:55
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1783545041	nfvdid	BQFmAAEBEMJZmjPaRuUcR7Y9uEgUwwtg64D_p7TUYG5REIQnvkpYXG9lg5fyrr-Zn06tr-7HOlOMb2EADuULmQ53ZQYr3axD2iYWGIlxnP8FSWZR0KTJXah22yOSj9hL1g0bLW38VE0nndJW-gvbFTIVlbBGcyOk
+.netflix.com	TRUE	/	FALSE	1766236278	flwssn	7e2bc821-d1f8-48d6-ac69-80d99fa1418e
+.netflix.com	TRUE	/	TRUE	1797761493	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABS05LIs6ciOMLDzLYWgICkIxkqWHCO6qFM.%26dt%3D1766225493244
+.netflix.com	TRUE	/	TRUE	1797761493	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKJA5u49gH7WhuzcaR-1jedMX5B3m0KXycWJQubR4H93DY-DpNRSa0PTmZTcO3AOWBE34M6S3zk3GNH8M_GAtugOhVvMfNzVs36QzslLYFSoHB2YTYujb4ZxQfJGMv1sK64ohbrjJbZNJAr6DPzCfKtarNfozhxDdK4AA-l50yaDOM8zo8KqymkY_VT_03tvNDvEO2XeLz-rOTk5qDml79ESm-_xuBrro33phZfC2rOOV80Wxnk7mlatOc-MqjKRMG4TOj7WQZDdTfH-KlfW7-MZKX8u8WYy69vojq2Vb1KGfodzP4aDlsXhIhDBhnckXX_an9rJtMPGiEnbpEIICZCau8B3KwOEd7PY1cLU8blNebzILBUdA6AhNkh-ow5iY-QEfL8nliHk1TLoKooxOYEOqsUiJfZyMMSIVyWUxU0wL2lBz1uMvRF5CZAqSSUIul0ysPq4Eb7kMSUq7wsZUi48Jan0B1uIqYSdcGINQ70I8JGO_I2xdMbsYWULGOHBmKTkZKhR52WofFfgxgGIg4KDNAYu1W0WaDgwUvgVg..%26pg%3DYL7NRK4K4JEP7KOBKA7IJECJZM%26ch%3DAQEAEAABABR4EwBEAsVPuxU__H_uRMx840izo8d8mGI.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

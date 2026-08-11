@@ -1,0 +1,110 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Antonio
+📧  Email:          mussallam733@gmail.com
+🌍  Country:        Saudi Arabia (SA)
+
+📋  Plan:           Cao cấp
+💰  Price:          71 SAR
+📅  Member Since:   tháng 9 năm 2021
+📅  Next Billing:   15 Rabiʻ I, 1448 AH
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    6390
+💳  Pay Method:     CC
+
+📞  Phone:          050 020 9381
+✅  Phone Verified: No
+
+👥  Profiles (1):  Antonio
+🆔  User GUID:      2PAUGDG4WNBIHIDHCM7ZE2CXRQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAZ4hA3LXW7A7s2ZrN4S3DhrZ06xziRkrqkVP3s1z%2FSgW0IJ7eE78pg9emsecYA88CpF0beorBzZXW67RoUa9MWcd6VHfkdhpB5df9x1r9PirM62LI5Mu9lpsSyIngOCuH2%2FU5daoYKt1PcBEysqXSX7hPP1ZdF3BED2jAopOizchCoeAq0sNt470%2F6ZeDUbMIRRHC2%2BfEA4aYBHut0SmJtJo5Kq0VHjg%2Bn5rx0xojDVsacC4XEC4sfehSxFPCmiOJIlhGAYiDgoM2UrTI3zqruhW4%2FlW
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAZ4hA3LXW7A7s2ZrN4S3DhrZ06xziRkrqkVP3s1z%2FSgW0IJ7eE78pg9emsecYA88CpF0beorBzZXW67RoUa9MWcd6VHfkdhpB5df9x1r9PirM62LI5Mu9lpsSyIngOCuH2%2FU5daoYKt1PcBEysqXSX7hPP1ZdF3BED2jAopOizchCoeAq0sNt470%2F6ZeDUbMIRRHC2%2BfEA4aYBHut0SmJtJo5Kq0VHjg%2Bn5rx0xojDVsacC4XEC4sfehSxFPCmiOJIlhGAYiDgoM2UrTI3zqruhW4%2FlW
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Antonio
+📧  Email:          mussallam733@gmail.com
+🌍  Country:        Saudi Arabia (SA)
+
+📋  Plan:           Premium
+💰  Price:          SAR 71
+📅  Member Since:   September 2021
+📅  Next Billing:   August 28, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    6390
+💳  Pay Method:     CC
+
+📞  Phone:          050 020 9381
+✅  Phone Verified: No
+
+👥  Profiles (1):  Antonio
+🆔  User GUID:      2PAUGDG4WNBIHIDHCM7ZE2CXRQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCATABldDZdVo1wJGE%2BHiOMISs0o0zajmedsRDT3EPOh8k2Qn6DUgldY%2FYZGyNurctcQoDWf1gpVu8PYniW4B5h%2F%2FjHYvv6hcH9jWfprfOGLFtFRdb6cgYKJFvOdN7CQwtZ%2FoCSKkGonWk%2BkZklin%2Bw8uOBLigFzWxLfI4Qo9Vy5n3ps%2BLNTPGiuqSenm8%2Fs5MfDqXOG6r2u69%2FsZgiCYL0qigtiFcODdoNPChHPppoXnnwHAqj4GNG3%2Bpndky9YqZo21xGAYiDgoMSWhfy09gA8qJCcKz
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCATABldDZdVo1wJGE%2BHiOMISs0o0zajmedsRDT3EPOh8k2Qn6DUgldY%2FYZGyNurctcQoDWf1gpVu8PYniW4B5h%2F%2FjHYvv6hcH9jWfprfOGLFtFRdb6cgYKJFvOdN7CQwtZ%2FoCSKkGonWk%2BkZklin%2Bw8uOBLigFzWxLfI4Qo9Vy5n3ps%2BLNTPGiuqSenm8%2Fs5MfDqXOG6r2u69%2FsZgiCYL0qigtiFcODdoNPChHPppoXnnwHAqj4GNG3%2Bpndky9YqZo21xGAYiDgoMSWhfy09gA8qJCcKz
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Fernando
+#EMAIL          : mussallam733@gmail.com
+#PHONE          : +966500209381
+#EMAIL VERIFIED : Yes
+#CREATED        : September 2021
+#COUNTRY        : Saudi Arabia 🇸🇦
+#PLAN           : Premium | UHD | 4 Streams
+#PAYMENT METHOD : CC (6390)
+#EXPIRE         : 2026-08-06
+#DAYS LEFT      : 1 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Fernando
+#CHECKED AT     : 2026-08-04 08:50:13
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1798236481	nfvdid	BQFmAAEBEFulLQoxtWHDq2MacjL1Fq1gUvemeFfCo4FcWh_FwWxMZqQQgt-1D17MOakiV9iukDK5SFr-AWLRpYkie3jb3DnYQoHMPkwlycJWJuaWVZxIh1ij1attUF2ncrjhIBgtG_KYaJdHTEnU30-0z_4XDjn8
+.netflix.com	TRUE	/	TRUE	1810659887	NetflixId	ct%3DBgjHlOvcAxK0A4JqLs7X4L0kBYzVPJ_FaVvhHFuKk7GPuyfbHQ88pOBOUp287WivU1cAj6sTeWSikI0KrauUWLDi9FpKIJGWvBHLaBns3eJbK0Kp4V-wQyo_s3J51L8kg7cpXCo8IsAvdEzhKmRPOvXgwAW0KCS_94mnb5bqjFyn-ZBvju465IiO8fNHV2R93mLgnFM4YcWnS1ocYwY933g0bjeZZsaxdLXFEauOpE_SdPU87sIGj9WPx6aOdZUMk2GzNAt4VScQ4H7509mjbLx9pQ6bTNtRFydxx6U9RtYTdi8-mUqPPzozIQJ4tzjpTaIeC7T1-whM1s7c79HfqwdjQWjBjbudZiDkLCaN_Xgox7TwevcrPoJiSjSKMdq6FIdN0c28puo8YdqG1G5IQD83vXOrGMcTb-U_DwbiN-VJb2xA2C6r07DqavXtLVKSOAUsz_EV88927z4xjL5umMfCNuxUc06TzAH1jyGygfkFS1vpn3UfC1AYp6Ae6cBo36nDkwsQCNjEhYQ4fnfIJWOX30mSpwODwtAdDJenfYPLe1qBqAF5_1HJrpWu6hSnjs-hIzQbTCYkYniOIOQYBiIOCgy9zHwITFfPHAIxs5c.%26ch%3DAQEAEAABABQumM2NJ_rkSXkZ4YmIVtalniBvqwF1lrg.%26v%3D3%26pg%3D2PAUGDG4WNBIHIDHCM7ZE2CXRQ
+.netflix.com	TRUE	/	FALSE	1810659889	OptanonConsent	isGpcEnabled=0&datestamp=Mon+May+18+2026+20%3A04%3A49+GMT%2B0300+(%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%8A%D8%AA+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A+%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A)&version=202604.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=1d25e747-de1a-4695-98cb-8ea884a7d842&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&prevHadToken=0&isDntEnabled=0
+.netflix.com	TRUE	/	TRUE	1810659887	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSS6XYV7-4mY4PAOm1ofDS0pcvrt17_xS8.%26dt%3D1779123887555
+.netflix.com	TRUE	/	FALSE	1786899888	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1786899888	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1786899888	nkufi-bold-4-loaded	true
+.netflix.com	TRUE	/	FALSE	1786899888	nkufi-normal-4-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

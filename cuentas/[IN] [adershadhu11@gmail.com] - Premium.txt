@@ -1,0 +1,110 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           1
+📧  Email:          adershadhu11@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Premium
+💰  Price:          INR 649
+📅  Member Since:   Oktober 2025
+📅  Next Billing:   12 Agustus 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    7575
+💳  Pay Method:     CC
+
+📞  Phone:          799403639
+✅  Phone Verified: No
+
+👥  Profiles (1):  1
+🆔  User GUID:      Z4NSOHHFDZFLPKTXRWNQSA6OCU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCASZwkSUcMd5b%2B9EPmgDOFbQBMoZq%2BnIJ7UQygpqCVbC9LG6nwWZa5YHmIwzgOKSxHICNIRsO7btkEYFxOEeXU%2BDI2pyKQ2KgWD1y5iedEriUbG4%2FBNlRX2kN8rSqcwaBYiseKNCLhoiUKtIDjoD08f2mtJ6Dcf6%2FA05aFxb3Q2dxQ36ZJLYUbg5m%2BC%2FBJDnRZ0WmK6%2BUW5iA8SaTkyo0kFdkkSbuniiFCFAwdCItxhTrJPz4h3CJ%2BWYxBo9e4osMgSp8GAYiDgoMNklPoWp31zyygIH1
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCASZwkSUcMd5b%2B9EPmgDOFbQBMoZq%2BnIJ7UQygpqCVbC9LG6nwWZa5YHmIwzgOKSxHICNIRsO7btkEYFxOEeXU%2BDI2pyKQ2KgWD1y5iedEriUbG4%2FBNlRX2kN8rSqcwaBYiseKNCLhoiUKtIDjoD08f2mtJ6Dcf6%2FA05aFxb3Q2dxQ36ZJLYUbg5m%2BC%2FBJDnRZ0WmK6%2BUW5iA8SaTkyo0kFdkkSbuniiFCFAwdCItxhTrJPz4h3CJ%2BWYxBo9e4osMgSp8GAYiDgoMNklPoWp31zyygIH1
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           1
+📧  Email:          adershadhu11@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Premium
+💰  Price:          INR 649
+📅  Member Since:   Oktober 2025
+📅  Next Billing:   12 Agustus 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    7575
+💳  Pay Method:     CC
+
+📞  Phone:          799403639
+✅  Phone Verified: No
+
+👥  Profiles (1):  1
+🆔  User GUID:      Z4NSOHHFDZFLPKTXRWNQSA6OCU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAbGP5ZbxeklSfcNj%2Fac3Kk3QCWc9p%2BIhnTSgaIFjGHQp0sW4oVOIr3A3bIMnqsD6WmmkUZuesA%2FQW9i9zk14x9VOeK2RXuio6HqTnqDZ5Tnjqss2nQPovD%2FjylEuaKxZclxo26Slr4hW7EhwcWJniUpzdBgvIru24C5RPH1dI1HTzN4BNq30YltMnbn8nt4dG7l4zfa3H3cY5iSsYi7cELndIvdTrbu6zQUlYM7hWs1QXUMqE%2B6ylIU7eh4iyHt3L%2BbcGAYiDgoMISqbvGdJRmCz%2F1IB
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAbGP5ZbxeklSfcNj%2Fac3Kk3QCWc9p%2BIhnTSgaIFjGHQp0sW4oVOIr3A3bIMnqsD6WmmkUZuesA%2FQW9i9zk14x9VOeK2RXuio6HqTnqDZ5Tnjqss2nQPovD%2FjylEuaKxZclxo26Slr4hW7EhwcWJniUpzdBgvIru24C5RPH1dI1HTzN4BNq30YltMnbn8nt4dG7l4zfa3H3cY5iSsYi7cELndIvdTrbu6zQUlYM7hWs1QXUMqE%2B6ylIU7eh4iyHt3L%2BbcGAYiDgoMISqbvGdJRmCz%2F1IB
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001 SOFTWARE
+#VERSION: V2.0.5
+#TELEGRAM: https://t.me/hydrax001
+#═════════════════════════════════
+#USERNAME       : Dwieng
+#EMAIL          : adershadhu11@gmail.com
+#PHONE          : +91799403639
+#EMAIL VERIFIED : Yes
+#CREATED        : October 2025
+#COUNTRY        : India 🇮🇳
+#PLAN           : Premium | UHD | 4 Streams
+#PAYMENT METHOD : CC (7575)
+#EXPIRE         : 2026-08-12
+#DAYS LEFT      : 5 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Dwieng
+#CHECKED AT     : 2026-08-06 21:19:12
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1792501046	nfvdid	BQFmAAEBELaeyuvU94NlM-YRNc0M16tg7-GzbyMo4FE_nUoaBaucl4YcsTrRMNsP86zficeA0FucybUJWkY2pzm-tgcLACLMp13sZHLsl13tpspI4LuZWWGHEf6m9c3JTUVxaYhjxuxUaqI3nS4FtlYJswP-rODr
+.netflix.com	TRUE	/	TRUE	1816084052	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKgA4vCS4oMLXONLik228F5Xt4QDChQiNSE7mG2MCDoprg1ztbFjuN_NQ2IBlK7ZINoj2zFSW0Oky44eSc2fSU0QLsq5EQYKUGXl0d98ygVuzOoTifFWdU7x5Nbi1MDBIMitGsrxnojt854BVlgnLsvQK3s357jtpPq-A_fVrxDl72WejFijuMasTc0pcSvWjAXIOLUykS89iwrnhDo7SfyTYohZoILlQBrZNevRHKZkOJvATRtA46T5axJQqIqFUxtGIqtEY5Mt_27PFNeglWlcnjKfX40wHL43cMiNrAWoGHGrhtUGxPZAKWEkMQKRp9I25307JSuEFSQe-xO7n0nTikB90DbJ-e6KVEcvmSJvpG3KrnkknffoHQiD8kRCsaBMwXZXUx_0RwKPN2umen7m7sAU1yv2wbNqwRmFOarzk-lsrkUzbWkc1fadyCNJLiiL5WLQ9pAQPqQAMg7iIk9GExm8zDuunChE_p64ppuLicxYHHFy0Ky5AE4BF4tVNU9cbIbRtERe7LFvxlHlAtLhtetUlKls1hZNAzsi3ZS2hn9GAYiDgoMhZPeHNfI-dlmKHxP%26pg%3DZ4NSOHHFDZFLPKTXRWNQSA6OCU%26ch%3DAQEAEAABABRu8BZZQ-xPOikEIJOR2z6eDZE0vQjzClc.
+.netflix.com	TRUE	/	TRUE	1816084052	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABS3Q7sS1-ldtcQRyNtTagdP-_db4uGnVG4.%26dt%3D1784548051456
+.netflix.com	TRUE	/	FALSE	1816090044	OptanonConsent	isGpcEnabled=0&datestamp=Mon+Jul+20+2026+18%3A57%3A24+GMT%2B0530+(India+Standard+Time)&version=202604.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=0c984e38-1d1f-4b12-a6af-0db5d07e0fd8&interactionCount=0&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&prevHadToken=0&isDntEnabled=0
+.netflix.com	TRUE	/	FALSE	1792330044	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1792330044	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1792330044	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

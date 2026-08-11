@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Nfk
+📧  Email:          mahoulida@hotmail.fr
+🌍  Country:        France (FR)
+
+📋  Plan:           Standard avec pub
+💰  Price:          N/A
+📅  Member Since:   juillet 2025
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     ORANGE_V2_BILLED
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Nfk
+🆔  User GUID:      MGZCVSLXKBA4FOLD7HRXLZIUWQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAUa96tfT5WqygBX8%2B40kuod0UPHsXf7n5Vc4glnxvcfQqzAQsgYxGpdmZmPsK16qbci85X0v%2FfDgXCfVwOse9lORjtHVMRw4A%2B8UlvA7V5CuEH1N4caSwA0v8gU9of6GWLIJyBfJGqcC9DPP1if9OKUlf68fBfQgF%2FtgMZkwQSVy%2BVoxVmQqf3YGFxwRmrcTfejlA93L%2BhbupLwYKQChYojO3KrmWiCwBwVO0Bv6hkiEVHUBEmWu%2F6857fBpEhj7rEmyGAYiDgoMy%2FsEVS8HoPGEys2s
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAUa96tfT5WqygBX8%2B40kuod0UPHsXf7n5Vc4glnxvcfQqzAQsgYxGpdmZmPsK16qbci85X0v%2FfDgXCfVwOse9lORjtHVMRw4A%2B8UlvA7V5CuEH1N4caSwA0v8gU9of6GWLIJyBfJGqcC9DPP1if9OKUlf68fBfQgF%2FtgMZkwQSVy%2BVoxVmQqf3YGFxwRmrcTfejlA93L%2BhbupLwYKQChYojO3KrmWiCwBwVO0Bv6hkiEVHUBEmWu%2F6857fBpEhj7rEmyGAYiDgoMy%2FsEVS8HoPGEys2s
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Nfk
+📧  Email:          mahoulida@hotmail.fr
+🌍  Country:        France (FR)
+
+📋  Plan:           Standard avec pub
+💰  Price:          N/A
+📅  Member Since:   juillet 2025
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     ORANGE_V2_BILLED
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Nfk
+🆔  User GUID:      MGZCVSLXKBA4FOLD7HRXLZIUWQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAZ1%2BZJ5h1Yorrn1XPUSE%2Fgvj05sl7YCtgJ2T%2FECkwyB3HCSBIfpsa2jCLuAkYFOUlknTGjbNqtx7AW5MZIZ9oGTahtzC%2ByWkHL8mE6Xp0u9PzDKHPTHf07nkPramLKScCcj1s6ZjF%2FxQ1p5y12fMM0voo6tQ%2FqJ8N0QDKDXSambFplk2%2FcD3f2clQLIZPk%2BiOKWFzJkwfKo9KJ2boR2Dg0ON66MY0jr3TRZIB332PKcsrGAZdVK266RvDHgNzBnKK9QHGAYiDgoMIgj6koDIKIER7ufN
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAZ1%2BZJ5h1Yorrn1XPUSE%2Fgvj05sl7YCtgJ2T%2FECkwyB3HCSBIfpsa2jCLuAkYFOUlknTGjbNqtx7AW5MZIZ9oGTahtzC%2ByWkHL8mE6Xp0u9PzDKHPTHf07nkPramLKScCcj1s6ZjF%2FxQ1p5y12fMM0voo6tQ%2FqJ8N0QDKDXSambFplk2%2FcD3f2clQLIZPk%2BiOKWFzJkwfKo9KJ2boR2Dg0ON66MY0jr3TRZIB332PKcsrGAZdVK266RvDHgNzBnKK9QHGAYiDgoMIgj6koDIKIER7ufN
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Nfk
+#EMAIL          : mahoulida@hotmail.fr
+#PHONE          : N/A
+#EMAIL VERIFIED : Yes
+#CREATED        : juillet 2025
+#COUNTRY        : France 🇫🇷
+#PLAN           : Standard avec pub | HD | 2 Streams
+#PAYMENT METHOD : ORANGE_V2_BILLED
+#EXPIRE         : 2027-04-10
+#DAYS LEFT      : 249 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Nfk
+#CHECKED AT     : 2026-08-04 09:09:54
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1790966577	nfvdid	BQFmAAEBEPGe9xX4dC5ghqZMJ4aYX79gCly6pJjBd5W_HQtSGySCmHhE0mZKo09JjgPN5qWjEM7TM4zmFuL7UADdnWnArK29h97JlcoRnQeIdogMnUK9beJRMlaMpRHxco7_Ayxm-mYVSIGz_fSkBJxBYdgd_TzA
+.netflix.com	TRUE	/	TRUE	1807381312	NetflixId	ct%3DBgjHlOvcAxKIBJzrCKKWnigtdm5Ke8EPenJC8w63-v0LGHiq0tUC8y8s3JYkyw3cacSIkB-I4pA1lDYrdsUfeuUdnJejMtYZwtnqcWqfAq7UmlROqAiEoiNH1ffWtZjdSZjasNImpLDT-NrbbwlTb34TAbfDae2bNfI6EE1ueCM047_9enyssRiq4qrRbw0_r2WaPsagoNiBPVJrlvERUK4BCrHYTrNaJsQ5mgQuMADSinH4MR2cA1RBDkVoOTZOlPwTCcJEjrRz_mpYjErDRI_zMJmGPCyS3wp2S-zTmwro09Yj4O_wcylCNxeE8TvZ-43GGxyclKiteyC1HoxRPlD7QA9KYDAaMOuKCxx1vFu1yKapXd7PJ448h9LrzGI4tF05eBZMsKL0ATch6BfOGluIJdy9MskjIknrltyRdn3DJf0h4-YifQMCC6Y_ghbMyEAeLsnse4qOhm_CaZuuI_H-mWPiC4lrZ0oyhtLTZvv79xMolRHVpKIRKdXEw5SIjlh1cW_gRHDMo6yfJi1hEGJ7wHjOulysmWl7D7cebFhCyjdbxpvaxvRFndC7r8FM6RB3F1ahI_UpGlfYp3dw1yTrdyboJwevR5FQUxxWhu7Po1JBKhg6FF8cOFyO3xl3_5kGjg52aBhOrd9FO-F7HSM1LWxybCY_WVYr-ZbrOj3L-rjGhHoyglOa5185uzMbutAYBiIOCgyrl1xHJKK7uhqY8K8.%26ch%3DAQEAEAABABSk0FRktJvTZiVUitmjHD6HEuY9hPCWGbk.%26v%3D3%26pg%3DMGZCVSLXKBA4FOLD7HRXLZIUWQ
+.netflix.com	TRUE	/	FALSE	1807381315	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Apr+10+2026+20%3A21%3A55+GMT%2B0200+(heure+d%E2%80%99%C3%A9t%C3%A9+d%E2%80%99Europe+centrale)&version=202602.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=19cacba3-3ed6-457b-8173-c6d001aad36d&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&intType=1&geolocation=FR%3BIDF&prevHadToken=0
+.netflix.com	TRUE	/	TRUE	1807381312	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTSNXzUaTJeGxdO2VnU41EF0ixLQFGgnms.%26dt%3D1775845312961
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

@@ -1,0 +1,105 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Jonathan
+📧  Email:          jonagare@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   junio de 2023
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          55 7396 7832
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jonathan
+🆔  User GUID:      ZXAGULXAGFD23KV4DJFV3WDY4Q
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAQ79MlxyMTu5fozp3eBV1rOO2KjJv92a8gfqJxDaDq4%2FOT0pIXYItGJ3qYy4Hw2xg2TwEqjcbPt4zAMEmz5DH9gK7fAA1mKJtP4NnNDOEC8boWPzAsv1KzTNyZ%2Bomkoei9NGZuDtpoTK0OxgNxtbegPMCT1My0xJ9rTlC6WSLw9kUN4d01zupO0oPowC%2Bh02uVAXR7pAkgGzSuEClKZcEDW%2BAkpUNsWRY8LR%2FvKmmwNX8iocQ%2BsRyahH8SuQxTKqww5PGAYiDgoMtaMNj%2F%2Fj9f7z5LKf
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAQ79MlxyMTu5fozp3eBV1rOO2KjJv92a8gfqJxDaDq4%2FOT0pIXYItGJ3qYy4Hw2xg2TwEqjcbPt4zAMEmz5DH9gK7fAA1mKJtP4NnNDOEC8boWPzAsv1KzTNyZ%2Bomkoei9NGZuDtpoTK0OxgNxtbegPMCT1My0xJ9rTlC6WSLw9kUN4d01zupO0oPowC%2Bh02uVAXR7pAkgGzSuEClKZcEDW%2BAkpUNsWRY8LR%2FvKmmwNX8iocQ%2BsRyahH8SuQxTKqww5PGAYiDgoMtaMNj%2F%2Fj9f7z5LKf
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Jonathan
+📧  Email:          jonagare@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   junio de 2023
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          55 7396 7832
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jonathan
+🆔  User GUID:      ZXAGULXAGFD23KV4DJFV3WDY4Q
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCASSIIo%2By25QOlEkFRsRorxVByoOufPVKtKjzpmLB0JysMKUnE8fsEja8C6y4tp%2BvBocaaUfbL8BZkzo16fBKXz7Ej1MV1lHunYeLPYtRZG6LUPYmYLaJHM1GU3aXQZOCOxDeW92LVcYH7Ya7auK4Yz1XsarrPajjgi874AFcjYX9jM2161vtnUA3vnYyCSAlRGm3F4T6gk%2FPmtBH2ZHIhYYT5hKhSJkcy6VbHAFOCUAOSxqq8LBwIsMxY529WEZzNOYIGAYiDgoMfNPmPBsXN5dyGd6s
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCASSIIo%2By25QOlEkFRsRorxVByoOufPVKtKjzpmLB0JysMKUnE8fsEja8C6y4tp%2BvBocaaUfbL8BZkzo16fBKXz7Ej1MV1lHunYeLPYtRZG6LUPYmYLaJHM1GU3aXQZOCOxDeW92LVcYH7Ya7auK4Yz1XsarrPajjgi874AFcjYX9jM2161vtnUA3vnYyCSAlRGm3F4T6gk%2FPmtBH2ZHIhYYT5hKhSJkcy6VbHAFOCUAOSxqq8LBwIsMxY529WEZzNOYIGAYiDgoMfNPmPBsXN5dyGd6s
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Jonathan
+#EMAIL          : jonagare@gmail.com
+#PHONE          : +525573967832
+#EMAIL VERIFIED : Yes
+#CREATED        : junio de 2023
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : TELMEX_BILLED
+#EXPIRE         : 2026-09-06
+#DAYS LEFT      : 33 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Jonathan
+#CHECKED AT     : 2026-08-04 08:56:47
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1771140726	nfvdid	BQFmAAEBECrqvaflkl7ZNWkfAZBLp9VgneTCWsRPntmFU_wHuamnU42zGTuxwGC8jwBuOGNWz2xx8YgX1el6C5bUDred2zTU6ePKBZjzipxK3FjWJyMSBoSgFn_ch8ki7YxC1gwzu_B5S18RuX-5_5PROE6xefXV
+.netflix.com	TRUE	/	TRUE	1788721351	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSQYq11dOGs5LdqrfaqcC8DYstIGFsyGHA.%26dt%3D1757185352280
+.netflix.com	TRUE	/	TRUE	1788721351	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKDA62zO2-917NmswA_w5nt4d99TEZedzdy3XQBHceIMWbM9vjBJQIgvOWpUjNeU7OkKjl8VZqM3qbtOgoNPdD_wsd_ly7DXwTC6lLVQ2ZKWeDH1XW0eqlI5wCssexH-TDcHpxel5GuNceO7YMNndFbox8lyXK88ap_aLFu3EkworiLgDr-5pted4iZP4LFFChIXPKjag6btTrRM6jdc5fK2U4qbwGSydoUGG2QDzKGkSMSdaTGiRVJy-Aqxx-tMu68DWttwtwV6fiVq0RUCeqCIWPFh0p3RUT6YNd00Us5j3JJHLrUuYmtdlCASx_GUHs_emca5nXC5EQu1V5fWJlyn--8cDpAul5y1UgUTRX9_xJP_pkzsX1iCduL60DOqgid82ff-M8qny55_VXDeJ2wcsboEZJzKrwhLbIJoslmU_X_Zbi7x63YS8Wez1Tlrf6TImZvOlcJfEDhnB8QjQFLwH1cpmOp5lEwz8Je8x95GPqOBj2rLln2jtljNO5tcyG3if9J0RgGIg4KDBLtkRAHnAKKGu5zKw..%26pg%3DZXAGULXAGFD23KV4DJFV3WDY4Q%26ch%3DAQEAEAABABR8GcSxW4phf1jMj-fywPMrze1AfN2DUsI.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

@@ -1,0 +1,108 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           は
+📧  Email:          naechan0114@gmail.com
+🌍  Country:        Japan (JP)
+
+📋  Plan:           プレミアム
+💰  Price:          ￥2,290
+📅  Member Since:   2023年7月
+📅  Next Billing:   2026年8月25日
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     KDDIJP
+🔢  Card Last 4:    7252
+💳  Pay Method:     DCB
+
+📞  Phone:          070-2000-7252
+✅  Phone Verified: No
+
+👥  Profiles (1):  は
+🆔  User GUID:      ZHNXCV7TMZBWPFWTRRAWJ5QLVE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAQ74N83zzzF%2BkXQXmI%2BKsT1MbUPQ%2BCtvjiTm%2FAghZfZJiOff4HHcHgURfoyfUMo4In%2FC0Z5%2FJmy5%2FpVnat5E7et1WYXWp%2FltvKrnnbOs0EltY6%2BVcXd6NjEuEOi7eAgnHBqzD%2FHd%2Fr2qm5ybk0cCQjza4bcUSgxFpbEQn%2Bsf4eMoJLE5mf16QQN7k0TxHydqWkXgXZRjVbcvct6cy8JqOQQWhOsM90dh5JH0c9mU3jeKy1o9nHAIdigzOSOPYZqoBZ%2FCGAYiDgoMaUgp8x6M3Iz3meqD
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAQ74N83zzzF%2BkXQXmI%2BKsT1MbUPQ%2BCtvjiTm%2FAghZfZJiOff4HHcHgURfoyfUMo4In%2FC0Z5%2FJmy5%2FpVnat5E7et1WYXWp%2FltvKrnnbOs0EltY6%2BVcXd6NjEuEOi7eAgnHBqzD%2FHd%2Fr2qm5ybk0cCQjza4bcUSgxFpbEQn%2Bsf4eMoJLE5mf16QQN7k0TxHydqWkXgXZRjVbcvct6cy8JqOQQWhOsM90dh5JH0c9mU3jeKy1o9nHAIdigzOSOPYZqoBZ%2FCGAYiDgoMaUgp8x6M3Iz3meqD
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           は
+📧  Email:          naechan0114@gmail.com
+🌍  Country:        Japan (JP)
+
+📋  Plan:           プレミアム
+💰  Price:          ￥2,290
+📅  Member Since:   2023年7月
+📅  Next Billing:   2026年8月25日
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     KDDIJP
+🔢  Card Last 4:    7252
+💳  Pay Method:     DCB
+
+📞  Phone:          070-2000-7252
+✅  Phone Verified: No
+
+👥  Profiles (1):  は
+🆔  User GUID:      ZHNXCV7TMZBWPFWTRRAWJ5QLVE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAc1PNdPIJESTcs3olUHDbva7Keh0KOxFse8W03B0yI3mJUfFJI3F7ldX3XPaJsfW5yHNPMG4hZNr9obrm%2B5U5l1h7uXwqDhNmYCVbybconcWcT9XOk3dHcy4uBSb%2FifKQXnPh8s%2FnWRwYgBlXvlR4XzSd850CxsUy9WEmvSqTfK92xKG3afdQCl%2BasWYqs9XGSfZd0YTRJ%2F2yhIYFkmJISgUBgSkDw8LbZl2pE7dTA6u%2F1TlhcwRJJOU018ub%2B62oJk9GAYiDgoML00Sf2zKr9Rg1pLm
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAc1PNdPIJESTcs3olUHDbva7Keh0KOxFse8W03B0yI3mJUfFJI3F7ldX3XPaJsfW5yHNPMG4hZNr9obrm%2B5U5l1h7uXwqDhNmYCVbybconcWcT9XOk3dHcy4uBSb%2FifKQXnPh8s%2FnWRwYgBlXvlR4XzSd850CxsUy9WEmvSqTfK92xKG3afdQCl%2BasWYqs9XGSfZd0YTRJ%2F2yhIYFkmJISgUBgSkDw8LbZl2pE7dTA6u%2F1TlhcwRJJOU018ub%2B62oJk9GAYiDgoML00Sf2zKr9Rg1pLm
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : は
+#EMAIL          : naechan0114@gmail.com
+#PHONE          : +817020007252
+#EMAIL VERIFIED : Yes
+#CREATED        : 2023年7月
+#COUNTRY        : Japan 🇯🇵
+#PLAN           : プレミアム | UHD | 4 Streams
+#PAYMENT METHOD : DCB
+#EXPIRE         : 2026-08-25
+#DAYS LEFT      : 20 Days
+#EXTRA MEMBER   : No
+#PROFILES       : は
+#CHECKED AT     : 2026-08-04 08:56:18
+#==================================================
+
+.netflix.com	TRUE	/	TRUE	1808450010	NetflixId	v%3D3%26ct%3DBgjHlOvcAxL0AvXVsngYYDcgLYSHWAVzLkg9EBmEgpaghVoml2nftDzB2GUIEUMLAUcXN0uL8cKXpIFiWD8g6vIaLnItk5OzrOq7twDx6ikLcDVwYffPnsXYGtpH4gAibFqtk_iyYkj6UDQ4gKsa0YNPD66KIhEDDTRNZKLGI31MSLes5m-l1jQmsaj61CSGYdtjzcoAQ4SuG9Y5nkQV0cJ3vr8M3tpN8Saz7R0ChQO6AeNBpkqkPgXnvsuhVmXf3dOckRCb_LEmumGFqkXI1YhBa_YYNjQyL77GfcI68cPWAhKgngdatOJDVLfe-QS8VJMzW6TrIw6h5x78hFbBkaMZG48H-hTSYIbK-x0Gps9Br8Ejxtqx71SZ5r4r0q4vOmc8MYE0r8bWP6JRlQ1xGMU5qWmVQXUs6rtk2NxRu81dBjSCWUo3KKtyxLjcLzl7nlEvLZs5Z_Hx2mGmC6GJIbOQfmTc1ZRq-43WIIX53WCG0-x-zvu920SMo5G7KRgGIg4KDLb-rO0E1NX5W5PVoQ..%26pg%3DZHNXCV7TMZBWPFWTRRAWJ5QLVE%26ch%3DAQEAEAABABTMC_g2F1RptAi8f73jA0qmEAQRNWFpEKQ.
+.netflix.com	TRUE	/	FALSE	1776924810	flwssn	2a661fed-433a-4e11-8811-30eab4a90430
+.netflix.com	TRUE	/	FALSE	1808450010	nfvdid	BQFmAAEBEB4ZYnZTre7p9xnJMebdlCdgRDglxj92Dnzlnh7N4PWoNnt7KiCUVKrTIb2v5kDT9Czfa8ALrNkWedQoWGycDkyaUKZpTmcBXATTwezQDIRPoNHSqONyL0lN_cfYoWVC9072X0iFaLMvy5XMhoAl1lFs
+.netflix.com	TRUE	/	TRUE	1808450010	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTCiS4PkYPAxIod1WUyGRuiXz_nWpfpb6g.%26dt%3D1776914010427
+.netflix.com	TRUE	/	TRUE	1777000410	gsid	aa584e8f-f9c5-4a99-ba36-12a9785f2fa7
+.netflix.com	TRUE	/	FALSE	0	profilesNewSession	0
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

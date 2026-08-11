@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Manny
+📧  Email:          monroeadam15@hotmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   October 2021
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          (509) 683-3236
+✅  Phone Verified: No
+
+👥  Profiles (1):  Adam
+🆔  User GUID:      LGQK6H6ODJGDPNFOXYCYJYV3FA
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAad6%2FaTvgLRvwFnr9z7g8UYLXN2m3mOqkihz67f6MUTIve2rXTTpsJ57rsoJhhGSKckvVY%2Bi3gKJYkA5Pupydqk6FFkQipmzp%2B8DyFAGfJAGrOgxgQrjDfHPH5SBjWMexfGN9y6wM%2FmHCBpel46OTI7T6Jcc9NObiy2J3XfngZyRupVTECu8VubxdRY77sdJW4%2FFVuq9Qe8DP6LsOxeJmPadK7Nm8DiFlfqYaCjtW3gvfW5BTSpFycB5Db1X8Pj3TKzGGAYiDgoMvZjXp9uDjTgK8xRJ
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAad6%2FaTvgLRvwFnr9z7g8UYLXN2m3mOqkihz67f6MUTIve2rXTTpsJ57rsoJhhGSKckvVY%2Bi3gKJYkA5Pupydqk6FFkQipmzp%2B8DyFAGfJAGrOgxgQrjDfHPH5SBjWMexfGN9y6wM%2FmHCBpel46OTI7T6Jcc9NObiy2J3XfngZyRupVTECu8VubxdRY77sdJW4%2FFVuq9Qe8DP6LsOxeJmPadK7Nm8DiFlfqYaCjtW3gvfW5BTSpFycB5Db1X8Pj3TKzGGAYiDgoMvZjXp9uDjTgK8xRJ
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Manny
+📧  Email:          monroeadam15@hotmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   October 2021
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          (509) 683-3236
+✅  Phone Verified: No
+
+👥  Profiles (1):  Adam
+🆔  User GUID:      LGQK6H6ODJGDPNFOXYCYJYV3FA
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCASNVRodJ%2Bs%2BVHUjWDs%2BNWdKbE82abRs%2BwaR%2FBGcP20W1jqpmCH8aQSWsf6MlHFd1QM8nRhnEPo%2FmvfQOLO1lUUtkk2ati5ZB1AIB%2B%2BMU3xDjxMa2SDR83BBeWnCornsM6tAy8Mb3au5XCnIsp57cTwwnHqWzhVt7DcFKK%2FVKKtXUSenZVMEeyhQWaZjIMhilAh8dP64jl%2FgIzijj5B2BQX71U1Ds23yqXxy56ZxJ6De5x6z52LLIAwgqOCI8RWMliEFCGAYiDgoMSKgvk95OXatMD2z0
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCASNVRodJ%2Bs%2BVHUjWDs%2BNWdKbE82abRs%2BwaR%2FBGcP20W1jqpmCH8aQSWsf6MlHFd1QM8nRhnEPo%2FmvfQOLO1lUUtkk2ati5ZB1AIB%2B%2BMU3xDjxMa2SDR83BBeWnCornsM6tAy8Mb3au5XCnIsp57cTwwnHqWzhVt7DcFKK%2FVKKtXUSenZVMEeyhQWaZjIMhilAh8dP64jl%2FgIzijj5B2BQX71U1Ds23yqXxy56ZxJ6De5x6z52LLIAwgqOCI8RWMliEFCGAYiDgoMSKgvk95OXatMD2z0
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Manny
+#EMAIL          : monroeadam15@hotmail.com
+#PHONE          : +15096833236
+#EMAIL VERIFIED : Yes
+#CREATED        : October 2021
+#COUNTRY        : United States 🇺🇸
+#PLAN           : Standard with ads | HD | 2 Streams
+#PAYMENT METHOD : TMOBILE_US_BILLED
+#EXPIRE         : 2026-11-25
+#DAYS LEFT      : 113 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Adam
+#CHECKED AT     : 2026-08-04 09:15:11
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1795637463	nfvdid	BQFmAAEBEGHzQ5rmaymvlL0ZX6Q8MoZgbwPBC1hag6i-8MicTsTiBg_fwax0YpKtLRocm4NxlquEE8Bojbb2vdLJQneOtpekWEa_8g38IybaeiuVwfPHqDO0vJ0MKrxk_7KohP62CyXRlrfMd7GVRsKrOZn3FvoA
+.netflix.com	TRUE	/	TRUE	1795637490	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABS624Ec9o8_XsK3OoqnZts9XZ_1QYaleY8.%26dt%3D1764101491195
+.netflix.com	TRUE	/	TRUE	1795637490	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKLA8fLw97p3xq7PPfwm_YeV1fWFwcV8vvOOVMYJy-hWUqPVfHzB6_l22UOSFdGqYQSZFio3TiazWPDC1-VE4UNjsgQrrf48AW0dp5OWN5feqvrINz3x_SxP0BtIAxphx_Qlb-9PCoA9bNAyitFtwa4bbZ9zyoAZR1NR_pXWegVyVG4gZyoXt5BLdz2uhXaJubJ-WSxU4HS5KU8r67uRpViXVALn0wKTUko6zo-ViFP8_vVisRe4xsoUQDlb2iDtleqWtVG7PWYyDWENCkacbKB3JunzKM0eWvOUpigv56N7C4iDZrnNxp8xVMmC4mm4r1SQirkW6znmI_JT478XG7SCJ_yVgOzR6TIvZQmyzwxH8RwPaniMUQAlJ3ZzZ1gb_k2QnFtRHLVGOwolrZkxZ4RfGwckxvqZbfshS2UblNUuC5SiK81W73kUGp6IsRTY7YYLhxOV9j8feSu14SJlnIdGvznk2etmY28tEt1dQ9ARYbun1_CRVyKiCI_FwY8h9iEEML5jEKcCs-sgkeHGAYiDgoM7gx3AHzR0NG7N2pF%26pg%3DLGQK6H6ODJGDPNFOXYCYJYV3FA%26ch%3DAQEAEAABABTMN86xyyyGdvdrreY9ZZ8o1rEW6z_g4UM.
+.netflix.com	TRUE	/	FALSE	1764112292	flwssn	e498fde8-20f9-44c5-acab-b37f24e508e8
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

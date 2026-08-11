@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Jams
+📧  Email:          vickyguirado15@icloud.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   agosto de 2025
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          661 131 3700
+✅  Phone Verified: No
+
+👥  Profiles (1):  vickyguirado15
+🆔  User GUID:      HYMUGSHHVVF43NBVZOYTKGY3QE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAV4xZ6ve5k3nRZst0WDSYEIUPKsZk5afYSvLFIy79DXeIgpzNmpKL8gy0riXvRhBay%2Bg0dZJzUjQgDOQu0Rvs16H5llF0KaPEwJXocM3R5F4Fit6tfDMMGFegj5HGWEbAXi1LFl3%2BgNqfDjDCJkFZdIyXT8r8fjG7rNkFFEuB1g%2BvT5rmZuN9s7BH8Ge2G4Cgf60TVa5hgt9ViERRKx5EsFKv4StOQxEwgrslYH%2BnWYUb21pKKoya1DYqs2g94PNi1gcGAYiDgoMFl9%2Fj8S9KUM3y7cD
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAV4xZ6ve5k3nRZst0WDSYEIUPKsZk5afYSvLFIy79DXeIgpzNmpKL8gy0riXvRhBay%2Bg0dZJzUjQgDOQu0Rvs16H5llF0KaPEwJXocM3R5F4Fit6tfDMMGFegj5HGWEbAXi1LFl3%2BgNqfDjDCJkFZdIyXT8r8fjG7rNkFFEuB1g%2BvT5rmZuN9s7BH8Ge2G4Cgf60TVa5hgt9ViERRKx5EsFKv4StOQxEwgrslYH%2BnWYUb21pKKoya1DYqs2g94PNi1gcGAYiDgoMFl9%2Fj8S9KUM3y7cD
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Jams
+📧  Email:          vickyguirado15@icloud.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   agosto de 2025
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          661 131 3700
+✅  Phone Verified: No
+
+👥  Profiles (1):  vickyguirado15
+🆔  User GUID:      HYMUGSHHVVF43NBVZOYTKGY3QE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAZoM2ZLDiQu5etJeIQfSvFkmKlEuEtYc0BqhJDkHmtc%2FNlF2HangnYGZRdNkvC%2Fw5rzHctKYKlGmKD0IHWwEp4YHvDE3VGmP4x3FbyYB6XDHB%2FONiwE8miwZCs1WFil%2BBI5oiCS2tlaxXAVuQwCasGzQy6PWGlt00P6o5XTZm%2Bo6qvrdxYb%2B9n2NwTsK%2FLwb3hjNcMq16fDGSP9zadMgRNnlXgNRkM0dDk6zdadueP38Bca94F2kURSEb38sjgYfkG1uGAYiDgoMzqL9UebSW7jf5%2FSQ
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAZoM2ZLDiQu5etJeIQfSvFkmKlEuEtYc0BqhJDkHmtc%2FNlF2HangnYGZRdNkvC%2Fw5rzHctKYKlGmKD0IHWwEp4YHvDE3VGmP4x3FbyYB6XDHB%2FONiwE8miwZCs1WFil%2BBI5oiCS2tlaxXAVuQwCasGzQy6PWGlt00P6o5XTZm%2Bo6qvrdxYb%2B9n2NwTsK%2FLwb3hjNcMq16fDGSP9zadMgRNnlXgNRkM0dDk6zdadueP38Bca94F2kURSEb38sjgYfkG1uGAYiDgoMzqL9UebSW7jf5%2FSQ
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Jams
+#EMAIL          : vickyguirado15@icloud.com
+#PHONE          : +526611313700
+#EMAIL VERIFIED : Yes
+#CREATED        : agosto de 2025
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : TELMEX_BILLED
+#EXPIRE         : 2026-12-23
+#DAYS LEFT      : 141 Days
+#EXTRA MEMBER   : No
+#PROFILES       : vickyguirado15
+#CHECKED AT     : 2026-08-04 08:56:57
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1789629043	nfvdid	BQFmAAEBEH5lBYg_PiBWq-3MOzWEtjFgY6oTE9UOJ1vQnqIMGJ7Kgi9dSZnJqxnc9qELQih80wwiRLJjCaI00lqmdHSdS_BMY7-2Y_a9XKV7xB_ofkUs3_rl500wNiFl2O1xZKKns5P5-CDeYqNrRkuxuXKEfmKu
+.netflix.com	TRUE	/	FALSE	1766542671	flwssn	9af8063d-df34-4eef-89c7-381d854a1cd3
+.netflix.com	TRUE	/	TRUE	1798067886	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQCh0Xo9CoQnQ5Ai3ebkn8M4SWhkj7U2QA.%26dt%3D1766531885115
+.netflix.com	TRUE	/	TRUE	1798067886	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKCA3d1ZNv5WOJCW19nNWjKG3H__8mhW_Lxp8InAsvY0aVUBzIRhG0pvl_okke1yJP3m7Z-jbSRJjVo4W_sTDa_VYwFWsMcLGflX34pEo-lpqRB3xZV6jv8YCuGc9TmtNB1B1z9JlSitzFZrTsFlqORue7KeW2RVqIf8sBdNUeQ-22HgHj2SxTL1SKvJFrqO3kuWr45G3J0Xr_tiitZXPdQM1mP5JRMXu-p7KA7ePKm10hpVgX29Eqru7XhK6yXXhc8UZ_0PsiWrW5tDznvRwZkIHrvHnvtPA7n8uAjGzzCaF1FtDGaFOrFpd9yxzTK2iC0NAOqhec8xqwkr11QqPymT2A8zfoyJJL8tX_RZNIa9p9Kz8eJb6wXA8OqeD4ixIoYehdo_Gp6yvdEzzIwQfkkA4PRdC1f_adXMZHZY5wc8N2aS_MpiYWGXHOjiVSMD96iJftLZXx4SHCAEtrAsOvhLfJEDADSMCo5Ilx-yaFOr_uv3etk_qOswkv8ZC_oKrRJbFguGAYiDgoMaXFz-hs_jInfvI0b%26pg%3DHYMUGSHHVVF43NBVZOYTKGY3QE%26ch%3DAQEAEAABABQ5pW-fF2aU5yl2_hsmrkcOQWG2as3niEU.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

@@ -1,0 +1,105 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Jacob
+📧  Email:          jtellis915@gmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          $8.99
+📅  Member Since:   February 2025
+📅  Next Billing:   August 18, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    5712
+💳  Pay Method:     CC
+
+📞  Phone:          (318) 754-1104
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jacob
+🆔  User GUID:      HUM3PY64NVDP7AT3U33EGWC4XQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDAV7EKZf8d6HVr10o74jQVETFtm5nB73X51sBkIctnWnX33M0LPtC8ZQH%2FXQqkvK3sQVqtbK3Zn2Q2J9d5tIVvuZ2ECMtP9WkMZR9NuzKXd0xgNNhI2QVqjpQsqxqcSfekfIhjnLBZX%2BlU%2BF8%2FZ%2FGRIUEpcaYmsAVF5b3O%2BeojMAK9EBVTYz717mtJ2wlqz1wnpzU%2FEWYixshaD7KdAJ5Uhq4XtwU7rD6zGumrup3MuaSwfuQqeCAe6bdRxrtWKqFeBtKdxgGIg4KDJJd0vD3V4%2BRPCjOCQ%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDAV7EKZf8d6HVr10o74jQVETFtm5nB73X51sBkIctnWnX33M0LPtC8ZQH%2FXQqkvK3sQVqtbK3Zn2Q2J9d5tIVvuZ2ECMtP9WkMZR9NuzKXd0xgNNhI2QVqjpQsqxqcSfekfIhjnLBZX%2BlU%2BF8%2FZ%2FGRIUEpcaYmsAVF5b3O%2BeojMAK9EBVTYz717mtJ2wlqz1wnpzU%2FEWYixshaD7KdAJ5Uhq4XtwU7rD6zGumrup3MuaSwfuQqeCAe6bdRxrtWKqFeBtKdxgGIg4KDJJd0vD3V4%2BRPCjOCQ%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Jacob
+📧  Email:          jtellis915@gmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          $8.99
+📅  Member Since:   February 2025
+📅  Next Billing:   August 18, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    5712
+💳  Pay Method:     CC
+
+📞  Phone:          (318) 754-1104
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jacob
+🆔  User GUID:      HUM3PY64NVDP7AT3U33EGWC4XQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDAUYtwCZuMfOU8%2FCaCNGtpg2fB7VADOVAsXubti5fh7tT0Gw2UYa1mYSe05hgX00oklifJlZHLKQx4U7BCGnqFzCn0K4ZlQgOppleNt7xknRI%2F%2BM5fn5beQhp4f8YVVSeWP1Z5dNPP%2FdDvjXQbwudG59S%2FYZ%2FgIG0ucRo48Ro5tOKPRM%2BmcL9yw1R6%2FGNdK7dyiDr8Cx2FuvvP0Tvui1yRhjktXkDN8MyrUVD%2BS9sTbdir%2BJVLw3G8wQZ65zyalqqfRyBIhgGIg4KDK53sPEpPpyS04jxAQ%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDAUYtwCZuMfOU8%2FCaCNGtpg2fB7VADOVAsXubti5fh7tT0Gw2UYa1mYSe05hgX00oklifJlZHLKQx4U7BCGnqFzCn0K4ZlQgOppleNt7xknRI%2F%2BM5fn5beQhp4f8YVVSeWP1Z5dNPP%2FdDvjXQbwudG59S%2FYZ%2FgIG0ucRo48Ro5tOKPRM%2BmcL9yw1R6%2FGNdK7dyiDr8Cx2FuvvP0Tvui1yRhjktXkDN8MyrUVD%2BS9sTbdir%2BJVLw3G8wQZ65zyalqqfRyBIhgGIg4KDK53sPEpPpyS04jxAQ%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Jacob
+#EMAIL          : jtellis915@gmail.com
+#PHONE          : +13187541104
+#EMAIL VERIFIED : Yes
+#CREATED        : February 2025
+#COUNTRY        : United States 🇺🇸
+#PLAN           : Standard with ads | HD | 2 Streams
+#PAYMENT METHOD : CC (5712)
+#EXPIRE         : 2026-08-18
+#DAYS LEFT      : 13 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Jacob
+#CHECKED AT     : 2026-08-04 09:15:12
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1783466339	nfvdid	BQFmAAEBENZtxv8EY6MDQIXn640ilOlgyjTieHZAgPIMbduWVh3BY0Ko3S00-KLNG-O5UOalt7zxXOGDYMt-MOAOr_mnYu6SoEokavBU2PLsQ6ktDAvLK4VkwgfAd6HGkJMn7klUxk6RUgxARWx4nS4BUxyov4vO
+.netflix.com	TRUE	/	TRUE	1788618975	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTnKpn2wAVy0igGkhnXCSA_mALFk_caX8Y.%26dt%3D1757082975430
+.netflix.com	TRUE	/	TRUE	1788618975	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKEA5BKWQsxN8CvGmgnCw9NfUpl2Kj5FIP6ZteVgElAxh30EvaeXMq6Hbme7hdVLFcg5pbP_yj54IXWCqqcIQIky5Cll4UmWLVS7vhJilJiyXEwDLeSpumtXrNnIECOYy1Gun240X2YOX5hzdbOGemePwxEd-nB1h1u3Dg0hPtRtWLxIBExVybJup5gGgBiPg60AvG_MGTiVN23bNUg2JZp8dMblqKyStEXCS9ypozhvzPsBFLaJmXfj4E2uVG6BSbOOzy3NKOxmclZtb0vwowzvhapGP6QGj1R-JKNNuePGlDOC1pD9nm_WhuP8Py3l9JWkhe0yfpovyH765tAGadOrxqVzot5w95-xEEPjiYV1N-VDPXpe9S-RGdid9kQj0mEPAnPZUypmUtm5gru-9-20NQkiblgybdRP_tdNIXmbdPcWaSpBRVDBgV27aDoe0IYopE7GXkSBZA4u2ks_BD2rHVDPAAJl0B-4wq2be7rZrIAOnOp828_AWm5CUzBnL5o3XLucsEYBiIOCgy3cDQTpYD7oVydv9M.%26pg%3DHUM3PY64NVDP7AT3U33EGWC4XQ%26ch%3DAQEAEAABABS-mX9B8IevLKX5HbzllailxJ-PEmhtQjg.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

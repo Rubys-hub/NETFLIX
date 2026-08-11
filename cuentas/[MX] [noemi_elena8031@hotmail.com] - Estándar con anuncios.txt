@@ -1,0 +1,113 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Pakito
+📧  Email:          noemi_elena8031@hotmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   diciembre de 2019
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Pakito
+🆔  User GUID:      RAMQKXPALFGJJEIRQDIKYUIFFQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAehuR1OpbCNDhHCDBNdBETHQ7oZvClGSVnG%2BM4%2Fk75%2F1UfzwPj4zcF%2Bubtr4egH9%2B%2BZ%2FFDGIsgEKOXllc6Qt7SiI8Dg10msJ3JaFxqvQZ%2BMxQWyN4Ivmq%2B%2FbClxSGz9K8TOrd7tXeFZkPn0dXxLiMsDDmnbZqJnxswkNUHcLtm3NUQFxuefrTfZ2NbcO5moqB1%2FLVxx8rMVK%2BxU6GroK7FbqrfwY15a%2BxD29XccJW2U9LLPJOiEVB5nS4Qk4CuvFmdYgGAYiDgoMltHatGxv5fDM%2FXJS
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAehuR1OpbCNDhHCDBNdBETHQ7oZvClGSVnG%2BM4%2Fk75%2F1UfzwPj4zcF%2Bubtr4egH9%2B%2BZ%2FFDGIsgEKOXllc6Qt7SiI8Dg10msJ3JaFxqvQZ%2BMxQWyN4Ivmq%2B%2FbClxSGz9K8TOrd7tXeFZkPn0dXxLiMsDDmnbZqJnxswkNUHcLtm3NUQFxuefrTfZ2NbcO5moqB1%2FLVxx8rMVK%2BxU6GroK7FbqrfwY15a%2BxD29XccJW2U9LLPJOiEVB5nS4Qk4CuvFmdYgGAYiDgoMltHatGxv5fDM%2FXJS
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Pakito
+📧  Email:          noemi_elena8031@hotmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   diciembre de 2019
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Pakito
+🆔  User GUID:      RAMQKXPALFGJJEIRQDIKYUIFFQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAQPUHz7IXHjDJ3HY4nXx7QjBgBQSuTb0jod1T4WxCsa2J6ZskhWRZyg1aUKVzfwwXOWmrOivyb2zf9QQndszK71U7x255dvoHBKoCJEqQGMIC6V%2BngYmvw5xIf5oANeVK7E3C4jQdELLAmDU3uh%2BJ4lFujevtdbGdRlOwICg5hhjrHqS4%2ByEbbflLbvXcH55HolIgRPJfehtKfUkWGWtPhO15tGFW%2FRPlnmIoyf3dc4hsy66iXpYKoB2ATzx3ZqiFlQ%2FGAYiDgoMvchqPrHF2oLK3AMB
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAQPUHz7IXHjDJ3HY4nXx7QjBgBQSuTb0jod1T4WxCsa2J6ZskhWRZyg1aUKVzfwwXOWmrOivyb2zf9QQndszK71U7x255dvoHBKoCJEqQGMIC6V%2BngYmvw5xIf5oANeVK7E3C4jQdELLAmDU3uh%2BJ4lFujevtdbGdRlOwICg5hhjrHqS4%2ByEbbflLbvXcH55HolIgRPJfehtKfUkWGWtPhO15tGFW%2FRPlnmIoyf3dc4hsy66iXpYKoB2ATzx3ZqiFlQ%2FGAYiDgoMvchqPrHF2oLK3AMB
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Pakito
+#EMAIL          : noemi_elena8031@hotmail.com
+#PHONE          : N/A
+#EMAIL VERIFIED : Yes
+#CREATED        : diciembre de 2019
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : TELMEX_BILLED
+#EXPIRE         : 2026-11-12
+#DAYS LEFT      : 100 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Pakito
+#CHECKED AT     : 2026-08-04 08:56:54
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1792596219	nfvdid	BQFmAAEBEKPMmRT0kpDqox2nOv6fTHFgfbbvhLT3jkX30qMFliF-Id0vW8jHh4XhSdBC2a3-2NWNOO9HpHmVfTTOmV3gfonaloN5NptQo39dThhaNc-rgde4PFROm9JDHPqs4CQcGA_14EDf-_yhIRTzf5mjgWHZ
+.netflix.com	TRUE	/	FALSE	1762981405	flwssn	d490790d-cbba-4362-98ed-7362dc7fc394
+.netflix.com	TRUE	/	FALSE	1765532047	gsid	e1754a71-643c-4d15-85b8-e6e2fcc35731
+.netflix.com	TRUE	/	FALSE	1765532047	profilesNewSession	0
+.netflix.com	TRUE	/	FALSE	1770746605	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1770746605	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1797530605	dsca	customer
+.netflix.com	TRUE	/	FALSE	1794506600	OptanonAlertBoxClosed	2025-11-12T18:03:20.282Z
+.netflix.com	TRUE	/	TRUE	1794506602	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQTlJUcIvgYifR7A22tyqY9Xq6ZBTb-XQY.%26dt%3D1762970600336
+.netflix.com	TRUE	/	TRUE	1794506602	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKGA600ZkofnFH0vhl7QSbDGJv8zF-Un5Pql5N0XXkrEJAH0Y5LvIRFT29R0t5zW_QjQi4OXCIVLtvYj2gfcJglLqD4gi26qpkkfkQ95PH9_voWKyh1U1Jdx6S6D42W9p5zIEGWFbL5IZOGNHrLAMRblj73iBU9xRRhmP9jwnhjs9Req59VH4X5UOxDGk5EV4mQlXQ8bY8U5wpoTlc4-ALfrfMEkSB6txGA_YQ7qzeivUGc1NnniGbQtjkiHrRxlRJyz_EcjsVg0szBMI03tXehW9eg86-GtMnam2NKPsVVkmn3pox8tCWcsH4vr4O4xQFYd_ADiKUSoARIaQDdWyI300SFB8nFShxdrDVE0Il6We5a49ZzYj6EXFIscyIBYFCu0sD1vcXLgzX_PWDjVGMFPG6ROHX8ncjqG-f5dmdo4_VDEjVBjSWzfEjfFzvHr2Gmvs2myUOaT8gr85NgItZgTUvRuM255_zhzPRqUOjftNhQS5mmhmX8Vae8fN8utliYUpfol6IYMBgGIg4KDIw319kar5mqmre-Qg..%26pg%3DRAMQKXPALFGJJEIRQDIKYUIFFQ%26ch%3DAQEAEAABABQtw0obJ9F7Ftk-VTlgwfZTfcu2SH59jGQ.
+.netflix.com	TRUE	/	FALSE	1794506605	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Nov+12+2025+18%3A03%3A25+GMT%2B0000+(Greenwich+Mean+Time)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=2ce38c57-b282-4c5f-a37a-1bf95cf56767&interactionCount=3&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&intType=6&geolocation=MX%3BSIN
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

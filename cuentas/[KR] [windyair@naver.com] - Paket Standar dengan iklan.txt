@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Haiqal
+📧  Email:          windyair@naver.com
+🌍  Country:        South Korea (KR)
+
+📋  Plan:           Paket Standar dengan iklan
+💰  Price:          N/A
+📅  Member Since:   Desember 2024
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     NAVER_BILLED
+
+📞  Phone:          010-3239-1327
+✅  Phone Verified: No
+
+👥  Profiles (1):  Haiqal
+🆔  User GUID:      MPMNLOFPR5EHZNQREAVG7454EI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAd9O1dqxfoQjIvbMTb0Iar2II8bI0hIn9HJ4oON4b7hjGL%2B6ucBbYwoKRfyIee2XZRq0YDxAGDKonTAmQxSOVsHeeL4xXXj7%2FKuKm2cBzzYwhC2fohfeRlC%2BUsNFFerAki196TkX3nagDTn3I8itda6eLBXtEujko6nwJn%2Bhlt0ZCtCP2b36uYUQMMOzww8zPZ2Sn0xd%2BRUaD5vLZZWFGfnQsCIN2yI2gEXRKp%2FVdotbHCE76W1bDBIw7Wi1kmhwciQNGAYiDgoMjLOxK0igq3DcgHum
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAd9O1dqxfoQjIvbMTb0Iar2II8bI0hIn9HJ4oON4b7hjGL%2B6ucBbYwoKRfyIee2XZRq0YDxAGDKonTAmQxSOVsHeeL4xXXj7%2FKuKm2cBzzYwhC2fohfeRlC%2BUsNFFerAki196TkX3nagDTn3I8itda6eLBXtEujko6nwJn%2Bhlt0ZCtCP2b36uYUQMMOzww8zPZ2Sn0xd%2BRUaD5vLZZWFGfnQsCIN2yI2gEXRKp%2FVdotbHCE76W1bDBIw7Wi1kmhwciQNGAYiDgoMjLOxK0igq3DcgHum
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Haiqal
+📧  Email:          windyair@naver.com
+🌍  Country:        South Korea (KR)
+
+📋  Plan:           Padrão com anúncios
+💰  Price:          N/A
+📅  Member Since:   dezembro de 2024
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     NAVER_BILLED
+
+📞  Phone:          010-3239-1327
+✅  Phone Verified: No
+
+👥  Profiles (1):  Haiqal
+🆔  User GUID:      MPMNLOFPR5EHZNQREAVG7454EI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAZolmL52sLFGxZ5SW%2BGk9hhdkIYrK3h8vm4tCkXMhjwP7ci4KwDY1nLAQJ%2FDxHEJ2mn%2FGbxS2tb%2F6gzVVonrE7S7db61DqYWBuuebl8JmZeNHyBjtP0zz7ivwAsKjSbqdocWf0Srv%2BJJr4zfMec4tKVTK1JbFDDfMJK2IO5akNcq6I4B3O8KdkwM4jNmIerVRwFX8jMFAxPjpsc2bFkArJPzkb6U53y8B3FI4vMKIbeSNY61J3eiwiuoGTJvIyvJOYBIGAYiDgoMo%2BpkHvTrYwX%2B9npS
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAZolmL52sLFGxZ5SW%2BGk9hhdkIYrK3h8vm4tCkXMhjwP7ci4KwDY1nLAQJ%2FDxHEJ2mn%2FGbxS2tb%2F6gzVVonrE7S7db61DqYWBuuebl8JmZeNHyBjtP0zz7ivwAsKjSbqdocWf0Srv%2BJJr4zfMec4tKVTK1JbFDDfMJK2IO5akNcq6I4B3O8KdkwM4jNmIerVRwFX8jMFAxPjpsc2bFkArJPzkb6U53y8B3FI4vMKIbeSNY61J3eiwiuoGTJvIyvJOYBIGAYiDgoMo%2BpkHvTrYwX%2B9npS
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : đọt
+#EMAIL          : windyair@naver.com
+#PHONE          : +821032391327
+#EMAIL VERIFIED : Yes
+#CREATED        : tháng 12 năm 2024
+#COUNTRY        : South Korea 🇰🇷
+#PLAN           : Tiêu chuẩn có quảng cáo | HD | 2 Streams
+#PAYMENT METHOD : NAVER_BILLED
+#EXPIRE         : 2027-06-06
+#DAYS LEFT      : 306 Days
+#EXTRA MEMBER   : No
+#PROFILES       : đọt
+#CHECKED AT     : 2026-08-04 09:11:39
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1810306418	nfvdid	BQFmAAEBELIF3kX1pxc-VjWU4HiGdy1gNS8SkMDMAi5lEZMWW1eZKggEBDcqe3XT6-PURv0fwEFAc_jP6tm42isB45hhWty1ROQKZxVohbkLCPwBhab0JCJHo-rFmVvNhriRQIKLkThx4dPuCHu83iEun7Ni8heM
+.netflix.com	TRUE	/	TRUE	1812290436	NetflixId	ct%3DBgjHlOvcAxK1AxSUtPuBqJ_QUdM4Z2mIftT_mxlYQUEUC4F409htFY7DanabQbItvkPY_LdvRLjc_aWlhxg96EVvIJt7lLXemmn-WH1EJDuWzAjCi58ix6uSOBJCPFClSARYikaHuqDOgtZK6aSFeRyurzd_jOldjYRSpoNPIWV2iw5MHgTP8Q-wWOAuUgGEx4mUfBHaOSqq2TAIVrW1jrTga247MbZ0tq0F2sWi_hQeNSwJNRm49naKXikzfr54GvVUqU5NzjPrRZFX5h46NNzvvQCVQNhKPcxa7nQDkKN7zih1R64D0zIGWXbQd4yEfDNq9R6sf3XusQ7kFOGgUZDbiEcDTJy9upGCoteFxS6VFfOQ-tkmB7NWh0rERXo2OrEraSd_VdNMF6x5JimabKvcR7gf5mmHuBLHk4hpLH5W7w0cWtRC8U-fNJbyw_4GsPgTIrVLxlheVRM23pymJJ1qKYZmkJU4-imbQAQa_g-V22CPAEWAavMWdUo_u8DnICuBuZnEzChjfdOJ5V4wpeLFxmm-j2-zNHgh-mHHxQw0A_oau_8zlHGMSWZXimnpRYlL8qxVwmBDOzTzEF06GAYiDgoMWquUXxKD-9CKkd8Q%26ch%3DAQEAEAABABTTXyV9jCA-ZPrGk0VY8D1D-Nk2leps5mQ.%26v%3D3%26pg%3DMPMNLOFPR5EHZNQREAVG7454EI
+.netflix.com	TRUE	/	FALSE	1812290438	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Jun+06+2026+23%3A00%3A38+GMT%2B0900+(%ED%95%9C%EA%B5%AD+%ED%91%9C%EC%A4%80%EC%8B%9C)&version=202604.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=d5913648-a36c-4ae5-b472-693b9740ac2a&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1778770418084&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1812290436	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRf5K6TVTgOvGzhrkH6jFRVTljoT9lSzNg.%26dt%3D1780754532994
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

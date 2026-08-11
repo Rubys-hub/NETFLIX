@@ -1,0 +1,633 @@
+{
+  "users": {
+    "1190939678": {
+      "telegramId": "1190939678",
+      "firstName": "miguel",
+      "username": "Miguelfzs",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-06-23T04:07:10.192Z",
+      "registeredAt": "2026-06-23T04:07:10.192Z",
+      "lastSeenAt": "2026-06-23T04:25:52.187Z"
+    },
+    "8596300961": {
+      "telegramId": "8596300961",
+      "firstName": "kyubam",
+      "username": "Kyubamm",
+      "balance": 0,
+      "isOwner": true,
+      "ownerChatId": "8596300961",
+      "createdAt": "2026-06-22T16:13:31.425Z",
+      "lastSeenAt": "2026-08-11T03:23:01.436Z"
+    },
+    "8994898952": {
+      "telegramId": "8994898952",
+      "firstName": "Ʀ̸ƲƁ̷̺Y",
+      "username": "sin_username",
+      "balance": 7,
+      "isOwner": false,
+      "ownerChatId": null,
+      "createdAt": "2026-06-22T16:31:45.266Z",
+      "lastSeenAt": "2026-08-11T02:01:28.701Z"
+    },
+    "6416083906": {
+      "telegramId": "6416083906",
+      "firstName": "Young",
+      "username": "sin_username",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-06-23T02:57:27.281Z",
+      "registeredAt": "2026-06-23T02:57:27.281Z",
+      "lastSeenAt": "2026-06-23T04:12:15.458Z"
+    },
+    "7097030289": {
+      "telegramId": "7097030289",
+      "firstName": "𝕮.",
+      "username": "yusdygalindo",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-06-23T04:07:10.189Z",
+      "registeredAt": "2026-06-23T04:07:10.189Z",
+      "lastSeenAt": "2026-06-23T04:26:14.779Z"
+    },
+    "8322631013": {
+      "telegramId": "8322631013",
+      "firstName": "IVAN",
+      "username": "sin_username",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-06-23T04:36:22.904Z",
+      "registeredAt": "2026-06-23T04:36:22.904Z",
+      "lastSeenAt": "2026-06-23T04:37:27.536Z"
+    },
+    "8543081111": {
+      "telegramId": "8543081111",
+      "firstName": "Angel",
+      "username": "El_carnicero_666",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-06-23T05:09:34.867Z",
+      "registeredAt": "2026-06-23T05:09:34.867Z",
+      "lastSeenAt": "2026-06-23T05:09:35.266Z"
+    },
+    "7751457294": {
+      "telegramId": "7751457294",
+      "firstName": "MJ",
+      "username": "mjandersty",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-08-10T16:46:31.908Z",
+      "registeredAt": "2026-08-10T16:46:31.908Z",
+      "lastSeenAt": "2026-08-10T16:47:26.798Z"
+    },
+    "7710088754": {
+      "telegramId": "7710088754",
+      "firstName": "Lizz",
+      "username": "sin_username",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-08-10T16:49:02.019Z",
+      "registeredAt": "2026-08-10T16:49:02.019Z",
+      "lastSeenAt": "2026-08-10T16:49:43.193Z"
+    },
+    "8654345828": {
+      "telegramId": "8654345828",
+      "firstName": "¿ 𝐳𝐳̷ᷟ𝐳ᷜ ɢʀɛᷦɛᷦϰᷦ 𝐨࣪𝐟𝐜 ? ᐩ⁵⁷",
+      "username": "sin_username",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-08-10T16:51:21.577Z",
+      "registeredAt": "2026-08-10T16:51:21.577Z",
+      "lastSeenAt": "2026-08-10T16:51:28.055Z"
+    },
+    "6765724564": {
+      "telegramId": "6765724564",
+      "firstName": "Verónica",
+      "username": "Coravero",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-08-10T16:51:57.209Z",
+      "registeredAt": "2026-08-10T16:51:57.209Z",
+      "lastSeenAt": "2026-08-10T16:52:55.264Z"
+    },
+    "7136398972": {
+      "telegramId": "7136398972",
+      "firstName": ".",
+      "username": "sin_username",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-08-11T00:46:37.117Z",
+      "registeredAt": "2026-08-11T00:46:37.141Z",
+      "lastSeenAt": "2026-08-11T00:46:37.492Z"
+    },
+    "7250838398": {
+      "telegramId": "7250838398",
+      "firstName": "Juan Elvis",
+      "username": "sin_username",
+      "balance": 0,
+      "isOwner": false,
+      "ownerChatId": null,
+      "referredBy": null,
+      "referralCount": 0,
+      "referralRewards": 0,
+      "createdAt": "2026-08-11T03:04:50.623Z",
+      "registeredAt": "2026-08-11T03:04:50.623Z",
+      "lastSeenAt": "2026-08-11T03:05:07.109Z"
+    }
+  },
+  "purchaseRequests": [
+    {
+      "telegramId": "8596300961",
+      "amount": 3,
+      "totalPen": 9,
+      "totalUsd": 1.6500000000000001,
+      "status": "pending",
+      "createdAt": "2026-06-22T16:22:57.691Z"
+    },
+    {
+      "telegramId": "8994898952",
+      "amount": 4,
+      "totalPen": "8.00",
+      "totalUsd": "2.20",
+      "status": "pending",
+      "createdAt": "2026-08-10T15:06:22.016Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "amount": 2,
+      "totalPen": "4.00",
+      "totalUsd": "1.10",
+      "status": "pending",
+      "createdAt": "2026-08-10T15:21:17.399Z"
+    },
+    {
+      "telegramId": "7751457294",
+      "amount": 3,
+      "totalPen": "6.00",
+      "totalUsd": "1.65",
+      "status": "pending",
+      "createdAt": "2026-08-10T16:47:26.800Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "amount": 8,
+      "totalPen": "16.00",
+      "totalUsd": "4.40",
+      "status": "pending",
+      "createdAt": "2026-08-11T01:13:48.886Z"
+    }
+  ],
+  "redeemRequests": [
+    {
+      "telegramId": "8596300961",
+      "amount": 2,
+      "status": "pending",
+      "createdAt": "2026-08-10T16:16:53.345Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "amount": 1,
+      "status": "pending",
+      "createdAt": "2026-08-10T16:17:13.918Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "amount": 8,
+      "status": "pending",
+      "createdAt": "2026-08-11T01:14:03.631Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "amount": 8,
+      "status": "pending",
+      "createdAt": "2026-08-11T01:17:41.030Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "amount": 9,
+      "status": "pending",
+      "createdAt": "2026-08-11T01:28:28.266Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "amount": 8,
+      "status": "pending",
+      "createdAt": "2026-08-11T01:28:49.197Z"
+    }
+  ],
+  "grantLogs": [
+    {
+      "ownerTelegramId": "8596300961",
+      "targetTelegramId": "8994898952",
+      "amount": 1,
+      "createdAt": "2026-06-22T16:38:43.374Z"
+    },
+    {
+      "ownerTelegramId": "8596300961",
+      "targetTelegramId": "8994898952",
+      "amount": 10,
+      "createdAt": "2026-06-23T05:06:42.286Z"
+    }
+  ],
+  "deliveryLogs": [
+    {
+      "telegramId": "8596300961",
+      "region": "europa",
+      "country": "Spain",
+      "countryCode": "ES",
+      "accountId": "acc_000051",
+      "mode": "owner_preview",
+      "createdAt": "2026-06-22T16:31:23.457Z"
+    },
+    {
+      "telegramId": "8994898952",
+      "region": "otros",
+      "country": "Zimbabwe 🇿🇼",
+      "countryCode": "ZW",
+      "accountId": "acc_000133",
+      "mode": "user",
+      "createdAt": "2026-06-22T16:39:10.280Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "europa",
+      "country": "France",
+      "countryCode": "FR",
+      "accountId": "acc_000043",
+      "mode": "owner_preview",
+      "createdAt": "2026-06-23T00:18:51.528Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "otros",
+      "country": "Tunisia 🇹🇳",
+      "countryCode": "TN",
+      "accountId": "acc_000268",
+      "mode": "owner_preview",
+      "createdAt": "2026-06-23T00:52:22.926Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "otros",
+      "country": "Sri Lanka 🇱🇰",
+      "countryCode": "LK",
+      "accountId": "acc_000441",
+      "mode": "owner_preview",
+      "createdAt": "2026-06-23T04:50:40.560Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_sur",
+      "country": "Bolivia",
+      "countryCode": "BO",
+      "accountId": "acc_000048",
+      "mode": "owner_preview",
+      "createdAt": "2026-06-23T04:54:12.272Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_sur",
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "accountId": "acc_000199",
+      "mode": "owner_preview",
+      "createdAt": "2026-06-25T00:37:29.330Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "otros",
+      "country": "Viet Nam 🇻🇳",
+      "countryCode": "VN",
+      "accountId": "acc_000183",
+      "mode": "owner_preview",
+      "createdAt": "2026-06-25T00:38:16.342Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "otros",
+      "country": "Jordan",
+      "countryCode": "JO",
+      "accountId": "acc_000021",
+      "mode": "owner_preview",
+      "createdAt": "2026-06-25T00:47:48.771Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "otros",
+      "country": "Czech Republic 🇨🇿",
+      "countryCode": "CZ",
+      "accountId": "acc_000203",
+      "mode": "owner_preview",
+      "createdAt": "2026-06-29T20:56:41.178Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "europa",
+      "country": "Germany",
+      "countryCode": "DE",
+      "accountId": "acc_000020",
+      "mode": "owner_preview",
+      "createdAt": "2026-07-01T13:48:10.678Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_sur",
+      "country": "Venezuela",
+      "countryCode": "VE",
+      "accountId": "acc_000327",
+      "mode": "owner_preview",
+      "createdAt": "2026-07-01T14:08:47.985Z"
+    },
+    {
+      "telegramId": "8994898952",
+      "region": "europa",
+      "country": "Italy",
+      "countryCode": "IT",
+      "accountId": "acc_000052",
+      "mode": "user",
+      "createdAt": "2026-08-10T14:51:23.656Z"
+    },
+    {
+      "telegramId": "8994898952",
+      "region": "europa",
+      "country": "Turkey",
+      "countryCode": "TR",
+      "accountId": "acc_000001",
+      "mode": "user",
+      "createdAt": "2026-08-10T15:06:08.686Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_sur",
+      "country": "Peru",
+      "countryCode": "PE",
+      "accountId": "acc_000149",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-10T15:50:43.497Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_sur",
+      "country": "Peru",
+      "countryCode": "PE",
+      "accountId": "acc_000149",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-10T15:51:15.379Z"
+    },
+    {
+      "telegramId": "8994898952",
+      "region": "otros",
+      "country": "",
+      "countryCode": "",
+      "accountId": "acc_000001",
+      "mode": "user",
+      "createdAt": "2026-08-10T16:19:17.676Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "europa",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "accountId": "acc_000051",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-10T16:24:01.174Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000001",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-10T16:34:57.704Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000001",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-10T16:38:30.930Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000001",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-10T16:39:50.084Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000001",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-10T16:40:44.018Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000001",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-10T16:41:00.034Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000001",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-10T16:42:18.839Z"
+    },
+    {
+      "telegramId": "8596300961",
+      "region": "america_norte",
+      "country": "United States",
+      "countryCode": "US",
+      "accountId": "acc_000001",
+      "mode": "owner_preview",
+      "createdAt": "2026-08-11T02:00:04.435Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "type": "register",
+      "telegramId": "8322631013",
+      "firstName": "IVAN",
+      "username": "sin_username",
+      "createdAt": "2026-06-23T04:36:22.907Z"
+    },
+    {
+      "type": "grant_tokens",
+      "ownerTelegramId": "8596300961",
+      "targetTelegramId": "8994898952",
+      "amount": 10,
+      "createdAt": "2026-06-23T05:06:42.287Z"
+    },
+    {
+      "type": "register",
+      "telegramId": "8543081111",
+      "firstName": "Angel",
+      "username": "El_carnicero_666",
+      "createdAt": "2026-06-23T05:09:34.872Z"
+    },
+    {
+      "type": "buy_request",
+      "telegramId": "8994898952",
+      "amount": 4,
+      "totalPen": "8.00",
+      "totalUsd": "2.20",
+      "createdAt": "2026-08-10T15:06:22.018Z"
+    },
+    {
+      "type": "buy_request",
+      "telegramId": "8596300961",
+      "amount": 2,
+      "totalPen": "4.00",
+      "totalUsd": "1.10",
+      "createdAt": "2026-08-10T15:21:17.401Z"
+    },
+    {
+      "type": "redeem_request",
+      "telegramId": "8596300961",
+      "amount": 2,
+      "createdAt": "2026-08-10T16:16:53.349Z"
+    },
+    {
+      "type": "redeem_request",
+      "telegramId": "8596300961",
+      "amount": 1,
+      "createdAt": "2026-08-10T16:17:13.921Z"
+    },
+    {
+      "type": "register",
+      "telegramId": "7751457294",
+      "firstName": "MJ",
+      "username": "mjandersty",
+      "createdAt": "2026-08-10T16:46:31.909Z"
+    },
+    {
+      "type": "buy_request",
+      "telegramId": "7751457294",
+      "amount": 3,
+      "totalPen": "6.00",
+      "totalUsd": "1.65",
+      "createdAt": "2026-08-10T16:47:26.801Z"
+    },
+    {
+      "type": "register",
+      "telegramId": "7710088754",
+      "firstName": "Lizz",
+      "username": "sin_username",
+      "createdAt": "2026-08-10T16:49:02.021Z"
+    },
+    {
+      "type": "register",
+      "telegramId": "8654345828",
+      "firstName": "¿ 𝐳𝐳̷ᷟ𝐳ᷜ ɢʀɛᷦɛᷦϰᷦ 𝐨࣪𝐟𝐜 ? ᐩ⁵⁷",
+      "username": "sin_username",
+      "createdAt": "2026-08-10T16:51:21.579Z"
+    },
+    {
+      "type": "register",
+      "telegramId": "6765724564",
+      "firstName": "Verónica",
+      "username": "Coravero",
+      "createdAt": "2026-08-10T16:51:57.243Z"
+    },
+    {
+      "type": "register",
+      "telegramId": "7136398972",
+      "firstName": ".",
+      "username": "sin_username",
+      "createdAt": "2026-08-11T00:46:37.146Z"
+    },
+    {
+      "type": "buy_request",
+      "telegramId": "8596300961",
+      "amount": 8,
+      "totalPen": "16.00",
+      "totalUsd": "4.40",
+      "createdAt": "2026-08-11T01:13:48.889Z"
+    },
+    {
+      "type": "redeem_request",
+      "telegramId": "8596300961",
+      "amount": 8,
+      "createdAt": "2026-08-11T01:14:03.634Z"
+    },
+    {
+      "type": "redeem_request",
+      "telegramId": "8596300961",
+      "amount": 8,
+      "createdAt": "2026-08-11T01:17:41.033Z"
+    },
+    {
+      "type": "redeem_request",
+      "telegramId": "8596300961",
+      "amount": 9,
+      "createdAt": "2026-08-11T01:28:28.268Z"
+    },
+    {
+      "type": "redeem_request",
+      "telegramId": "8596300961",
+      "amount": 8,
+      "createdAt": "2026-08-11T01:28:49.200Z"
+    },
+    {
+      "type": "register",
+      "telegramId": "7250838398",
+      "firstName": "Juan Elvis",
+      "username": "sin_username",
+      "createdAt": "2026-08-11T03:04:50.635Z"
+    }
+  ],
+  "giftCodes": []
+}

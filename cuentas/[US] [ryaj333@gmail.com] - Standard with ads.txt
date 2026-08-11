@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Rob
+📧  Email:          ryaj333@gmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   August 2018
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          (916) 385-9669
+✅  Phone Verified: No
+
+👥  Profiles (1):  Rob
+🆔  User GUID:      FQVG4YSOWBCZ3B5GBUOQ3MYVNA
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAWFlTzwMHwIDgCdudUM6yK5VCKeGSZdo3yp3ZrJ0yK%2Bn%2FR5OnXSKRi3PQZCk%2FFvCfkMaHCgsmpuu5Hxt0lNKD1QmjH6ygAAFxj2DTXJ2UNaTpzjgliANbFJbU1WbTScHA1cwFIwSvF7nzOud50qjKJ%2BFtXKVvO%2F2aO0moyofhnXF2z6E2l%2F%2BlAr7sSQ3TqWfwVqcctttrM%2FPpnFoX5aPLcyPAfIo2xOSyUQvyLh2lcuiO1waXTxg%2Be6KRxcCS%2BHQdxaDGAYiDgoM0t46bNlz6sw%2B7cM8
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAWFlTzwMHwIDgCdudUM6yK5VCKeGSZdo3yp3ZrJ0yK%2Bn%2FR5OnXSKRi3PQZCk%2FFvCfkMaHCgsmpuu5Hxt0lNKD1QmjH6ygAAFxj2DTXJ2UNaTpzjgliANbFJbU1WbTScHA1cwFIwSvF7nzOud50qjKJ%2BFtXKVvO%2F2aO0moyofhnXF2z6E2l%2F%2BlAr7sSQ3TqWfwVqcctttrM%2FPpnFoX5aPLcyPAfIo2xOSyUQvyLh2lcuiO1waXTxg%2Be6KRxcCS%2BHQdxaDGAYiDgoM0t46bNlz6sw%2B7cM8
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Rob
+📧  Email:          ryaj333@gmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   August 2018
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          (916) 385-9669
+✅  Phone Verified: No
+
+👥  Profiles (1):  Rob
+🆔  User GUID:      FQVG4YSOWBCZ3B5GBUOQ3MYVNA
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAey2yf%2B0S9SmaLB8ETwVLWkhtk3rdWf4n%2FH98HdP5ngeoXNOrtTsrk2y1ye7XzSB58D7s8oEPwZuvVZ5V3V2XZRLPDk6N8IZ%2BELihX4KJMtwLqNMJlkYEeZcVZagGR2nBzuXEKSyBDhAFD%2BC3phxgoueu7TCxA6Ubp5t850p6W%2FzV6ywHDH%2FfZNtWpOSTfVOCQ6vUWJwW8ElScKGAbCPo18H8YEqAu8kHqDOYQpHnHuQFz0RDMeRWclKjhuSJ4xqVYJFGAYiDgoMHMpoDqd%2FIFwKl9bf
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAey2yf%2B0S9SmaLB8ETwVLWkhtk3rdWf4n%2FH98HdP5ngeoXNOrtTsrk2y1ye7XzSB58D7s8oEPwZuvVZ5V3V2XZRLPDk6N8IZ%2BELihX4KJMtwLqNMJlkYEeZcVZagGR2nBzuXEKSyBDhAFD%2BC3phxgoueu7TCxA6Ubp5t850p6W%2FzV6ywHDH%2FfZNtWpOSTfVOCQ6vUWJwW8ElScKGAbCPo18H8YEqAu8kHqDOYQpHnHuQFz0RDMeRWclKjhuSJ4xqVYJFGAYiDgoMHMpoDqd%2FIFwKl9bf
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Rob
+#EMAIL          : ryaj333@gmail.com
+#PHONE          : +19163859669
+#EMAIL VERIFIED : Yes
+#CREATED        : August 2018
+#COUNTRY        : United States 🇺🇸
+#PLAN           : Standard with ads | HD | 2 Streams
+#PAYMENT METHOD : TMOBILE_US_BILLED
+#EXPIRE         : 2026-12-11
+#DAYS LEFT      : 129 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Rob
+#CHECKED AT     : 2026-08-04 09:15:15
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1769221830	nfvdid	BQFmAAEBELvUtS7Cq4-hm7YsFtaC6zBgj43VFwbfZO3SvcBMNDwTi2J1NKi0muXZEvsjTXJaztDkc5JXKTupNaog_SNoBT217eJxmfmnPCOaOMBkmD_tAxAgiIdunFhjYb05QQ5tvQi7mXKSHf1DiUchYuBYyCe4
+.netflix.com	TRUE	/	FALSE	1765495882	flwssn	6db74e9e-354d-4d67-94b0-65283e5105d2
+.netflix.com	TRUE	/	TRUE	1797021094	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSWOv67FvOdTRbIENeSyrlkWz5af6MvRuo.%26dt%3D1765485093502
+.netflix.com	TRUE	/	TRUE	1797021094	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKHA5Ds-rYxcJfO4y480yJkSGjfxhKfZkfBI4orXjqkbqzsWlwPMO6Xm6Gc8ndWC3bnnfk15L0P3bgdDZdpgkkE_8dxCbcqDHsKzxxn_o3T4CIpSph1fr_3MozBVowibC8MA3DoWbUMNH6OGRsgnCNbTSqTU1mhN5c4R1urQwAKCp2ZISVYa1MdWqfQVhnoPWx5OsXeJUwvELt2kC82Q1VNwh4GMnJ_kw2HdZR7hIBQQ_ux7rHLYBDNYu3ncu6FyL7k7oPJwVKgb-NMDM4YkwlVj1XMsYvR4588eSXcEo3uEAD9kGNjiq-8iLM7072y2t0jnFbij7DN6WSwiUxRDsJUqM6PUdXNaG_VCpGDxTJQg9PhXcHEro4OYTbXS-QozuOCm8mZGK8YUsZ0Aen5opZm2Rirjs9nLu-JB1R2dcKA5GR9jOg3WRSGm_AgVLklMz5WjL-_yo01y3N0CRPNOnluP_yqk3AGaZKnIdGfo2hysbf_jmmJBlFbVF6ZP6OCJ2D4TqNB1YYodnYYBiIOCgyR-Zcc6DXaFlF6vcw.%26pg%3DFQVG4YSOWBCZ3B5GBUOQ3MYVNA%26ch%3DAQEAEAABABTvdkPcxtphJKa2fBN_2qRiGvmFBd0Kvks.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

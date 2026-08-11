@@ -1,0 +1,105 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           easydelic
+📧  Email:          ing.alejandroduran@hotmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   enero de 2021
+📅  Next Billing:   13 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    5383
+💳  Pay Method:     CC
+
+📞  Phone:          477 275 3274
+✅  Phone Verified: No
+
+👥  Profiles (1):  easydelic
+🆔  User GUID:      YPT3NZNA3ZHHHBSTAPRRYQQ3SA
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAURp82mGVstZXVaUZJ2sJeANQxUdM3IvY30L0JtWAPvvrd8XiWYsT9FSiQnrTsT7yhDEJ417Cgyb90LKGukDNhahnjZb0tBELqAqNMfzlf88FY2jKL56eyz0yXzGrPkFV7VFaVm2ZMH0S5UsxKvFHGkYG6FhLD0Bg%2Fy9FjCJ7GY%2BmKyMWXKpngsH6tbgworfp97%2BJ06enziYbPDf%2BqHyuLyjGD9Q1svUVi4Chej%2BNeDunLRYY2ySrycaBq8IQXhMPK5VGAYiDgoMC%2FbiV4ylvF93oSv9
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAURp82mGVstZXVaUZJ2sJeANQxUdM3IvY30L0JtWAPvvrd8XiWYsT9FSiQnrTsT7yhDEJ417Cgyb90LKGukDNhahnjZb0tBELqAqNMfzlf88FY2jKL56eyz0yXzGrPkFV7VFaVm2ZMH0S5UsxKvFHGkYG6FhLD0Bg%2Fy9FjCJ7GY%2BmKyMWXKpngsH6tbgworfp97%2BJ06enziYbPDf%2BqHyuLyjGD9Q1svUVi4Chej%2BNeDunLRYY2ySrycaBq8IQXhMPK5VGAYiDgoMC%2FbiV4ylvF93oSv9
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           easydelic
+📧  Email:          ing.alejandroduran@hotmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   enero de 2021
+📅  Next Billing:   13 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    5383
+💳  Pay Method:     CC
+
+📞  Phone:          477 275 3274
+✅  Phone Verified: No
+
+👥  Profiles (1):  easydelic
+🆔  User GUID:      YPT3NZNA3ZHHHBSTAPRRYQQ3SA
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAXCpItWub%2Fe8BzhmdxafSPNmooimSpSh4wLj2hf6fxF6TX3owvywwT75WHrxQbxD9um0pBDH8eSk9hucRSpxiNzXN%2FgHjO%2Bs946k4e3%2FnMnWvsHYZxcQQzGuqr80L0a%2B7UCwXle3VBmvPUahGgyEAa34gThPS8lH4lEGy%2BFnakMWO7yzz%2Bea0v69naVZlmYZu6UbZFDD1QiiF0ypbNLmxjRjNQQyZareInjgoojOVZBgeZ8vV0CzpFwJF527VwsNmtiRGAYiDgoMIElT2YZ8Wau%2F1bDi
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAXCpItWub%2Fe8BzhmdxafSPNmooimSpSh4wLj2hf6fxF6TX3owvywwT75WHrxQbxD9um0pBDH8eSk9hucRSpxiNzXN%2FgHjO%2Bs946k4e3%2FnMnWvsHYZxcQQzGuqr80L0a%2B7UCwXle3VBmvPUahGgyEAa34gThPS8lH4lEGy%2BFnakMWO7yzz%2Bea0v69naVZlmYZu6UbZFDD1QiiF0ypbNLmxjRjNQQyZareInjgoojOVZBgeZ8vV0CzpFwJF527VwsNmtiRGAYiDgoMIElT2YZ8Wau%2F1bDi
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : easydelic
+#EMAIL          : ing.alejandroduran@hotmail.com
+#PHONE          : +524772753274
+#EMAIL VERIFIED : Yes
+#CREATED        : enero de 2021
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : CC (5383)
+#EXPIRE         : 2026-08-13
+#DAYS LEFT      : 8 Days
+#EXTRA MEMBER   : No
+#PROFILES       : easydelic
+#CHECKED AT     : 2026-08-04 08:56:48
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1775342394	nfvdid	BQFmAAEBEI5UzvJ3tq3SumaBe9g4allgOgn14Mlto5dGt29EJikA4EuWc1gLEQhr3ZHpFtOqhbJUqCzABjhnchEssEzxl0SrrMhgtnnrB5gn2rQ2LV9vNHRGGftM8Eie2NnG4lUDuyfif34CJsKonJklT0Yb_TTd
+.netflix.com	TRUE	/	TRUE	1789926778	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABS7Bz-j2S8ANgms_zXgDRazk-6_K3iZpIQ.%26dt%3D1758390779462
+.netflix.com	TRUE	/	TRUE	1789926778	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKEA54P9BfD6Y_DIzxgIGE0GNULXmC0p0gM8y11b9kmSEAy_FF_9pykfeLaDA7RVcKY2amhiTvgHGzVPq11mpOJQ6cdPgnGeWOPULYfZ1in36dWoKZ-sljBnYQ-bcd2KOMWFxZCw5ohZxN1I4lnsiQCjzD0ew93m7LkyFmmMQ7PBANCLl_E16ODqVWg5cyQM33q8SPBEPgeO5suMl5-l-Goksh-ypa_L7UoBtkT2HzugLGAD7frzMz-6JIFJDVwPaj_3FP5o8KJVMrt3kNxEvJjJD63d7GBBgXFnAihf_KyBQZy4DMo9vjso85LnZ1JbecUo2mVrZ9PJHs_0AuGxaYZ-aMqO1o7caOyyTN7gsLjpBAZVjf4tHHIhmvp93y6DJvmClqUymt5_jwdW9zpmfPGdBDoCUl9QL0NsoSB8FtBwApk5SMBph55UlvrWfd7V9Q3k0ntJ986UpxVBLYqdAbpxisKhfB_lnOAuPdpaLcCrqnFulfFyQplVCGAc0ySBBdTuQhWgJQYBiIOCgw1SP6zL3kzn01nKjo.%26pg%3DYPT3NZNA3ZHHHBSTAPRRYQQ3SA%26ch%3DAQEAEAABABThtTJVcOPYgevzqNrGEMmmjkx2I9-ZbwU.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

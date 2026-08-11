@@ -1,0 +1,91 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Franzi
+📧  Email:          jakobkaiser@ymail.com
+🌍  Country:        Germany (DE)
+
+📋  Plan:           Premium
+💰  Price:          €19.99
+📅  Member Since:   June 2016
+📅  Next Billing:   22 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    ja\x2A\x2A\x2A\x40ymail.com
+💳  Pay Method:     PAYPAL
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jakob
+🆔  User GUID:      2HORL5FFGJHNVMR4IJEUZXVBFQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAUnMJeLA3rLU%2Bj7K5ohT%2FCOKOGVfOF6XZajeeudzZO5Q97S9fK9Fczg5zI%2Bnitflu7YJpB9Hsp1IdOQv9dJ3czBEkwOEkUNS6vsOMegvjJuOgGUkMHpHIyT6wma9lBcXmTcO6ll7XoCzjdqzeo9LXPEQlxx0vITKpM3cLW9dQvWZdiej%2BhQdL4q6983Xe%2BcUxn9OS%2F7heoyccF1fln8ekbb2CEjm9e8eZnlCDVMehYm1yLsCOFptSCAXaXwpaBr%2BlHO3GAYiDgoMZXqn6UfnQqxuBwvu
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAUnMJeLA3rLU%2Bj7K5ohT%2FCOKOGVfOF6XZajeeudzZO5Q97S9fK9Fczg5zI%2Bnitflu7YJpB9Hsp1IdOQv9dJ3czBEkwOEkUNS6vsOMegvjJuOgGUkMHpHIyT6wma9lBcXmTcO6ll7XoCzjdqzeo9LXPEQlxx0vITKpM3cLW9dQvWZdiej%2BhQdL4q6983Xe%2BcUxn9OS%2F7heoyccF1fln8ekbb2CEjm9e8eZnlCDVMehYm1yLsCOFptSCAXaXwpaBr%2BlHO3GAYiDgoMZXqn6UfnQqxuBwvu
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Franzi
+📧  Email:          jakobkaiser@ymail.com
+🌍  Country:        Germany (DE)
+
+📋  Plan:           Premium
+💰  Price:          €19.99
+📅  Member Since:   June 2016
+📅  Next Billing:   22 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    ja\x2A\x2A\x2A\x40ymail.com
+💳  Pay Method:     PAYPAL
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jakob
+🆔  User GUID:      2HORL5FFGJHNVMR4IJEUZXVBFQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAdfgH29bnKvoTq56f3hqSgEDFpxS52jO4FvaHA61uYkZgSYBD5e%2FvltWToOKIm3ueFbCfUFxLIDVPooyo%2B38d2GE%2FYpGC%2BOgH7lIpr%2FqvuClLCDNnI6AzEVmnyeG1j0j6kWtF%2B3cDEteCbHX6qTtlwLPWAfJ2%2FewiSKce%2Fe1w8qNQlJdiGa3duU6ob7H1X40r6IC3EqmwgJM93AluS3ojjc89R3KsGgVdQT%2BfYwymIE4kA%2BLGBT4pUla9e5wZVb40ncIGAYiDgoMsvkZuflon9pqZV%2BV
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAdfgH29bnKvoTq56f3hqSgEDFpxS52jO4FvaHA61uYkZgSYBD5e%2FvltWToOKIm3ueFbCfUFxLIDVPooyo%2B38d2GE%2FYpGC%2BOgH7lIpr%2FqvuClLCDNnI6AzEVmnyeG1j0j6kWtF%2B3cDEteCbHX6qTtlwLPWAfJ2%2FewiSKce%2Fe1w8qNQlJdiGa3duU6ob7H1X40r6IC3EqmwgJM93AluS3ojjc89R3KsGgVdQT%2BfYwymIE4kA%2BLGBT4pUla9e5wZVb40ncIGAYiDgoMsvkZuflon9pqZV%2BV
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+.netflix.com	FALSE	/	TRUE	1788793485	gsid	723e06ae-ccf4-4c8f-9966-dd7dd48ba94d
+.netflix.com	FALSE	/	FALSE	1788793485	OptanonAlertBoxClosed	2025-08-01T19:28:10.341Z
+.netflix.com	FALSE	/	FALSE	1788793485	flwssn	722f17a8-3175-484a-8ea9-d089bb7e0a26
+.netflix.com	FALSE	/	FALSE	1788793485	nfvdid	BQFmAAEBELG736GGcGoRMTolxugLysZg41OuZ77bJP6p2unjNQq35T5jiIJIrSWqzjkPJGrRw7-XzmzhF5aJqjrEPKbqja2Q5iqu_BAPewwjEw7WKQfPX4La3cU1EbLNsZ35EVXdF7zUA6av6CYfC2cHtTEkGB9k
+.netflix.com	FALSE	/	TRUE	1788793485	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTQnidDZDyuzzc9WHsgqslgJBBUql5b41I.%26dt%3D1754076548228
+.netflix.com	FALSE	/	TRUE	1788793485	NetflixId	v%3D3%26ct%3DBgjHlOvcAxL8AmXETUQQzL89fGlFCjexCnZjpY7E3RKwj8z4GVY1LICJ_WDiBJKwb-JjCyWJE_zEaVbcb-X7UxV7K3xVqQx1mQah-hzcKuUpMh01ILh7TM87VM5YePb5t5FIRpFM8hOdagwb4VadRaJzSSGCda7-IcVKJ26tkKAODtrg0IP0TsO6ow8NAFQh6ubaEB-muiAluCuxM6gbXn1EnsaWlrhX48QkVKc6C6kMyGt4fwt8tAFgjOgA1_m7DTpKshFxjf_ZH6iW5TjWT_fFA4wQM2MS2vsYA5jIuzTXOCSUeqjYlr1u49Q_yDnGm17Bo6dwx1MktoPaL-7LuUxQrEkXQacdC5jC-z0xGJBPkx4yliwUaooB6btkkVNx8zJPC3tD5wH_67O64U62IJlnZjySf9XWKtMH_ns2q2x7TCln6bopn0wpantaKnijQVV1i5aVd3-_ge8-X2EpifJ9dlvU6mjhDzcj3dWNW1gh3eV__AgOdK3MoejaAYzcuZvpBZBVGAYiDgoMVDrdFFqHhNRlQK6Q%26pg%3D2HORL5FFGJHNVMR4IJEUZXVBFQ%26ch%3DAQEAEAABABRErz3LhQjyhBk57jUzr_UMxVMyq0En4mM.
+.netflix.com	FALSE	/	FALSE	1788793485	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Aug+01+2025+21%3A29%3A09+GMT%2B0200+(heure+d%E2%80%99%C3%A9t%C3%A9+d%E2%80%99Europe+centrale)&version=202506.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=b710c6a9-41cd-47e0-9ade-1ca4266f8dee&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A0%2CC0004%3A0&intType=2&geolocation=FR%3BPAC&AwaitingReconsent=false
+.netflix.com	FALSE	/	FALSE	1788793485	netflix-sans-normal-3-loaded	true
+.netflix.com	FALSE	/	FALSE	1788793485	netflix-sans-bold-3-loaded	true
+.netflix.com	FALSE	/	FALSE	1788793485	profilesNewSession	0
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

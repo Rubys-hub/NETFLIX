@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Alex
+📧  Email:          sr.alejandrofuentesq@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   enero de 2025
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          462 305 4343
+✅  Phone Verified: No
+
+👥  Profiles (1):  sr.alejandrofuentesq
+🆔  User GUID:      VS4UD4NXKVBU3DGQOG6WFSVH7U
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAYh7JHEVfJ3FicPZd5hLtTqi%2BcKX1YVwZUPmiBDRlXR8kAzutxWgsAROrngPEQMZXWyZSgnDkxB3D6DwEXHb9wcc9YWues5VVs2cR%2Bq5Hn%2F9kC6rXUnbZsJ253Id9CrGu2SNoUo6WNKthdmP31jbKMYtzhKvd2YQvxQ3GxJwDBTVm0KUjT%2BvqDq34EnQIXfEnFLx%2FaR6%2FPIPcMzVeoOy0vHX%2FTGYqO4wEzDexHdvHwqZRDmtSGfVzM4if4ZC3MC66XA2GAYiDgoMBbLpb%2BhXnpo%2BE3rU
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAYh7JHEVfJ3FicPZd5hLtTqi%2BcKX1YVwZUPmiBDRlXR8kAzutxWgsAROrngPEQMZXWyZSgnDkxB3D6DwEXHb9wcc9YWues5VVs2cR%2Bq5Hn%2F9kC6rXUnbZsJ253Id9CrGu2SNoUo6WNKthdmP31jbKMYtzhKvd2YQvxQ3GxJwDBTVm0KUjT%2BvqDq34EnQIXfEnFLx%2FaR6%2FPIPcMzVeoOy0vHX%2FTGYqO4wEzDexHdvHwqZRDmtSGfVzM4if4ZC3MC66XA2GAYiDgoMBbLpb%2BhXnpo%2BE3rU
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Alex
+📧  Email:          sr.alejandrofuentesq@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   enero de 2025
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          462 305 4343
+✅  Phone Verified: No
+
+👥  Profiles (1):  sr.alejandrofuentesq
+🆔  User GUID:      VS4UD4NXKVBU3DGQOG6WFSVH7U
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCATNX6AoX6o48Vj%2FEJTzctqxAqHSep8NDV3GQV1LkIkvL2xuGhgqtF3pG5YWvZN7GsEbwIUUOwVr%2BZXEH61DzbJjxeldyNu0UYEME6UzsrfZflj%2BOVmt5I0zxWmhhEyV23ykRf1ZTG6rj2lHxBe0e5IQ0xe8ha9RPYxpHZXtLUs3XrDMIPPXxfccZReO7y1lCYqZ4gg55OHcEhD%2FZajs1wOVYmQ8SnhUskghSGyr9AKRAbxW9yQ8arXuAc97V7U%2Bj1NWEGAYiDgoMfvJU68oLB3tcSmEt
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCATNX6AoX6o48Vj%2FEJTzctqxAqHSep8NDV3GQV1LkIkvL2xuGhgqtF3pG5YWvZN7GsEbwIUUOwVr%2BZXEH61DzbJjxeldyNu0UYEME6UzsrfZflj%2BOVmt5I0zxWmhhEyV23ykRf1ZTG6rj2lHxBe0e5IQ0xe8ha9RPYxpHZXtLUs3XrDMIPPXxfccZReO7y1lCYqZ4gg55OHcEhD%2FZajs1wOVYmQ8SnhUskghSGyr9AKRAbxW9yQ8arXuAc97V7U%2Bj1NWEGAYiDgoMfvJU68oLB3tcSmEt
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Alex
+#EMAIL          : sr.alejandrofuentesq@gmail.com
+#PHONE          : +524623054343
+#EMAIL VERIFIED : Yes
+#CREATED        : enero de 2025
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : TELMEX_BILLED
+#EXPIRE         : 2026-12-18
+#DAYS LEFT      : 136 Days
+#EXTRA MEMBER   : No
+#PROFILES       : sr.alejandrofuentesq
+#CHECKED AT     : 2026-08-04 08:57:07
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1778548508	nfvdid	BQFmAAEBEF2x3DF85VzJYUHuIFz2NtJgVU5gOegAabipQT5DraG9mtPI28HtRFEvJQQEpaSQ_LzkAzu1RW01caXfv8-rbU_tETqLbs5_ewWIkRR5h-YF2ScFXCb5-EahRbUBpvF6-bo_eJ1XBHjKDtLzNOjQOh3C
+.netflix.com	TRUE	/	FALSE	1766054604	flwssn	ba2f073f-98bf-4b24-9380-0caf55ffc919
+.netflix.com	TRUE	/	TRUE	1797579819	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSASALq5gI4apmCDOn8jLl5XsVbvBnfVFE.%26dt%3D1766043818506
+.netflix.com	TRUE	/	TRUE	1797579819	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKEA5rxyDbW7kHOE9BCjpJSJ0dCPjHNqSS7GrsPTfStUWYn9vuTh-1YC4G3K82oG8AMvSFWIBwkS_3SL2oFnXtTWL9G4EHdbAQVLVa7P29IreMN-YikBLlOrVydHpuj35J7NZKrGFMuOCypOIdGZ9jtLyEfy6Lb5ZQw8jXObe9GwL1irdb0V_nwSceC5RJr60kshFJB41_3uzfZbIoaMEssP7sgxQ2Fuo4n0qjAFpcsG3yl31b9J4zlqs6jVFOZFJMCJFjCSr0GL0D7brVf2ty1dJSOuTe6zi4WNaVmMAqSpNHX5qDIFxCMym1wbnt7kvGnmIzu-Pnh-8NsEizndyjS6h9h0ikiqJRfaIyJddkQvgNsFXpx0f7VvTckCqcCMNZK9s8Dkdb5m9BmraZu5FsjkLVnOpWefPRmfFvONTVeRVLHO5BoEazDfX1wuqsfR4RO5ZCSxsHD96dlvkOeUS_38NU3eE6fHzA8gaxm_CCQvlFxFA0RmRXNHL6yT_DPharAbyAo7JgYBiIOCgwGgJM455Dh3Ow_JWs.%26pg%3DVS4UD4NXKVBU3DGQOG6WFSVH7U%26ch%3DAQEAEAABABTxZPHiEsKLDc3JRN5K2Bj4Stq7Nf3irP4.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

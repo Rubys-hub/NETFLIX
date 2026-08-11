@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Miguel
+📧  Email:          aldacavalcante052016@gmail.com
+🌍  Country:        Brazil (BR)
+
+📋  Plan:           Assinante extra com anúncios
+💰  Price:          N/A
+📅  Member Since:   março de 2026
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Miguel
+🆔  User GUID:      FGHQB4B5PFCDRAAK3OG5VLF5EQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAQPrTlgerZVrW2TuE2QBL991Eph0FGoU5XnpkhnbMA7AmPq%2FJO%2Fh%2BDXLkaWHyNLpzRURr8J0kS%2B%2F8OEgneEhwVW9vzi3FakEnIL9h%2BXm%2BKumTe2EgTA8Rt4gjzOZHdUAWZ0BYQOBnaNJEYe%2BR3zj4rFMtzJgSEyzK%2B1ysWQg25EN7CQL%2FBvJJd1h%2FtnIvdgcgUlBXihPC4pTdBgXnaR4kFRx%2BWpYNmril4t2%2BF1U4kblrq7ND6h3Wd%2FQvCfpze3nUUbNGAYiDgoMRfl736IJCSaHBTYm
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAQPrTlgerZVrW2TuE2QBL991Eph0FGoU5XnpkhnbMA7AmPq%2FJO%2Fh%2BDXLkaWHyNLpzRURr8J0kS%2B%2F8OEgneEhwVW9vzi3FakEnIL9h%2BXm%2BKumTe2EgTA8Rt4gjzOZHdUAWZ0BYQOBnaNJEYe%2BR3zj4rFMtzJgSEyzK%2B1ysWQg25EN7CQL%2FBvJJd1h%2FtnIvdgcgUlBXihPC4pTdBgXnaR4kFRx%2BWpYNmril4t2%2BF1U4kblrq7ND6h3Wd%2FQvCfpze3nUUbNGAYiDgoMRfl736IJCSaHBTYm
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Miguel
+📧  Email:          aldacavalcante052016@gmail.com
+🌍  Country:        Brazil (BR)
+
+📋  Plan:           Assinante extra com anúncios
+💰  Price:          N/A
+📅  Member Since:   março de 2026
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Miguel
+🆔  User GUID:      FGHQB4B5PFCDRAAK3OG5VLF5EQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAWXZleRu7SpatOtSIl%2B5d%2BqJ3sm6TlAzy%2B0tmize4SND3SvtZoDBm8RoTjJa%2Be1ZRN4DPrVNulwgVk98gr614eUQpmIEA86s%2Foups8FKOC8c4%2BESMZ8%2Fzo%2FfeHSlaHcgdrSVZOk87tBCinA3SzQCLoGQPiBqHw1sKJ5ATj8kdc7m66KnO8h%2Fp2rvwujgSLTiewcbtgWDu2FDFYtg%2BPnNzBmhh%2F4gKEiXbF1Guf6bQTvk4NTUST9dz7GnFnqGYmVF41f2GAYiDgoMc9CesvKTL05St9JS
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAWXZleRu7SpatOtSIl%2B5d%2BqJ3sm6TlAzy%2B0tmize4SND3SvtZoDBm8RoTjJa%2Be1ZRN4DPrVNulwgVk98gr614eUQpmIEA86s%2Foups8FKOC8c4%2BESMZ8%2Fzo%2FfeHSlaHcgdrSVZOk87tBCinA3SzQCLoGQPiBqHw1sKJ5ATj8kdc7m66KnO8h%2Fp2rvwujgSLTiewcbtgWDu2FDFYtg%2BPnNzBmhh%2F4gKEiXbF1Guf6bQTvk4NTUST9dz7GnFnqGYmVF41f2GAYiDgoMc9CesvKTL05St9JS
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Miguel
+#EMAIL          : aldacavalcante052016@gmail.com
+#PHONE          : N/A
+#EMAIL VERIFIED : Yes
+#CREATED        : March 2026
+#COUNTRY        : Brazil 🇧🇷
+#PLAN           : Extra Member with ads | HD | 1 Streams
+#PAYMENT METHOD : N/A
+#EXPIRE         : 2027-05-29
+#DAYS LEFT      : 298 Days
+#EXTRA MEMBER   : Yes
+#PROFILES       : Miguel
+#CHECKED AT     : 2026-08-04 08:50:21
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1811377617	nfvdid	BQFmAAEBEGVs3ktZ-KlYBOXjw7uDkfBgHOlQ-XQmgSJMxuXVJgSIe_c4OdgIBCK0ZEqHTFX4OipZWVMg-owxtXG2IhvWs33hofuk-5a4QDK5wNw1k7Rx6SIqxpfhP4cpF4ExSQ44CmCo-7-U-VhAFic_QBdAZrQn
+.netflix.com	TRUE	/	TRUE	1811629773	NetflixId	ct%3DBgjHlOvcAxLUA3cZJJ4jOnP4FlPa_Qe0doF8_ga7zdGKKsIk3vEDJxF4apgKALsHxx-6b1iXwVfvOr6uaZeZkIS_VYAB8Ktfqrvwrxehnh-vu9tXRIl5FjbVuBEextei16Czk8hTji9DVVodTx3hjaYBaLVbK3G6D4LG1mWXW6ZN0o0d-9dL_srnIje2b6GMfTrtzRLBCnlJ2EDglBQUmlxzdgcQO2xCd4qpIbAXMsLTrFxZE8-6YF8PGN-CsbB267JgCB6OrMprD830KgdUyNoSCj6AKqHy_XFcUNxZE8ESt8hFQkUCp3zBdTD_cHzzJrgxiAgKKFatrtUYojMgOF5T6td_mzSQRNtQ7VZX5tVHCgnA78tYHSfqXhjGSYYUzzGO9ysdYFIoKh977HNhgnEMXSxeYRbo-p2LBjUaJxvIAVHzGCmEWGgyYrf8yLy9y8x1IZsFWw9Fmk3djZvOh2Piedjp72FFdsZr7sNsc-v3KRfABZJmMGKYHc26p8KJpfayW-L0TC5J_RhQY1SNh2giysPj223Z_h3I-fxccq_-CsqshyM41bRBObDyawijiPLCABu1W_7w4WVVF88ubpgFHZM8GUeg4ltsUb6CqCz0oC8CfkhHHTdrkZWDJhgGIg4KDG2fMvtwtK0UodXHRA..%26ch%3DAQEAEAABABSQ1qJxsEm3P36_WatTzNCfH_Xd1sgz39I.%26v%3D3%26pg%3DFGHQB4B5PFCDRAAK3OG5VLF5EQ
+.netflix.com	TRUE	/	TRUE	1811629773	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABREeIaiuNB2QFhBeVKtr3TPGEgrX5y1tqc.%26dt%3D1780093775238
+.netflix.com	TRUE	/	FALSE	1811629879	OptanonConsent	landingPath=NotLandingPage&datestamp=Fri+May+29+2026+19%3A31%3A19+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202604.2.0&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&hosts=&fclco=&consentId=05aa6256-ec42-447c-b7cf-70f97180d3c4&interactionCount=1&isAnonUser=1&prevHadToken=0&intType=3&crTime=1779841641808&isGpcEnabled=0&browserGpcFlag=0&isDntEnabled=0&geolocation=BR%3BSP&isIABGlobal=false&AwaitingReconsent=false
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

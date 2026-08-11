@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           01
+📧  Email:          23568@naver.com
+🌍  Country:        South Korea (KR)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   November 2024
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     NAVER_BILLED
+
+📞  Phone:          010-2869-8035
+✅  Phone Verified: No
+
+👥  Profiles (1):  01
+🆔  User GUID:      KQSRL42QLJFH5FXSSG7PS5CQ2A
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCASN1YHWBwFUDbxXVpndUAZy5v3yTjBh28v8rVP2wK2LkLfGELDEvmrj43xoTzJ8ZBWSTPafwFowGMBXsiMTjnPyTzelm3h3k8fHFCOKM0Gd8R7TYA1j%2BQCuxi3RBsbd6kTXOKbyIfZS4bsGARSNx36L7c9UyG8sBJruNGMKp9nLv94AgtFz8ypTHWM%2FoVM1AP4paHcdjqeyCb8G2G8p0U4NMqyDVo8W35xVi8ZSWCs9mxFT9ci9cC19HE%2BxYHw%2BnNi93GAYiDgoMkF1P0WaDSjbangxw
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCASN1YHWBwFUDbxXVpndUAZy5v3yTjBh28v8rVP2wK2LkLfGELDEvmrj43xoTzJ8ZBWSTPafwFowGMBXsiMTjnPyTzelm3h3k8fHFCOKM0Gd8R7TYA1j%2BQCuxi3RBsbd6kTXOKbyIfZS4bsGARSNx36L7c9UyG8sBJruNGMKp9nLv94AgtFz8ypTHWM%2FoVM1AP4paHcdjqeyCb8G2G8p0U4NMqyDVo8W35xVi8ZSWCs9mxFT9ci9cC19HE%2BxYHw%2BnNi93GAYiDgoMkF1P0WaDSjbangxw
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           01
+📧  Email:          23568@naver.com
+🌍  Country:        South Korea (KR)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   November 2024
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     NAVER_BILLED
+
+📞  Phone:          010-2869-8035
+✅  Phone Verified: No
+
+👥  Profiles (1):  01
+🆔  User GUID:      KQSRL42QLJFH5FXSSG7PS5CQ2A
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAdezFaImqEiXAFt8LjyRiyiLVuhAOPvRHMEhDiaV6OrJdDgG6DZ0M%2FgXDf5WWmSi4EWC8aXGcLtDqhRy%2BvJ8MCk2t%2F%2FPEM691R9Sd3C1anEZOiHs5pr73bojZwlgTLdYy1QYUuRMvYF6S7YxqUqAPPuGVgg3nzO1cyYB6DZ5giEyGgogZJf3VlnQHrcUHvK2bBekMwpxr7Iu7p%2BSUPjGSyKI4X11wpAfEZBDCNfbkJ%2FXj6mrMzE2hCTYnvggPvGrwkPKGAYiDgoM8QbKtvFNIfjEzyhJ
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAdezFaImqEiXAFt8LjyRiyiLVuhAOPvRHMEhDiaV6OrJdDgG6DZ0M%2FgXDf5WWmSi4EWC8aXGcLtDqhRy%2BvJ8MCk2t%2F%2FPEM691R9Sd3C1anEZOiHs5pr73bojZwlgTLdYy1QYUuRMvYF6S7YxqUqAPPuGVgg3nzO1cyYB6DZ5giEyGgogZJf3VlnQHrcUHvK2bBekMwpxr7Iu7p%2BSUPjGSyKI4X11wpAfEZBDCNfbkJ%2FXj6mrMzE2hCTYnvggPvGrwkPKGAYiDgoM8QbKtvFNIfjEzyhJ
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : N
+#EMAIL          : 23568@naver.com
+#PHONE          : +821028698035
+#EMAIL VERIFIED : Yes
+#CREATED        : November 2024
+#COUNTRY        : South Korea 🇰🇷
+#PLAN           : Paket Standar dengan iklan | HD | 2 Streams
+#PAYMENT METHOD : NAVER_BILLED
+#EXPIRE         : 2026-10-25
+#DAYS LEFT      : 82 Days
+#EXTRA MEMBER   : No
+#PROFILES       : N
+#CHECKED AT     : 2026-08-04 09:11:00
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1791904892	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Oct+14+2025+00%3A21%3A32+GMT%2B0900+(%ED%95%9C%EA%B5%AD+%ED%91%9C%EC%A4%80%EC%8B%9C)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=5680423e-7b7a-42e8-90cd-75083006b6be&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1791904892	nfvdid	BQFmAAEBELL2o1o8DMOWw7EkChHVP0Ngves6FJlYN1r9nj-BvbhXZAXrg0fOHm6fZ09glB2pLbcQidQJosa9FhkkDOVjoetTtdNLoJuXllkVUckgPGPKy5oPCD5auNZc4ia8OyltCaPOy1knewdyEaVN0XqOD_3v
+.netflix.com	TRUE	/	TRUE	1792921496	NetflixId	ct%3DBgjHlOvcAxLvA5QJe16Ijs7CqkLqYL3NA-KP_BKFmJkmUsQrm5JE1Lag-asgPA-CbKSyfV-t1-cGqg7UjLWsITlqcnZM-6VncXZ-Zwn-eFmV9e7zQ6GLqqHvAkCgXioHhT4RNGB2B8TtMIhkm2VVOeSugH8vhKGOivwo2IkVnbOz7573Q1DyvmY0-Uh3pvaQCA_fhlN0kInknO5ApDsLarK7dFYLx_5xVx38UT0oVvKQUrNcstkpe2XZcQvjSr2N6_KRBsR8__wWqSisIlQhnJBMIerdJPnQllR63C3WIYqI98ifJd3PLRc36QsGTZYLJpseq3bwy7noQ2mFTMh2gVd_4STXh7mdqUjkYn89hKHsV_Bs_SMOijMMN7HsaGe0JkldcPiS5lcObBuPrfOWyOoVGoJ2FQChsSPoh-tS1Zq8xyw7kwSzA7v7YRog6mN8JG-Vu_x0aXvbDgmih5413m1-im54GZ2MOJvgEKQ6FGrzJjn9EUjZM3EZh4o7P343Q2WWcJaDrL-Cb0G2LYAyEkk6X9XpnPS2TfcVu2u-czpSq4vtBgvvQ-xW0ddhdRs9vI6t88XmkQJg5uhB_7De4CYIFGo_sfSj9_FKgkOdCQVvxS1TFvUnVcU88KqG8qnBVUXdp5uCpjha3J1N2dLCD5eAbQsp8RWtGBgGIg4KDDWjPuDvfopZP2w0bQ..%26ch%3DAQEAEAABABRTQYqLHc_sFYMf0yPnPUsVFgsoNG0wtaU.%26v%3D3%26pg%3DKQSRL42QLJFH5FXSSG7PS5CQ2A
+.netflix.com	TRUE	/	TRUE	1792921496	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTLpaaaKpyZaJePKR8ljhVcoPX0DgyMkQg.%26dt%3D1761385499812
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

@@ -1,0 +1,107 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           mk
+📧  Email:          mouhamedciss436@gmail.com
+🌍  Country:        Turkey (TR)
+
+📋  Plan:           Standard
+💰  Price:          289.99 TL
+📅  Member Since:   May 2023
+📅  Next Billing:   August 15, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    3869
+💳  Pay Method:     CC
+
+📞  Phone:          0535 573 74 41
+✅  Phone Verified: No
+
+👥  Profiles (1):  mk
+🆔  User GUID:      HUW45L5I2JFZVCGHFSABUD5KXE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLEAcPUb2fsCzPQ8WEtNbasCaUgeh80tBfolaJkiNCZ3%2BiSyvWbGOQY4Ei2L6yCcJbr2pNoEdgGh6qBEFQyp2qlYXxdu%2Bnb0Aq6G2d6GXgG1nNWw0OShXgBjaFpeO87IS62sSka9Ia%2F62Z%2B3D5%2FB3dBDL%2F%2BVXgPJCqetZb4U4QA2rJdZQSORqBn7f06LJSA7nCOZjIIry4b50UOHiJEAktJ35hyj2X15gwgbuIKiCE3VMcIh3D9yEAK4tf4VMflI%2BigRoLMdmYYBiIOCgwzxsnpuxZfozAZmfc%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLEAcPUb2fsCzPQ8WEtNbasCaUgeh80tBfolaJkiNCZ3%2BiSyvWbGOQY4Ei2L6yCcJbr2pNoEdgGh6qBEFQyp2qlYXxdu%2Bnb0Aq6G2d6GXgG1nNWw0OShXgBjaFpeO87IS62sSka9Ia%2F62Z%2B3D5%2FB3dBDL%2F%2BVXgPJCqetZb4U4QA2rJdZQSORqBn7f06LJSA7nCOZjIIry4b50UOHiJEAktJ35hyj2X15gwgbuIKiCE3VMcIh3D9yEAK4tf4VMflI%2BigRoLMdmYYBiIOCgwzxsnpuxZfozAZmfc%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           mk
+📧  Email:          mouhamedciss436@gmail.com
+🌍  Country:        Turkey (TR)
+
+📋  Plan:           Standard
+💰  Price:          289.99 TL
+📅  Member Since:   May 2023
+📅  Next Billing:   August 15, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    3869
+💳  Pay Method:     CC
+
+📞  Phone:          0535 573 74 41
+✅  Phone Verified: No
+
+👥  Profiles (1):  mk
+🆔  User GUID:      HUW45L5I2JFZVCGHFSABUD5KXE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLEAUIfyLc2yDel%2FCirbF1egAFnm6WXTlN712ejue5%2B5cpUdt%2BqmT97NcwDWxEYs%2F19zuU7vRj18lSwTcq7xQrXAblhaVJnfSGylsUMmRmwAvVHN2Tu2U7w2UGUX19bUIL1wnDEMT4SikE8tnGGHkeJJKQQnftZ%2FrmfAx5QgRNUcaKo00UCRi4OWkDLdMvlXV%2BqHUW4vfeZUCjAu%2FolKOK76zcVn%2BZASxP8vP3X9HAAm4HLaEFINld4%2FLcvCyHMc1DVhrq%2F1PcYBiIOCgwxs7qOPfJfxWtD0zg%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLEAUIfyLc2yDel%2FCirbF1egAFnm6WXTlN712ejue5%2B5cpUdt%2BqmT97NcwDWxEYs%2F19zuU7vRj18lSwTcq7xQrXAblhaVJnfSGylsUMmRmwAvVHN2Tu2U7w2UGUX19bUIL1wnDEMT4SikE8tnGGHkeJJKQQnftZ%2FrmfAx5QgRNUcaKo00UCRi4OWkDLdMvlXV%2BqHUW4vfeZUCjAu%2FolKOK76zcVn%2BZASxP8vP3X9HAAm4HLaEFINld4%2FLcvCyHMc1DVhrq%2F1PcYBiIOCgwxs7qOPfJfxWtD0zg%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : mk
+#EMAIL          : mouhamedciss436@gmail.com
+#PHONE          : +905355737441
+#EMAIL VERIFIED : Yes
+#CREATED        : Mayo 2023
+#COUNTRY        : Turkey 🇹🇷
+#PLAN           : Standard | HD | 2 Streams
+#PAYMENT METHOD : CC (3869)
+#EXPIRE         : 2026-08-15
+#DAYS LEFT      : 10 Days
+#EXTRA MEMBER   : No
+#PROFILES       : mk
+#CHECKED AT     : 2026-08-04 08:50:17
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1797461903	nfvdid	BQFmAAEBEG2FoNS3jRYU0DW57snEyUFgeJDWnpwEZXTaWSR8lNs02LAEg5YtSl_XE7_7kCvFnZ_ac5Mumw3hgAMNe2Tjs3BoDQ39YsqInQI4p9ThGt06U3t5A_MtQz7BKyfu4MKJWJkKllcU0Up3sxyuwz0pOEUc
+.netflix.com	TRUE	/	TRUE	1797461903	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKIA4mWDvnJLt9RYyMN9ekcl5gbMW80dGecFtntMH8oZSdW5q0x7GZA7uhKue9QRQhu2wnWBhZ-EQVljGM1QNUqMWeVxZBnom7vHf8bLh1sTStyjmLsMC_MAPNQvptKPi0Po-UESLrnsfor5oBxdSLdQyRHzqgJbOM3l-1uIrTGsFHx0Tz4e1HBl9oKJgSpMQX1RpEhut6aTP0qqjTpWURSJNrlp6uMFKkKClP1aocQq8mOOIurJF7pJtWCPOW4VKR6A_N3uhZKslGHczXkZwRqimERKAK3jev7a0kVAcoJvqvckD3PQ_q43rNL9zVmIc_BAse8BEBuJPQZ0geFtOLtSd12M5oRvNJEEnRWPBd-O3d7G2wFgykKx0kzfHQDE73lTsCMXzHULQtXGt-qqVPvh-IEqTT6WszGwnAIGZrzNhXwbx6ckFOsvPD1MeFGiOIxmX7TTAeJOguW5AqdGKZPN4EUg_STf4Ku-uDio3AGMpeW1m5OXSH-73TlTT5qc6_DxkEmJKx63A0JGAYiDgoM_6vkU08EO2k28Lev%26pg%3DHUW45L5I2JFZVCGHFSABUD5KXE%26ch%3DAQEAEAABABQ8UhRkQMju8PIq5RhQYlQm7EygxYdhjcs.
+.netflix.com	TRUE	/	FALSE	1797462368	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Dec+16+2025+23%3A06%3A08+GMT%2B0000+(heure+moyenne+de+Greenwich)&version=202510.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=e3e69024-4851-4b21-aec0-a74fc5703a77&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1780078886	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1780078886	netflix-sans-bold-3-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

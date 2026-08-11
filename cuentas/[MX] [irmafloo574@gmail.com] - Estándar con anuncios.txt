@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Jovana
+📧  Email:          irmafloo574@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   junio de 2023
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Irma
+🆔  User GUID:      O3FFF6XHAFC2VCP5U3L2NPPL5E
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCATR4So2sJbHM5yWikpDbdez14ZX5TwjZBEY%2B8PceLuXF8kTdFnUpMEoLO0adIr%2Fl2V2ePGZKwM39xOh9NsqpLbC8cT3Eizj0vSxQFnDTm6SeK2jMEOX3M%2FvntXxZipcOM92RUhB4t2qnP8mu5lV9AonfxIrv2%2BIA6m5rW9iYbDCOEs%2BeF1ntfkUtU9Tp9PK8Y621ZPJ1XSW%2FPPsgxmF%2FU0CGSiMBoFtRQaXkeiVdm6IY%2BvAnXBcI0lDVmMxIPSpjl%2FycGAYiDgoMlEGHg8PDtgorVu2X
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCATR4So2sJbHM5yWikpDbdez14ZX5TwjZBEY%2B8PceLuXF8kTdFnUpMEoLO0adIr%2Fl2V2ePGZKwM39xOh9NsqpLbC8cT3Eizj0vSxQFnDTm6SeK2jMEOX3M%2FvntXxZipcOM92RUhB4t2qnP8mu5lV9AonfxIrv2%2BIA6m5rW9iYbDCOEs%2BeF1ntfkUtU9Tp9PK8Y621ZPJ1XSW%2FPPsgxmF%2FU0CGSiMBoFtRQaXkeiVdm6IY%2BvAnXBcI0lDVmMxIPSpjl%2FycGAYiDgoMlEGHg8PDtgorVu2X
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Jovana
+📧  Email:          irmafloo574@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   junio de 2023
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Irma
+🆔  User GUID:      O3FFF6XHAFC2VCP5U3L2NPPL5E
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAczRJvXfk5ij7%2BDBBVsPjUSD70NPfH06XFnnv1DNuZJmkEhVAq7W2HJWYpbKN1exoeefI34QWnL1MtR%2F0lL%2FnXpfv93DbSrLz739ZEeAi0KU46p%2BNBrV5H3%2BVWhIqWYN5XeTtp%2FjuN48yf9I90RSPCfYymdHaQ%2BHK2uqfA4oAozBLrbkBmMkZxNxe7Yj0b7shaK86DSghByPjJ5eQqj2M2%2Fld%2FCd56Q6Qxdw%2B0uwkzsQoEfZbKoIarwIEEnyPcnMqzMNGAYiDgoMd9IFKWPdER%2BaKRTX
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAczRJvXfk5ij7%2BDBBVsPjUSD70NPfH06XFnnv1DNuZJmkEhVAq7W2HJWYpbKN1exoeefI34QWnL1MtR%2F0lL%2FnXpfv93DbSrLz739ZEeAi0KU46p%2BNBrV5H3%2BVWhIqWYN5XeTtp%2FjuN48yf9I90RSPCfYymdHaQ%2BHK2uqfA4oAozBLrbkBmMkZxNxe7Yj0b7shaK86DSghByPjJ5eQqj2M2%2Fld%2FCd56Q6Qxdw%2B0uwkzsQoEfZbKoIarwIEEnyPcnMqzMNGAYiDgoMd9IFKWPdER%2BaKRTX
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Jovana
+#EMAIL          : irmafloo574@gmail.com
+#PHONE          : N/A
+#EMAIL VERIFIED : Yes
+#CREATED        : junio de 2023
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : TELMEX_BILLED
+#EXPIRE         : 2026-10-06
+#DAYS LEFT      : 63 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Irma
+#CHECKED AT     : 2026-08-04 08:56:47
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1780800171	nfvdid	BQFmAAEBEFTqdMgEEKovdrgUe56whihgvCXtocn_tb2K23mmV3ftvjSAndOL8c8Jwd1Kn8_euLQTZ8-WEwLXZ_Xb0CYoR1TvUOdgHDuZaaIK157KD1XGUTURtqjlkpSa1KkC-bmOd5a40Lh9fkBOezf4N92y85yX
+.netflix.com	TRUE	/	TRUE	1791272794	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSNmiWLDJKNOPQFe19FgdERerCtx9NsjGo.%26dt%3D1759736794980
+.netflix.com	TRUE	/	TRUE	1791272794	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKBA95kvI_oxghM5quY4B1gxh6sh68FWaKHV7sfFXc0tbDdy1gKGvPIwyJbLTgAClIjGBSgGr0WY8yn-_4gKnkApsPThPw01vgmgDucN83j3u9gymrn5sn7UcvpM97ZmZMCYSByGRRTD5CMaf_sZPARuKBAQJcoEwbEu3Eu-XgdyrrQEsnvWSUHTRuN60DGgXLQaaOb2ZsmUxUH2OXAR2Kl5lCYYVHJq9d2qkqaKQ8_F8PBocWKjB6ABg5yf_N9c9r-BQIPg-bY1kB3M4Lm94l-zq9B4oHQFGV8p8puhztJqe-tZ7_0exzzaDs-4St0w3qetj0L8BnX1L-038Z3g8B_5CiLlWvS8zWIeMIHuTU_UIDHmJmzNKSbJOMCo5SN8sqflmNH-Mexx_FILp8yX5AOfXu96Oa7P_VJ5peTHCnnDfjYIAiGqVODT_a0dqiXq_rQFeNrsLN9pOl82PF_yRE3AvmmlD2e6gM5w9ayK-ri1_TNntu3DZvr1eGSkdLHjmbi5AUYBiIOCgyyHvBclMnb5TTiR-o.%26pg%3DO3FFF6XHAFC2VCP5U3L2NPPL5E%26ch%3DAQEAEAABABTzQc8-25HpmMfrs8TOTbuOjjY0qRTTRh4.
+.netflix.com	TRUE	/	FALSE	1759747598	flwssn	ceaabc79-4176-49f0-91fe-9d5082ddc435
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

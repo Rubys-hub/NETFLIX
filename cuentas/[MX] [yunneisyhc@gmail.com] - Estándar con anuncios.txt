@@ -1,0 +1,109 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Yunne
+📧  Email:          yunneisyhc@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   julio de 2025
+📅  Next Billing:   12 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    3399
+💳  Pay Method:     CC
+
+📞  Phone:          998 187 9424
+✅  Phone Verified: No
+
+👥  Profiles (1):  Yunne
+🆔  User GUID:      SR62RYKWC5HLTPZJT3CMBPL7BQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAVyT0%2FaW64oD9SEgvtPgMzB26N7Rl1VeLrs3oXfDu5mZLCbG4%2FqTb95uWKdPKbAH8G1v46zKhPYCD0JebcX8F0AEEgiswKnaqxVJGKvCuoe0t4d7pBCgwb4HIQn2lE2dIJ67NUdspCaz8taZi2CBxHHZtUHteQ3Lzd3NNRhvydkfbrHXtRk18w25Cvfrg7ThhXjGdyGktXIj7lTvaEZr%2FW7tQHMPwpgFJwSLC%2FIYn4qyM1LBSq2kdRI18tuSUJOyFBuFGAYiDgoMSLQI%2FVM%2BZBW%2Bk0le
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAVyT0%2FaW64oD9SEgvtPgMzB26N7Rl1VeLrs3oXfDu5mZLCbG4%2FqTb95uWKdPKbAH8G1v46zKhPYCD0JebcX8F0AEEgiswKnaqxVJGKvCuoe0t4d7pBCgwb4HIQn2lE2dIJ67NUdspCaz8taZi2CBxHHZtUHteQ3Lzd3NNRhvydkfbrHXtRk18w25Cvfrg7ThhXjGdyGktXIj7lTvaEZr%2FW7tQHMPwpgFJwSLC%2FIYn4qyM1LBSq2kdRI18tuSUJOyFBuFGAYiDgoMSLQI%2FVM%2BZBW%2Bk0le
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Yunne
+📧  Email:          yunneisyhc@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   julio de 2025
+📅  Next Billing:   12 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    3399
+💳  Pay Method:     CC
+
+📞  Phone:          998 187 9424
+✅  Phone Verified: No
+
+👥  Profiles (1):  Yunne
+🆔  User GUID:      SR62RYKWC5HLTPZJT3CMBPL7BQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCARW2LRyWehY%2F0Ok7JGPA4DLnMFn%2FLRRx2dI91INIzg6vD2CPHkyaoeGL9wwnTlFQgpxDTTNPF33ymbimPzQIi0fds3soEv227E2EGkY54hx2K982qa1Gxyw9tvQyw8wuvZkN31AlKk7CR85nbf%2FeOryPc3YSqwFFitnFPJm13iAxWlXWMIk4MerNwAIcsF%2B3%2BofXrluLEi3xHLkAksNTLKr7G23OOsXOTxi%2BukGuUKUMk%2FeVGPre5mo0cVFi4uLFbUS9GAYiDgoMS6Q8XK225APR5IeI
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCARW2LRyWehY%2F0Ok7JGPA4DLnMFn%2FLRRx2dI91INIzg6vD2CPHkyaoeGL9wwnTlFQgpxDTTNPF33ymbimPzQIi0fds3soEv227E2EGkY54hx2K982qa1Gxyw9tvQyw8wuvZkN31AlKk7CR85nbf%2FeOryPc3YSqwFFitnFPJm13iAxWlXWMIk4MerNwAIcsF%2B3%2BofXrluLEi3xHLkAksNTLKr7G23OOsXOTxi%2BukGuUKUMk%2FeVGPre5mo0cVFi4uLFbUS9GAYiDgoMS6Q8XK225APR5IeI
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Yunne
+#EMAIL          : yunneisyhc@gmail.com
+#PHONE          : +529981879424
+#EMAIL VERIFIED : Yes
+#CREATED        : julio de 2025
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : CC (3399)
+#EXPIRE         : 2026-08-12
+#DAYS LEFT      : 7 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Yunne
+#CHECKED AT     : 2026-08-04 08:56:59
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	2527279200000	nfvdid	BQFmAAEBEC0DMGJ9pwQhaHnwI2gYAvBgQnl5NRedbjBAqt1TTH8iYdYAuIQ7KqBZRqVTfK9EYzqoQBKtRW6gm_6gnnknCwFbfhwAYdI3LCNM57DyvyOra3ujerlqOHKnD7ZlSYOPlkQC8-fWoKS6kpYzZbpmrK0L
+.netflix.com	TRUE	/	TRUE	2527279200000	gsid	ac20c9e0-e0c0-4732-8ba1-eabfb87c93e6
+.netflix.com	TRUE	/	FALSE	2527279200000	OptanonAlertBoxClosed	2025-03-06T10:20:32.967Z
+.netflix.com	TRUE	/	TRUE	2527279200000	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQivIya9AKFchz9H1N-pDjtz6PHBk0oGkk.%26dt%3D1741256433649
+.netflix.com	TRUE	/	TRUE	2527279200000	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKAAziXGnBZG7E_zh5_mNibgPAZcI4GQt4Tip0WN5CNOY0tdcM9QhS2MZfpgp516glVIVON9PHYoV-MDkf4mzUR2O6VdEclQAau_r_kPVfVYJnUWFjKbXbY_iBymc2VyqYB1k86dP80gCksKsj08f2kEA4MK03fFASi4hJOASYIwO99ldfBH1TncxVSmHO-MXFcM7Mb_XkAkQP10aT3xpBPCsmWHmcCon0eQzLye4-Mnp30VJe2_RRrp-2U_3lq3iI0fUduQWRo2T6M-mBFiuvL3YUvbVM3tSkQH-zIMfzQRMBfADCbpFg8OyqyVGgg231XNFJC4FUXmtWYdvWAMNRXg84e40o8bLgbdA1MwsJFVKCX9CixDsE1q92K_fkU9Fxx18jb-OXACgtQlL3zgyVeLjvClN27_T2rxofTJoE1XO3zJ1QOPA04j0RbY27yb7MD3G19dBn6JfNST0_vJ-8Guac3PcpK4yl3EvockQFb36wOMaskBh6jCwm3ECU4r6uIkBgGIg4KDOfRBJFPj8j-tTD7LQ..%26ch%3DAQEAEAABABQrr5vUk2LYIliKUC140sPxKKHmG888fA4.
+.netflix.com	TRUE	/	FALSE	2527279200000	flwssn	8708f9b6-8367-4156-a45a-589837a396aa
+.netflix.com	TRUE	/	FALSE	2527279200000	OptanonConsent	isGpcEnabled=0&datestamp=Thu+Mar+06+2025+11%3A20%3A36+GMT%2B0100+(czas+%C5%9Brodkowoeuropejski+standardowy)&version=202411.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=7abb2bb6-c560-4a2e-8a28-ecdc8d878b75&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&geolocation=MX%3BROO&AwaitingReconsent=false&intType=6
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

@@ -1,0 +1,105 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Emmanuel
+📧  Email:          mfonseca033@icloud.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   January 2015
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Michael
+🆔  User GUID:      AWV3SQEQZVBOFLPTKNGI4PIWOU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDAdLB1p5mWjEVyhn5R2pD%2FurzC9oED7guGWa0L3DZYgJG863E%2F%2Fqhn8NMDf1%2BVqRUmJqFLm5btAd6toh0zLUAizp34dLoEOTtI1VQlSjIAabSKZOlAELfbrNsEWTQGvO4IBNf0mx5fgMfPXMAbedu7fgOL7cj2n044DfGlxZmiqiy9Ostsj4vBq%2F6zQkWmuWVvAQXzvYYESqyy1lAeiR5ryszk50cV9CcHl8BSnmP%2FvMjnKm3NkHsjU5akFpXhTHKbQUnThgGIg4KDJKLjg%2Ba3zYgzMr9ZA%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDAdLB1p5mWjEVyhn5R2pD%2FurzC9oED7guGWa0L3DZYgJG863E%2F%2Fqhn8NMDf1%2BVqRUmJqFLm5btAd6toh0zLUAizp34dLoEOTtI1VQlSjIAabSKZOlAELfbrNsEWTQGvO4IBNf0mx5fgMfPXMAbedu7fgOL7cj2n044DfGlxZmiqiy9Ostsj4vBq%2F6zQkWmuWVvAQXzvYYESqyy1lAeiR5ryszk50cV9CcHl8BSnmP%2FvMjnKm3NkHsjU5akFpXhTHKbQUnThgGIg4KDJKLjg%2Ba3zYgzMr9ZA%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Emmanuel
+📧  Email:          mfonseca033@icloud.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   January 2015
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Michael
+🆔  User GUID:      AWV3SQEQZVBOFLPTKNGI4PIWOU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDAdFm5D0FX3%2FuuwX6zlQEHACFRn3l7XpwYqtleCel4SxIH6maBcbUBUyVQFaKMlxAkzV9IT5KjnIvgGcBIHamReYABW1CGpKhVhigxhFB2hdhSVtFLkuYLjfZSxAHZRZr%2BYyheK9VRdCUf3ws5lbeurD9kxaM9LrelcA5OBMYTBN9NNxDKrBDbVw11FiAsunSShY5WpzMNa%2FZauaEYmGaO0P4RMKBgRIwJqQ4I3f67sfa0oj%2FuK9nTe73K8%2FuOK4PAMsmURgGIg4KDDshgXSQs3LKAD%2FYKQ%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDAdFm5D0FX3%2FuuwX6zlQEHACFRn3l7XpwYqtleCel4SxIH6maBcbUBUyVQFaKMlxAkzV9IT5KjnIvgGcBIHamReYABW1CGpKhVhigxhFB2hdhSVtFLkuYLjfZSxAHZRZr%2BYyheK9VRdCUf3ws5lbeurD9kxaM9LrelcA5OBMYTBN9NNxDKrBDbVw11FiAsunSShY5WpzMNa%2FZauaEYmGaO0P4RMKBgRIwJqQ4I3f67sfa0oj%2FuK9nTe73K8%2FuOK4PAMsmURgGIg4KDDshgXSQs3LKAD%2FYKQ%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Emmanuel
+#EMAIL          : mfonseca033@icloud.com
+#PHONE          : N/A
+#EMAIL VERIFIED : Yes
+#CREATED        : January 2015
+#COUNTRY        : United States 🇺🇸
+#PLAN           : Standard with ads | HD | 2 Streams
+#PAYMENT METHOD : TMOBILE_US_BILLED
+#EXPIRE         : 2026-09-05
+#DAYS LEFT      : 32 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Michael
+#CHECKED AT     : 2026-08-04 09:15:13
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1786327699	nfvdid	BQFmAAEBEGZjua1Ft-LhS6lEMKHgOOJgLeqYyMN_8SkFersYBhkEOnz-2RgqfSNLYbHSykiwd_Kt51aeG5wmtzFfSAmWbyUNvVVaAuuVTUHDOSXNoqIOq8wTT77rDnd0BiMFq9_r2w_fnVfa37T_jkqv-79AbBzY
+.netflix.com	TRUE	/	TRUE	1788633696	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTNnZ-EHlnWdk3ezwzGgXoUslhAl0qzJdA.%26dt%3D1757097696701
+.netflix.com	TRUE	/	TRUE	1788633696	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKHAyD-tRRPV_AVfVL9ZPH7FePke5ZzhgKOoa0liuEPI-AXMHHPYq9pBTi03-jUCm6C5knJX8IxMqJPUjGemoWnphrM41cJJLuTiXZq6CPZCIg0XRT5DdPkOykOhRHBtkCAErCoYJco15g5EnUjya6qEFBqop8UegOuKceVxkNWCu1lt0W2mI79AQLxFlEPi4U_77xtltflZTajMyu8XQ_E6jB_v_W6tg8cba5hF1I7NwNSuKREoJkvE_iZrjWzker-CjFZkXT103MsdxFx3haHsc8bBk6UtLPKt2bCfmuQYk-zIZRAKCGZBzaJkAzn-b44QO5Gs5GB3o4OtejaEcJhweoZL_qaNmPEa1jGJ4NGcicQBtIiEpxpgoKye0iOTatav3M3mVIMF2tjpB1Mcn8yGuPpV4agEFZYcsUvox5Uo8Y4JEa8EHiNNTxy_-aXZPdNvtBpirfD7h6BOwmzI1mFDAtUvnb0PvNvldEDzL-Y-z5rwl0bPpGCRY4F_z-864G55GRWS3Jkd6kYBiIOCgx9ySYrqmiG2c5fWno.%26pg%3DAWV3SQEQZVBOFLPTKNGI4PIWOU%26ch%3DAQEAEAABABR9zPcRF9MrHxrt0LltwRd_gMZXbwa8Rck.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

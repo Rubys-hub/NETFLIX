@@ -1,0 +1,112 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Nayeli
+📧  Email:          erickghh@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   junio de 2023
+📅  Next Billing:   10 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    3331
+💳  Pay Method:     CC
+
+📞  Phone:          729 131 7002
+✅  Phone Verified: No
+
+👥  Profiles (1):  Erick Gregorio
+🆔  User GUID:      Q2GQGU6AXFFCDO4LD552LQKBWI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAWoPNdfJaQLbuqmsqLCXNayIGBAGrfQPg9srFznPk29hWkjppcTusfr5jYB8MFZdjDhPaoiuafbj%2BnvcuVY4SJuoAYOPx0X3kxIo6sebeakTcqdxnNYUHEz7uFsYDcw3XBcHirdTFKu%2FGy68J0ksyKCIaf5YgAst58tSIJqBuYZdHV9SSfqFXmx2htZlEVwPIzExfCNNKX%2B2tGJ3%2FVppl8yDV%2BYTmywSVBZqUPqLvJdOQi8G4NXHdCAHIh%2FBKqmA5omRGAYiDgoMHX6hDyGPUTV3n%2BrE
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAWoPNdfJaQLbuqmsqLCXNayIGBAGrfQPg9srFznPk29hWkjppcTusfr5jYB8MFZdjDhPaoiuafbj%2BnvcuVY4SJuoAYOPx0X3kxIo6sebeakTcqdxnNYUHEz7uFsYDcw3XBcHirdTFKu%2FGy68J0ksyKCIaf5YgAst58tSIJqBuYZdHV9SSfqFXmx2htZlEVwPIzExfCNNKX%2B2tGJ3%2FVppl8yDV%2BYTmywSVBZqUPqLvJdOQi8G4NXHdCAHIh%2FBKqmA5omRGAYiDgoMHX6hDyGPUTV3n%2BrE
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Nayeli
+📧  Email:          erickghh@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   junio de 2023
+📅  Next Billing:   10 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    3331
+💳  Pay Method:     CC
+
+📞  Phone:          729 131 7002
+✅  Phone Verified: No
+
+👥  Profiles (1):  Erick Gregorio
+🆔  User GUID:      Q2GQGU6AXFFCDO4LD552LQKBWI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCATQMgccq6ICLp%2FFCK0xp%2Fa6%2FOgvVRFb4569Ei7jf3RORuVnoX5jPqhqR2s6L%2BFBHEzoHK284DoQGIJ3W79xjopmAmazxJUMqA5i%2BxpiOfE2lMROnqYjVEOXxkNroAzXVL6Si7fIEr4qIRBBHJHT4oTOX3NsPkPYW%2FsWtjxj83Q1TVy1bqn2CUKjLy0OVuuwAWdE2YHjYk0h90EVcm1ojbIvjSpo2TLVjuB%2Bm2Y4JZm1R8oUQUNwBo%2BizfmzVXzJFiZCKGAYiDgoMX5H6F5cHHtpP9NBK
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCATQMgccq6ICLp%2FFCK0xp%2Fa6%2FOgvVRFb4569Ei7jf3RORuVnoX5jPqhqR2s6L%2BFBHEzoHK284DoQGIJ3W79xjopmAmazxJUMqA5i%2BxpiOfE2lMROnqYjVEOXxkNroAzXVL6Si7fIEr4qIRBBHJHT4oTOX3NsPkPYW%2FsWtjxj83Q1TVy1bqn2CUKjLy0OVuuwAWdE2YHjYk0h90EVcm1ojbIvjSpo2TLVjuB%2Bm2Y4JZm1R8oUQUNwBo%2BizfmzVXzJFiZCKGAYiDgoMX5H6F5cHHtpP9NBK
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Nayeli
+#EMAIL          : erickghh@gmail.com
+#PHONE          : +527291317002
+#EMAIL VERIFIED : Yes
+#CREATED        : junio de 2023
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : CC (3331)
+#EXPIRE         : 2026-08-10
+#DAYS LEFT      : 5 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Erick Gregorio
+#CHECKED AT     : 2026-08-04 08:56:42
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1762735889	flwssn	0f4f3b41-09cf-4009-aacb-77174ca63def
+.netflix.com	TRUE	/	TRUE	1765316963	gsid	17595d6b-ba86-4bfa-be6e-aa4dcd28a038
+.netflix.com	TRUE	/	FALSE	1790868799	nfvdid	BQFmAAEBENFlj1009Zq2Rn1jC_4XhtNg6DgvDI3kJ6WKngSOLOGFQCilGY8d_mSWCGsKBLZAQuBWWdxM-XU-PovDWA31nRkElIj2RwqwyEQO84TLX185XGJ3-63qFD4LJQmt-0Pz3mKiwSPZZ8j1NhoIF-ZT_KfJ
+.netflix.com	TRUE	/	FALSE	1765316963	profilesNewSession	0
+.netflix.com	TRUE	/	FALSE	1770501089	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1770501089	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1794261084	OptanonAlertBoxClosed	2025-11-09T21:51:24.130Z
+.netflix.com	TRUE	/	TRUE	1794261086	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRLbi9FVAmH6u7-bY0VTj5Jw9fYUA8F7i4.%26dt%3D1762725085122
+.netflix.com	TRUE	/	TRUE	1794261086	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKGA74P2KWB_5HaWtoGvYPxfX6f6pe2wHlErERyxCOztUmbhxyLIs_6M4kVSsNltcCnBSOWiALXPkam5yE_JjILZqYJU_6E-OrIL0XcbTYzSxjPRRH0B-NzDl64DsViNcpe0GKR8FxMpdL8t4yA_Mwn8lVogaNqK3yDiCwlWRgsO3w7Yq3ryba366rMptNZFVQnZpDCjR_1_ERUCwKDuwaaZQvcozfx_Y9yEdoeEyxpCrEhsbUz3ALy27qweitup8vviHYGeWfMJPc02sMWruCWRAzMPjnlVcMPyOc-2echA6fCGG3XgWqGSkjFpiiJDU5QrhLBn0iDtO2bPDhBSziQAg2f7qgwxloE9U2mcJtaOvzF5UdCK5UEs9P7k_wzCibsYHYd15IXY6DV_iFJST7DH1SzInXSozsegEDCvBwdDQwErrMphOmsRFn45-2_0vd4frH4uzS0ro6MxcsOn8bio2_OM4-iV0m_bQbzKUlrZx916Wg9hx3_iBW9rkfqjX31mNJOMQal_xgGIg4KDGtFjtYBmzXDyrwvXg..%26pg%3DQ2GQGU6AXFFCDO4LD552LQKBWI%26ch%3DAQEAEAABABS-OqGQenH_mK2XYBf6Jw4Krl2G7dXu0Wc.
+.netflix.com	TRUE	/	FALSE	1794261089	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Nov+09+2025+21%3A51%3A29+GMT%2B0000+(Greenwich+Mean+Time)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=7e2b21e4-4247-4310-83ba-ab14a86c12f1&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&intType=6&geolocation=MX%3BMEX&AwaitingReconsent=false
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

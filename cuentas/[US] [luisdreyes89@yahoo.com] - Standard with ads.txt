@@ -1,0 +1,110 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           ‎
+📧  Email:          luisdreyes89@yahoo.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   August 2017
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          (917) 548-9162
+✅  Phone Verified: No
+
+👥  Profiles (1):  Melody
+🆔  User GUID:      6AMSGTOAPFBNPHBAGGD7UCXB5I
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAZM6l272eQuPMOTjCb%2BiVOnT0jdeSCNUVKxQxmgRF9QUNxzi51YEkd53ZuVQ2YYcH5Oq%2Bzk4G0s9UKSq1MtKBquKL10Zkj7oNTkRWl4oMkYyexSJkkov%2B01uMkXSrcFjhvAKOilzdAIcbLJ68Li0dULN92opEpif6SYHJEMANdap9yLRLVfu13sBlSBEnQxzyvd%2BZC58YJDupd2POly8bGMzCY4fl%2BJkbK8YOwKjmC72P2S5r827QuvSE5WJiBIAHkjgGAYiDgoMBXnZiznHE0rSsk79
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAZM6l272eQuPMOTjCb%2BiVOnT0jdeSCNUVKxQxmgRF9QUNxzi51YEkd53ZuVQ2YYcH5Oq%2Bzk4G0s9UKSq1MtKBquKL10Zkj7oNTkRWl4oMkYyexSJkkov%2B01uMkXSrcFjhvAKOilzdAIcbLJ68Li0dULN92opEpif6SYHJEMANdap9yLRLVfu13sBlSBEnQxzyvd%2BZC58YJDupd2POly8bGMzCY4fl%2BJkbK8YOwKjmC72P2S5r827QuvSE5WJiBIAHkjgGAYiDgoMBXnZiznHE0rSsk79
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           ‎
+📧  Email:          luisdreyes89@yahoo.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   August 2017
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          (917) 548-9162
+✅  Phone Verified: No
+
+👥  Profiles (1):  Melody
+🆔  User GUID:      6AMSGTOAPFBNPHBAGGD7UCXB5I
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCASQ4srKUIIoU%2B9hHzqrQ23%2FEwjFnPysVEFiEIvpCU%2F9ZnL8dZZcGDbQNTEizmlObq3rxDYkKOY1c2UfATB%2FbYcfwMjNgYPVWtsEUR6XO31fe4SGOvYiQUppdAo4xpo4sIGmwyt0vK5MdgB5fQsg2cFYsnMWeA2ZqpOtWobcDPaCSgEz1NRqIjlSB8Eokls9Hs7v9SU3T0CwS3FVJyM6QUM6KdXOjq5YTLHb2z29q3R1yKMTKlMsN1tVwvD7zTntL1oxfGAYiDgoMGtmumOGAW%2BjkYynn
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCASQ4srKUIIoU%2B9hHzqrQ23%2FEwjFnPysVEFiEIvpCU%2F9ZnL8dZZcGDbQNTEizmlObq3rxDYkKOY1c2UfATB%2FbYcfwMjNgYPVWtsEUR6XO31fe4SGOvYiQUppdAo4xpo4sIGmwyt0vK5MdgB5fQsg2cFYsnMWeA2ZqpOtWobcDPaCSgEz1NRqIjlSB8Eokls9Hs7v9SU3T0CwS3FVJyM6QUM6KdXOjq5YTLHb2z29q3R1yKMTKlMsN1tVwvD7zTntL1oxfGAYiDgoMGtmumOGAW%2BjkYynn
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : ‎
+#EMAIL          : luisdreyes89@yahoo.com
+#PHONE          : +19175489162
+#EMAIL VERIFIED : Yes
+#CREATED        : August 2017
+#COUNTRY        : United States 🇺🇸
+#PLAN           : Standard with ads | HD | 2 Streams
+#PAYMENT METHOD : TMOBILE_US_BILLED (3495)
+#EXPIRE         : 2027-03-19
+#DAYS LEFT      : 227 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Melody
+#CHECKED AT     : 2026-08-04 09:15:09
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1797739417	nfvdid	BQFmAAEBEGwZZLimo_zrFX-z8sC4Tl9gWH7nrVK_NwgLYAISwh1qBtEK5PSEXSdmqI0wBfUa5RtP1GTV_uYdgipe2PDJrAcusm7nascjdku3MuvwMyNhyNiLT0MaBf9xdjDdA7wFVzJZj_VkfXacMcLNiy3APmLN
+.netflix.com	TRUE	/	TRUE	1805425351	NetflixId	ct%3DBgjHlOvcAxKBBG-SooOt-dMUDa6gojWkAOA0PxNCMj-3xrstINlBr_jGX5xhkj8s9XUK136CG8r3O7l20kZAiBGEkTWrqgLFL-cUN31LxafVZ5F8fXfORbi8VQ1-WFormX-lRscpNp3pRTA-OtIPm9--kl1nzfek-WlxG26LR_YcoovFHTk7T13jBcnlqY0E70XfTHUK3VTDQ45fKzLYvCTXSWURdWEqNCQbURUuhl7zUjkalvifd9UqYas0Mng_7rX9cdURfC_eQEFpcpiRmA066sKgauJHaijvlxGzbftxvq9ViOAyPu7J5b69VDm19Au0w7zEVnbehokFw0dmIEBUZrwgWADony1FOtbN-WY0b-BmyWjEyQ2MP1RsJrCmC9Qog0W3GSSBfxae6VDJ98Lum7XUlh5cG33Xbz0zcY86s_t-PmFp5r3ThdChs2LgLMaFDPwviwHX-psERu_pboO_sb5qQ_eFlQvCEdPUgul_gvzoifwObFMcgcZ7LxlLkmWVacnC3t4wngFT8AuhXpe8kloaDGSXybNMApbx7jjrSBGlxJ0buqXKtMaTZfohPJJTteKm2Z3eV_qFJ479jeB2RVusyxLxSO5o4DLV6sHabrFdH64DrniRb_yhy9P9etTs2azCDCMd4xo3GMSCVrMFHmGt49hRXVBgBRZQkDZtV4SY69TS5RdFDxgGIg4KDO0Dc4O0hZPIUtnKmA..%26ch%3DAQEAEAABABSxanjm3YQB6cOE6pvCbhkZJgAHCpcZpvc.%26v%3D3%26pg%3D6AMSGTOAPFBNPHBAGGD7UCXB5I
+.netflix.com	TRUE	/	FALSE	1805425351	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Mar+18+2026+23%3A02%3A31+GMT-0400+(Eastern+Daylight+Time)&version=202601.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=e82960de-aa1e-4494-857e-c17d9020ef3e&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1805425351	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSD7bDiPQF5pjohjHPrPY_nv15_T1YzKu4.%26dt%3D1773889351021
+.netflix.com	TRUE	/	TRUE	1805833392	gsid	4f52044b-c3c2-4770-a227-0aea8b7ba37d
+.netflix.com	TRUE	/	FALSE	1781665351	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1781665351	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1781665351	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

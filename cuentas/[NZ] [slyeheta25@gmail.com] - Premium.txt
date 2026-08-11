@@ -1,0 +1,91 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           RMH
+📧  Email:          slyeheta25@gmail.com
+🌍  Country:        New Zealand (NZ)
+
+📋  Plan:           Premium
+💰  Price:          $33.99
+📅  Member Since:   September 2016
+📅  Next Billing:   2 September 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    7255
+💳  Pay Method:     CC
+
+📞  Phone:          021 238 8920
+✅  Phone Verified: No
+
+👥  Profiles (1):  RMH
+🆔  User GUID:      IUNXR5G7G5F57J3XCZQ54VJOQU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAZDqmD5IYMWOgXAQq%2BEz1Uhjp3lfH7n5uOe6Tc9jV1KvS7JOfMNzWHOAlt180wXk%2FZ6f6fek9mK1bdCNSpGeENMObUL8XrOMqVqoBLdlavWwzGGDTcJUO9fvMB9PWYRljRsNcR6Kad7nuswKKUSYJ80yFS279%2BTTsNvQtmjgjyEmAAZYUnD5XHNr3frnrR9ujimK63YuFID9Nujb33WJPAIfCoKQYVsWIOEPcTAtTNk3%2FfJ5JdbLx19AW0qBzHfMQkwbGAYiDgoMA0ChopKiS0B%2BzWIa
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAZDqmD5IYMWOgXAQq%2BEz1Uhjp3lfH7n5uOe6Tc9jV1KvS7JOfMNzWHOAlt180wXk%2FZ6f6fek9mK1bdCNSpGeENMObUL8XrOMqVqoBLdlavWwzGGDTcJUO9fvMB9PWYRljRsNcR6Kad7nuswKKUSYJ80yFS279%2BTTsNvQtmjgjyEmAAZYUnD5XHNr3frnrR9ujimK63YuFID9Nujb33WJPAIfCoKQYVsWIOEPcTAtTNk3%2FfJ5JdbLx19AW0qBzHfMQkwbGAYiDgoMA0ChopKiS0B%2BzWIa
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           RMH
+📧  Email:          slyeheta25@gmail.com
+🌍  Country:        New Zealand (NZ)
+
+📋  Plan:           Premium
+💰  Price:          $33.99
+📅  Member Since:   September 2016
+📅  Next Billing:   2 September 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    7255
+💳  Pay Method:     CC
+
+📞  Phone:          021 238 8920
+✅  Phone Verified: No
+
+👥  Profiles (1):  RMH
+🆔  User GUID:      IUNXR5G7G5F57J3XCZQ54VJOQU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAdvGpc%2FwK01lYcwkWiuI0h2%2FCYRuQYMUJGTWxX0jdNSOb4enCH%2B8sYSgVcZoCKFOMRx2nHuEJ2V5jy9Yp1%2FRcZOapqB2kn8DFObCbDXkVhyGM3GMXF%2Ft93JLvysB1oVqe28jHtj8qRsUVRVBID7hWC9b5GZDBob%2FKuG4X3UNY4lsLSAhNqdj06GQFDw8YRQqspuAcRdtb%2F5lOqCkFptI6JKtcYTRsUXImrjgpESGI5JrveElxGSVwt3EI5B6dtLqP%2BVWGAYiDgoMnmKyLoP76mFsNWux
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAdvGpc%2FwK01lYcwkWiuI0h2%2FCYRuQYMUJGTWxX0jdNSOb4enCH%2B8sYSgVcZoCKFOMRx2nHuEJ2V5jy9Yp1%2FRcZOapqB2kn8DFObCbDXkVhyGM3GMXF%2Ft93JLvysB1oVqe28jHtj8qRsUVRVBID7hWC9b5GZDBob%2FKuG4X3UNY4lsLSAhNqdj06GQFDw8YRQqspuAcRdtb%2F5lOqCkFptI6JKtcYTRsUXImrjgpESGI5JrveElxGSVwt3EI5B6dtLqP%2BVWGAYiDgoMnmKyLoP76mFsNWux
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+.netflix.com	TRUE	/	TRUE	1788772918	gsid	4e9ab860-fe6c-43be-9f2d-6538ee1c924e
+.netflix.com	TRUE	/	FALSE	1788772918	flwssn	1bc76371-31d2-464d-9d21-afdd88e8236d
+.netflix.com	TRUE	/	FALSE	1812285161	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Jun+07+2026+00%3A32%3A41+GMT%2B1200+(New+Zealand+Standard+Time)&version=202604.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=9a35b3a3-c23a-42d6-be39-6a0025f81352&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&AwaitingReconsent=false&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1780749159425
+.netflix.com	TRUE	/	FALSE	1788525160	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	TRUE	1812285159	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABS_UyXIVtgg4grqL_dkZMUxQwaANnICNK8.%26dt%3D1780749158792
+.netflix.com	TRUE	/	TRUE	1812285159	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKnAyHEZ4fsiBwE6EApdWoQmPp2mB062LDg-pdYZsokFqAeMGrYPVrr_uyLcBYLbPndPVxI23QvEIR7wOR90JLuncGFd4isYqyNyh8QuNf3xueuRsslNDRJ_djBZbizVa4UUm1CltN-1TdrPzABPc7XUAqIPlJbG7vyBOvBcfVV2P31d-G-LjL75z6S_XHQfcyKbNYhjf_gWIVrwz6P-uh4mStlZf-hUEBEW38EFAcT_3yCDyrM94XUdG98jZJWWm0cLKmUSZow3ShIaHsb_P1jeIkgM2g539gexl87TwobzAitjFs8a_L-pSMCplrMp-1TlXibbi6q8KQR_ZFMhJfP5I4kR5MZqHfZ6qGUKy-070g9alm4HXAv2EzAqUKsutFnBKFYAY3a476DjaU542Q5te5x2nn6EDjH-RMlOrOaKvI94jwtFrNRgHh6LLVBh-iMVGl9pdXcwwJMGxIrEO6ejaZbdZdeahJ7F6-xO2Z1cnmYP9w64m7duEDWYSDpzra9E7aGCixCfrmJ7ofOq1Ud9_SkRhOXwKxmpuRC6-l6jm_voHCjeNT8PBgGIg4KDCF7DoGHL_QxR94IYA..%26pg%3DIUNXR5G7G5F57J3XCZQ54VJOQU%26ch%3DAQEAEAABABQCSYXBThSRgQmCNzMLXxiwUXsBhWHEpeQ.
+.netflix.com	TRUE	/	FALSE	1812285159	nfvdid	BQFmAAEBEG0Jer1ZnPTfwSUS1lBTM05gnBK029iT6AaT6Xg3MGQ90LJkWWvp9C0hRPoy4ag9xeuO1VRgYd7aFKdIEHYOCi3iW0hJW36RnPiLLcGgI1gwRC69HVssgnCPHH2Ulv4ZszflqkFZAeqHMt_zQYSH0YnK
+.netflix.com	TRUE	/	FALSE	1788772918	profilesNewSession	0
+.netflix.com	TRUE	/	FALSE	1788525160	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1788525234	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

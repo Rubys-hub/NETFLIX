@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Chino
+📧  Email:          eb9738304@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   diciembre de 2025
+📅  Next Billing:   4 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    4399
+💳  Pay Method:     CC
+
+📞  Phone:          492 123 9217
+✅  Phone Verified: No
+
+👥  Profiles (1):  Chino
+🆔  User GUID:      RX7FG6UQAZBP5J7BFVKA67STW4
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAbu5bDBApdPxpN9O2X9WaSJWCjOq0BDzEkZVe3p9KVPKCqpc5umpTRz%2BEqOX3bVZKtp9uZz1WTtw%2FDePODoj2t50%2BrNzIKjNL%2B%2F%2B%2B4t4GySkYH1H8CGyToq8ybpmbd9zeW8xESyuVWSjsx%2BDDQBVSnabGm0cIGmZWeWIJjDQuIZf8t6mP4w7ooFvKHe1gBnDUD7LtqCB9O2wMvQidbY5OAQworTaVE7yfb9gOoTonzhPsKdK3NvP1XykIxOA%2FmO7%2Fxt3GAYiDgoMufyz5gA63R5YFQRm
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAbu5bDBApdPxpN9O2X9WaSJWCjOq0BDzEkZVe3p9KVPKCqpc5umpTRz%2BEqOX3bVZKtp9uZz1WTtw%2FDePODoj2t50%2BrNzIKjNL%2B%2F%2B%2B4t4GySkYH1H8CGyToq8ybpmbd9zeW8xESyuVWSjsx%2BDDQBVSnabGm0cIGmZWeWIJjDQuIZf8t6mP4w7ooFvKHe1gBnDUD7LtqCB9O2wMvQidbY5OAQworTaVE7yfb9gOoTonzhPsKdK3NvP1XykIxOA%2FmO7%2Fxt3GAYiDgoMufyz5gA63R5YFQRm
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Chino
+📧  Email:          eb9738304@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   diciembre de 2025
+📅  Next Billing:   4 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    4399
+💳  Pay Method:     CC
+
+📞  Phone:          492 123 9217
+✅  Phone Verified: No
+
+👥  Profiles (1):  Chino
+🆔  User GUID:      RX7FG6UQAZBP5J7BFVKA67STW4
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAd2XW5yUU7w3xmBXUGMssghbumzVYQa7MY%2Bsu0RvypL45MZ2kWog1vkLfQxUHN4l%2FxCHe5GcYxom5bpu7L2rb%2BtKtgsZ0Ssm%2BgaCcg0rxziZAZSN6N%2B4gfkaFem7WGb9NWbqT7Qr0uNDtNJvViVS5YkTBZY1eh%2F6Bz18j8BggZ724HxpGRcP31zC81wXBc2mox2jKL3yUYt105huA7PbUcYmf7YEvAcC1xUnc5yzrZ0ROWLPZFNvcXGB5U5kJ6QoM4hRGAYiDgoMPmkJa4%2Bzd25JZo6j
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAd2XW5yUU7w3xmBXUGMssghbumzVYQa7MY%2Bsu0RvypL45MZ2kWog1vkLfQxUHN4l%2FxCHe5GcYxom5bpu7L2rb%2BtKtgsZ0Ssm%2BgaCcg0rxziZAZSN6N%2B4gfkaFem7WGb9NWbqT7Qr0uNDtNJvViVS5YkTBZY1eh%2F6Bz18j8BggZ724HxpGRcP31zC81wXBc2mox2jKL3yUYt105huA7PbUcYmf7YEvAcC1xUnc5yzrZ0ROWLPZFNvcXGB5U5kJ6QoM4hRGAYiDgoMPmkJa4%2Bzd25JZo6j
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Chino
+#EMAIL          : eb9738304@gmail.com
+#PHONE          : +524921239217
+#EMAIL VERIFIED : Yes
+#CREATED        : diciembre de 2025
+#COUNTRY        : Mexico 🇲🇽
+#PLAN           : Estándar con anuncios | HD | 2 Streams
+#PAYMENT METHOD : CC (4399)
+#EXPIRE         : 2026-08-04
+#DAYS LEFT      : 0 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Chino
+#CHECKED AT     : 2026-08-04 08:56:41
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1781238181	nfvdid	BQFmAAEBEBJ4TpF4Mklgk4WpG7K88Wlg_LtyuEgcsLRq1INb0TGLact56cNtUWRJtXWmFEFZVvp5TC7Bo3_TccuAHwIfTE-wD6rfKU5VpvOl8oSIjwNQ5AVns2SMXwhq3plrlZQu9Hv-UD62v048CXmX7VQiDvDu
+.netflix.com	TRUE	/	TRUE	1796471158	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABT7UEtNmuqQQ27Rvw9K-UwbkVAZJObDxCE.%26dt%3D1764935158975
+.netflix.com	TRUE	/	TRUE	1796471158	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKFAy7Q565Sj6skFNQ552bnhg0gQSZTzFNUvTlyE_cEwOUNn9QHvcYB3zgHUstEhsQiUM9MqfTNZWJT8kphCY1mX1cMTOHlpyYaISXcUCWTqn65J3bH6875FwJcZUDnapLLTtNc2LOgXz9a6U5KaKwM94XysMrXOByccORS-GTGuc8vAPU5SgDcmlsl3kStNRMluChffKy7eEd9CBBGnhW4BWky87wDovqBxl_UEUclp84KQDTJDbkxbuSN37o8WBYT9UbfMQKqGK-vqeOW6yhAc-hBXAo-gKh-28vQWCufEfsBJfERmSlM-yLhyXcQ3_qpgemBVMn3aALTNYpG5YH3W7aGABn76BmtVGozXxzFqm_aAfFFL8Pa8rvVdvTQ8mFg4JqRcsMlVhzQK1Yg9pAPZM1ZsubL7GIP07Gl3xJ51R9hz4unyQZPbHmRuAWSr5VPrOcwKr134Smn4ww4x7pjrt6gykpkm9XetPXgioeXTH2wfNMisZxgYOV4SxDgKEEJ_2Pg7K6rGAYiDgoMlRcJ7Nvr_N7MInUE%26pg%3DRX7FG6UQAZBP5J7BFVKA67STW4%26ch%3DAQEAEAABABRAaYkLG0MCon0Gve4zLSM5esfo79PGos4.
+.netflix.com	TRUE	/	FALSE	1764945960	flwssn	ad3554a2-acb2-45db-96cc-15303996d2ff
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

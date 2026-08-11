@@ -1,0 +1,108 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Evelyn
+📧  Email:          crincelsuglo@gmail.com
+🌍  Country:        Ghana (GH)
+
+📋  Plan:           Premium
+💰  Price:          US$9.99
+📅  Member Since:   July 2026
+📅  Next Billing:   14 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    2401
+💳  Pay Method:     CC
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Gbireh Ethel
+🆔  User GUID:      J7INTPEWUJAYLHQXPQDNS3INDM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAT6MFFqtXRicxm9EM1dwzrEL6QKgg7VmV9aEWPTNqrgF5LdNIU7TjwYnEwiChico8HDbwL3r%2BPFoZbXSPgUXd3fXEGwKJGJ6%2B7JvdWIzN%2BFNQiDFzk9Amd8oqY4qSRmJGdEVGDUcmgTPsZPBx4SzDo5rWEakVYVvs1L2YVnIpyanaKs0QtgpvtzYL57E6vA3dxlM8yYcX1zoyKanUkVgCVYt%2B4byzdnmf1PWLb%2FoJujKNPY8c9bEXG7h2rrHJ2a%2Bm0jNGAYiDgoMn49KTdyZ7l1kUl6G
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAT6MFFqtXRicxm9EM1dwzrEL6QKgg7VmV9aEWPTNqrgF5LdNIU7TjwYnEwiChico8HDbwL3r%2BPFoZbXSPgUXd3fXEGwKJGJ6%2B7JvdWIzN%2BFNQiDFzk9Amd8oqY4qSRmJGdEVGDUcmgTPsZPBx4SzDo5rWEakVYVvs1L2YVnIpyanaKs0QtgpvtzYL57E6vA3dxlM8yYcX1zoyKanUkVgCVYt%2B4byzdnmf1PWLb%2FoJujKNPY8c9bEXG7h2rrHJ2a%2Bm0jNGAYiDgoMn49KTdyZ7l1kUl6G
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Evelyn
+📧  Email:          crincelsuglo@gmail.com
+🌍  Country:        Ghana (GH)
+
+📋  Plan:           Premium
+💰  Price:          US$9.99
+📅  Member Since:   July 2026
+📅  Next Billing:   14 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    2401
+💳  Pay Method:     CC
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Gbireh Ethel
+🆔  User GUID:      J7INTPEWUJAYLHQXPQDNS3INDM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAfvC%2By7j35bRrWrK8TERkARfQda7RKEsriGZMRsxQE%2BFLVyu6%2FKxPtG0Y56w2n%2F79i%2FdVIDaL%2Bf%2FaUOGsrimrPKqG9EDawwdZr0EUl4ruAr7rYVuugTQ6QAR2ToN2bzcqO6QZjOvLSxPWolvAuAgNDotrx5r7dtjCEmi2HtlX2CoR4P5o%2F3%2FXoD10fXqDsZEq9Jt0H6uuag8cDYHQGL0R1njG97LiIESVyT2xAg7KZxOYK8bhIvs9hN23E8ypalglkVQGAYiDgoMY5GcA7hWTuJZbKzI
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAfvC%2By7j35bRrWrK8TERkARfQda7RKEsriGZMRsxQE%2BFLVyu6%2FKxPtG0Y56w2n%2F79i%2FdVIDaL%2Bf%2FaUOGsrimrPKqG9EDawwdZr0EUl4ruAr7rYVuugTQ6QAR2ToN2bzcqO6QZjOvLSxPWolvAuAgNDotrx5r7dtjCEmi2HtlX2CoR4P5o%2F3%2FXoD10fXqDsZEq9Jt0H6uuag8cDYHQGL0R1njG97LiIESVyT2xAg7KZxOYK8bhIvs9hN23E8ypalglkVQGAYiDgoMY5GcA7hWTuJZbKzI
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Evelyn
+#EMAIL          : crincelsuglo@gmail.com
+#PHONE          : N/A
+#EMAIL VERIFIED : Yes
+#CREATED        : July 2026
+#COUNTRY        : GH
+#PLAN           : Premium | UHD | 4 Streams
+#PAYMENT METHOD : CC (2401)
+#EXPIRE         : 2026-08-14
+#DAYS LEFT      : 9 Days
+#EXTRA MEMBER   : No
+#PROFILES       : Gbireh Ethel
+#CHECKED AT     : 2026-08-04 08:59:02
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1799302515	nfvdid	BQFmAAEBEHcRpyxFsqMRgjitDkA4p0ZgX63vHXf8UETRqkX-Y5D1AdZYbZkZsSN-WZPUnr8vV_qcd8ptS0GRqQDnkYyma6QCe6m5frfLV1xHiq818ZaNl3sNhVuriEnHgKFaBWc8tNtfAz2fkbXpj06LG8N-BBFV
+.netflix.com	TRUE	/	TRUE	1803427370	NetflixId	ct%3DBgjHlOvcAxLjAxQP6lM2FafbC2qEZxA8MFCbGC9F_HxWdADtUWXgVpuX3QbiqRe6gE2Nxdv3EIHr2aBkNtJnH0IcN60C5ePe0VXO9XTCyn_eZ0XiRbqfq6e2QZgPZoe3GEEItxtUIDqXep9nsBGF0KhiL65fGN6L6DkpH84dxyEv7c4XynDLC7_lfmYw9s7CDyPVpvLHHGbeidddwvJBCSlZmjTg3oOXoBBq3PBoJC4s8ElbbhVPLr9cotJmaoHmdERxRoglpSYi7ASUBxRa_9WZJ5Qd7sRPM2KL7S0C9F_4YQ9hvO9UCFEWQMJ17g7LliVpR32GuGrNF8THSJDYewnjvskbRjnIkv_v2fwJ6qjGlPJzXl8ysJcukxH7ZSM7wmrarC-RDwY2nPeu9Y5d-xv-WtKzQ95Zrk-wsd2XiWUoPicfuAEBJH3LWmyPNRFoCGsgIxAB-F5l24WUfkxi726kzg8WaHv6aDGcVcg2yAHLM0lXS9pmyYFjPpnhadQC9T05JTnDIbYck2TCsIcze12E2W8OdH2pfZIGHESwgILDICTCjqE0A3pjgzaZ3x1NpYE3F3GwymA326doWHPgMrZHZ2Pgl1ZzsPMBriqY6CbhNzNSWyd1t4cd6lP-aEBhPSqijbmvj72EX1A0dBgGIg4KDCSTOSWPiYy_fEM3_g..%26ch%3DAQEAEAABABRF4Nvh287-9MwbYq-N5Dl0Inq4IPt_u_M.%26v%3D3%26pg%3DJ7INTPEWUJAYLHQXPQDNS3INDM
+.netflix.com	TRUE	/	TRUE	1803427370	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQvUkVHXTNwGOy-twNIyC4DDEVuzgdn4J8.%26dt%3D1771862573408
+.netflix.com	TRUE	/	FALSE	1783291793	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1783291793	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1803427382	OptanonConsent	isGpcEnabled=0&datestamp=Mon+Feb+23+2026+16%3A03%3A02+GMT-0800+(Pacific+Standard+Time)&version=202601.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=46825eeb-f364-403d-8230-040107943e41&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

@@ -1,0 +1,110 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Nelson
+📧  Email:          cerberosc@gmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   March 2024
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     VERIZON_PI_BILLED
+
+📞  Phone:          (928) 890-9374
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jimmy
+🆔  User GUID:      LSBJCZ7IA5EY7JWBLPKROCILHI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAdLSQ5wXNJiIewcj2EvJT1PQqjCMIXV5tMXfYuwAoS%2FsEx9WEjvJQ2qwRa81iwO67mZI8t1FAV0%2FWxoahKBlZV8YhZBUr0cSD8IsyDcsy30CO%2Fr9oKPKXOQkuYyV56ahbJk9Ix2lHrNszmfj4KCdGm2geN%2BEHq%2FK10JgFH7B8blhSmxM7EBR4VAjS85MEcuelZTYEIuNATcelohGrE6pEyBXHTAbmQIU5JGmW908%2FWfu9t4Ls8M5cIiR%2FRwUMK7x6jG5GAYiDgoMnh69ciXZQKcD1hst
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAdLSQ5wXNJiIewcj2EvJT1PQqjCMIXV5tMXfYuwAoS%2FsEx9WEjvJQ2qwRa81iwO67mZI8t1FAV0%2FWxoahKBlZV8YhZBUr0cSD8IsyDcsy30CO%2Fr9oKPKXOQkuYyV56ahbJk9Ix2lHrNszmfj4KCdGm2geN%2BEHq%2FK10JgFH7B8blhSmxM7EBR4VAjS85MEcuelZTYEIuNATcelohGrE6pEyBXHTAbmQIU5JGmW908%2FWfu9t4Ls8M5cIiR%2FRwUMK7x6jG5GAYiDgoMnh69ciXZQKcD1hst
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Nelson
+📧  Email:          cerberosc@gmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   March 2024
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     VERIZON_PI_BILLED
+
+📞  Phone:          (928) 890-9374
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jimmy
+🆔  User GUID:      LSBJCZ7IA5EY7JWBLPKROCILHI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAU%2FZqArcs%2FYfU0RxRskx6XrUaUqmIa6%2BDf3C87uuFAee8QjFq7mx6xuDFudl%2FYnoSDLg7BAfuaP6AduYqiUTymHrr6ONIOPRBjYhDN6JQzTFS9HRVmuOEu2EnF%2FGp5jd2eNxnho7KgN2nGnakcNCsyXIQx21Cg7cEI1KSwxMKVSpCut9Zm%2FyE12pdTl4Kqu3Ljjx9rSgkbPpPH93Vf38uFjf2%2FbrkqiLju4XQuNba4er%2FEhQ9orD2RRNdKGy3j4w91Y6GAYiDgoMHF8KHoASVG9K6ice
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAU%2FZqArcs%2FYfU0RxRskx6XrUaUqmIa6%2BDf3C87uuFAee8QjFq7mx6xuDFudl%2FYnoSDLg7BAfuaP6AduYqiUTymHrr6ONIOPRBjYhDN6JQzTFS9HRVmuOEu2EnF%2FGp5jd2eNxnho7KgN2nGnakcNCsyXIQx21Cg7cEI1KSwxMKVSpCut9Zm%2FyE12pdTl4Kqu3Ljjx9rSgkbPpPH93Vf38uFjf2%2FbrkqiLju4XQuNba4er%2FEhQ9orD2RRNdKGy3j4w91Y6GAYiDgoMHF8KHoASVG9K6ice
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Nelson
+#EMAIL          : cerberosc@gmail.com
+#PHONE          : +19288909374
+#EMAIL VERIFIED : Yes
+#CREATED        : March 2024
+#COUNTRY        : United States 🇺🇸
+#PLAN           : Standard with ads | HD | 2 Streams
+#PAYMENT METHOD : VERIZON_PI_BILLED (7161)
+#EXPIRE         : 2527279200000
+#DAYS LEFT      : N/A
+#EXTRA MEMBER   : No
+#PROFILES       : Jimmy
+#CHECKED AT     : 2026-08-04 09:15:08
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	2527279200000	nfvdid	BQFmAAEBEOCGS4jB165Trvnr918-Y2tgvqF7kcbDtBw89wORHO7UB7u5CBXL0ZDfBYfibu1GNfznEocGQe2a_5mUE5VU722O7qi9Ogxe8xHi5aAmmXXTXQQf3dFXN1eHa8b7VerSZA8z-_AGK072LkFAcwX6_zZE
+.netflix.com	TRUE	/	FALSE	2527279200000	profilesNewSession	0
+.netflix.com	TRUE	/	TRUE	2527279200000	gsid	692e5940-68ec-48ed-88d0-71e6a7e4c37a
+.netflix.com	TRUE	/	FALSE	2527279200000	OptanonAlertBoxClosed	2025-02-25T16:24:38.909Z
+.netflix.com	TRUE	/	TRUE	2527279200000	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABR_9-VSOyULQwHKiO0n4oP4WPIMq-IItyY.%26dt%3D1740500680003
+.netflix.com	TRUE	/	TRUE	2527279200000	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKFA3uwNqwCGYsM28kuW9OxN-5gMbLSQ2mwyvNNwIGTp4tB34ERyvxowPB0qHYGNATV0E6QNtLVl8rUnDSrA9fFNm0dGjY-UMFkGwg6J1xMU5_S_hNkpQuepfV7Q5pB9bvgjKiIs_HkV9lpLLYH6gdr4wQfQLOa_ZLWqadPOBRqRmfDLR7PA0yLHebcVivcyhPfuEici3pIfG-3ODHuhH7cdJzNWTD-9nEPGwolTRg4eAMe4BeBVCZKICyV4eFQin8G7DBDZsAiaxX7Qa8-KJbTFOn120Ham7LN15k6GUryl4xJmHAin8WijmYKC9uY5gCyDlEgPf6Qn5NDZ0H5f0VNdm3sQZXrn7L6hzQ7wgHcWeIcBKsgrKJt2-Bbat0bp0OvFJKVFQJRK1lxMFDkxYIRYLdUnDZfCeVrOIT83wsEDHWIdMkpspKsFH5TkS4JLkiacb-zL5R4-2za76ASG0tO_JwXTPzdUJ-c1k4z4aiNmIhWv9CeWeH4gd42TuFzYpjXGLtkQP7mGAYiDgoM_H1wtncZmquRWEZ3%26ch%3DAQEAEAABABSmtr0593K2jDp6mKn8FzxOc2SmlQO7-W8.
+.netflix.com	TRUE	/	FALSE	2527279200000	flwssn	b3b46a12-7c48-42ff-8343-acd6da18a65c
+.netflix.com	TRUE	/	FALSE	2527279200000	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Feb+25+2025+17%3A24%3A42+GMT%2B0100+(czas+%C5%9Brodkowoeuropejski+standardowy)&version=202411.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=475e92b6-05c5-4fc1-9235-553b863d5e45&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&intType=6&geolocation=CZ%3B
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

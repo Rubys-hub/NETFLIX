@@ -1,0 +1,106 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Mom
+📧  Email:          rnprtr@yahoo.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          $8.99
+📅  Member Since:   November 2024
+📅  Next Billing:   August 15, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    0733
+💳  Pay Method:     CC
+
+📞  Phone:          (337) 600-8733
+✅  Phone Verified: No
+
+👥  Profiles (1):  ryan
+🆔  User GUID:      RZD6G75A25AFRGMSVJGK4UDFJI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDAdGBi7%2ByKeoVlN4fhULeDQaSYjNzwtIUN05yZYM5%2FQRozg40t%2BeQWnyF9UIQiHy63ndYQ%2F7SiU%2BImCoPAyzEmAteHL7kNY6yMxW1CMGo90OICqwi%2FVfVsDtspNmb0rjIxM3j5xCELEoQ3wQO6Xj3ZGRCOOiButVcgXoo83ygDTDC9s8mQzf0bdXIDEgq20QwhTvWUMxXrTRyFJJQb7eUuyUiaLph4Q%2BKQIr94jIIcgnaWKbhuGPZrEtrexT5q5VJJBqxxhgGIg4KDAKzP9TsgYF0hVu0gQ%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDAdGBi7%2ByKeoVlN4fhULeDQaSYjNzwtIUN05yZYM5%2FQRozg40t%2BeQWnyF9UIQiHy63ndYQ%2F7SiU%2BImCoPAyzEmAteHL7kNY6yMxW1CMGo90OICqwi%2FVfVsDtspNmb0rjIxM3j5xCELEoQ3wQO6Xj3ZGRCOOiButVcgXoo83ygDTDC9s8mQzf0bdXIDEgq20QwhTvWUMxXrTRyFJJQb7eUuyUiaLph4Q%2BKQIr94jIIcgnaWKbhuGPZrEtrexT5q5VJJBqxxhgGIg4KDAKzP9TsgYF0hVu0gQ%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Mom
+📧  Email:          rnprtr@yahoo.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          $8.99
+📅  Member Since:   November 2024
+📅  Next Billing:   August 15, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    0733
+💳  Pay Method:     CC
+
+📞  Phone:          (337) 600-8733
+✅  Phone Verified: No
+
+👥  Profiles (1):  ryan
+🆔  User GUID:      RZD6G75A25AFRGMSVJGK4UDFJI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDATZXpRagNHWzrr16etu9bxpgWfojDUK2MqlA8F%2B7iYo99jWtbLVgGk76iqAinCmqQ8mx44HpW9aaSpBRGguOopupOvhTeE5I0pdHo1JfiE50jPSfX66%2FVBf3gcxDgbo%2FznLWIWtwaSdhQLAM1s0RF0DMy5Mbh6NPEW16RKopWBWkcgev8%2Bxx1XjpwAh7%2BtUy3cjDHa4T1LkhjX4Lieie3J3Qd5hhFPdSHUwCIcw9IVElqgzQOGP6l06KpyNaKEUPohZFfBgGIg4KDC1urNXC4u2yvhaoxw%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDATZXpRagNHWzrr16etu9bxpgWfojDUK2MqlA8F%2B7iYo99jWtbLVgGk76iqAinCmqQ8mx44HpW9aaSpBRGguOopupOvhTeE5I0pdHo1JfiE50jPSfX66%2FVBf3gcxDgbo%2FznLWIWtwaSdhQLAM1s0RF0DMy5Mbh6NPEW16RKopWBWkcgev8%2Bxx1XjpwAh7%2BtUy3cjDHa4T1LkhjX4Lieie3J3Qd5hhFPdSHUwCIcw9IVElqgzQOGP6l06KpyNaKEUPohZFfBgGIg4KDC1urNXC4u2yvhaoxw%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+# Netscape HTTP Cookie File
+#═════════════════════════════════
+#NETFLIX COOKIES CHECKER
+#SOFTWARE: NETFLIX COOKIES CHECKER BY HYDRA_X001
+#VERSION: V2.0.5
+#═════════════════════════════════
+#USERNAME       : Mom
+#EMAIL          : rnprtr@yahoo.com
+#PHONE          : +13376008733
+#EMAIL VERIFIED : Yes
+#CREATED        : November 2024
+#COUNTRY        : United States 🇺🇸
+#PLAN           : Standard with ads | HD | 2 Streams
+#PAYMENT METHOD : CC (0733)
+#EXPIRE         : 2026-08-15
+#DAYS LEFT      : 10 Days
+#EXTRA MEMBER   : No
+#PROFILES       : ryan
+#CHECKED AT     : 2026-08-04 09:15:14
+#==================================================
+
+.netflix.com	TRUE	/	FALSE	1795938638	nfvdid	BQFmAAEBEO-rJIk8-EUQnxFoMUhpAJhgMdDXDD28ew7R8CZoU1X_-GC3OZ_DirZTcI4tjsMfyrZ4AdzAN8_Ij2FUPMaJ40ijxvZL5LztH5sjc7ILQyfWByVTvjkBPuzgJxaiTXuNUb0CnWS0w6jMdPD5r2sG3QE8
+.netflix.com	TRUE	/	FALSE	1761389464	flwssn	7448f3aa-3a52-4cb5-96c2-cc45638f8ff6
+.netflix.com	TRUE	/	TRUE	1792914662	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRRzJFwP57F9Jj0kzj550XwtetAlpIqtfY.%26dt%3D1761378662955
+.netflix.com	TRUE	/	TRUE	1792914662	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKJAyc0hLvVHLxF6sq7j74bJ_vp-E-KTN-z5g3VlgpGetZvaIwvuN1EaC07biDPPetwSed8PXrQ39LYk5iAge63hD8tXEB8-6uFPt45gdSkXvy6nksfXsUSliMvw5WQQWxdWNe6F0ge5ePbeeGhQdoKc6QTvbF8F9RGlqihgo4R0-xcp54VwnH7oC2RoL-kdrk0sRaCVqvKHWBiOvS-2iEo_46t2IiXb58JtuZPtz8YAUg0oCbCZb_a8jnvSPhhy453pn-P0gD2MNJWeYsXxQbFFuIM90izrfBny9zdpSmN4C8JPrbka6J_ZPE2S18NIeSOmqmGFFJTnAmpavI8x643ugwp-cpTP0YL352SSdixnwouPDnU7NmjkSIpnKZEt_3XlT11jV2KDXs3ZjIe3vYFciwqK0Pe25SxNA2l7h2BR3XPG3zhHsu6OgJxj7vZOyWM-aMTzT760IAQ8VtGZMbNs9rlaFbYU_waG1Q2RWs0OZCMzJsMaulks6_fEPJDruyC3EbSoG99KDKaZxgGIg4KDL55gAT6Zp6xaKZKAQ..%26pg%3DRZD6G75A25AFRGMSVJGK4UDFJI%26ch%3DAQEAEAABABRAI7FUIVGyhz2DWTbabcNy0wCUa-9trCw.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
