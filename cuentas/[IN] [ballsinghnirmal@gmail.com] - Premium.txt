@@ -2,6 +2,44 @@
               NETFLIX PREMIUM ACCOUNT
 ======================================================================
 
+👤  Name:           zzzz
+📧  Email:          ballsinghnirmal@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Premium
+💰  Price:          649 INR
+📅  Member Since:   avril 2026
+📅  Next Billing:   16 septembre 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  zzzz
+🆔  User GUID:      2HYXM4RKNFHZLINLNA72RMGS4I
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAeG%2Fg1YSiGrQ%2B4NT5wtiDW7BgrNrCtlXg1r6w2yPP4uYYXSYXdflsxA32mbJ%2BV2VHZJ9jhlDm3eTIbctI%2B55vtcDI%2ByUg0VOSuarK0JObjl8fe5xjn9D8vucXQSeKcMJXArsVjNHbESVs3WPxhCWwot4uiHdRbXD9sw3g%2BewtGcDVXNoKQGjXnsS%2BDnnAjxoLNpWuWewEEh1U%2BzOGXC5FyCZMTSp89ZqPqLGYQgUtODZ4vLXdyLK1jyAxLvwgnaySdqGGAYiDgoMVFleVxokM5lvr1B3
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAeG%2Fg1YSiGrQ%2B4NT5wtiDW7BgrNrCtlXg1r6w2yPP4uYYXSYXdflsxA32mbJ%2BV2VHZJ9jhlDm3eTIbctI%2B55vtcDI%2ByUg0VOSuarK0JObjl8fe5xjn9D8vucXQSeKcMJXArsVjNHbESVs3WPxhCWwot4uiHdRbXD9sw3g%2BewtGcDVXNoKQGjXnsS%2BDnnAjxoLNpWuWewEEh1U%2BzOGXC5FyCZMTSp89ZqPqLGYQgUtODZ4vLXdyLK1jyAxLvwgnaySdqGGAYiDgoMVFleVxokM5lvr1B3
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
 👤  Name:           abdou
 📧  Email:          ballsinghnirmal@gmail.com
 🌍  Country:        India (IN)
@@ -81,6 +119,9 @@
 .netflix.com	TRUE	/	FALSE	1792302009	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1792302009	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1792302009	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

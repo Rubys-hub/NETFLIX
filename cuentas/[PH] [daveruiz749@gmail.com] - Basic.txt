@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAdVYwY9RKcCBP3wfzWv7x1uchXbd5DCWRkLAud2Jzr7KyeYyFrsTaWgFRpWqoJd%2FBuqPoPkJAc2KyIocdgAmijkgIBzWaAp%2FZpjs4l9ZyyF9izHMEmmy7ZH61eNmpt5%2Bo6ZqbMaj2Wp0aBQ3ltTeGMJuUIDHgk5zBZav377oLUT%2Fa%2FIZbMrBQ9fV4aYBr25VkmCO3hyuqXRKpNYzSaTvUv2gNbpR6poYzQAVJBvDfxUj4QF2IYvMyXS9QsA8CMyy9fybGAYiDgoMFpqA9Ji8j5Cw%2F8OZ
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAdVYwY9RKcCBP3wfzWv7x1uchXbd5DCWRkLAud2Jzr7KyeYyFrsTaWgFRpWqoJd%2FBuqPoPkJAc2KyIocdgAmijkgIBzWaAp%2FZpjs4l9ZyyF9izHMEmmy7ZH61eNmpt5%2Bo6ZqbMaj2Wp0aBQ3ltTeGMJuUIDHgk5zBZav377oLUT%2Fa%2FIZbMrBQ9fV4aYBr25VkmCO3hyuqXRKpNYzSaTvUv2gNbpR6poYzQAVJBvDfxUj4QF2IYvMyXS9QsA8CMyy9fybGAYiDgoMFpqA9Ji8j5Cw%2F8OZ
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           florqa
+📧  Email:          daveruiz749@gmail.com
+🌍  Country:        Philippines (PH)
+
+📋  Plan:           Basic
+💰  Price:          ₱279
+📅  Member Since:   May 2026
+📅  Next Billing:   July 20, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     GCASH
+🔢  Card Last 4:    63-9\x2A\x2A\x2A\x2A73529
+💳  Pay Method:     MOBILE_WALLET
+
+📞  Phone:          0992 767 3529
+✅  Phone Verified: No
+
+👥  Profiles (1):  florqa
+🆔  User GUID:      Q54MEVABMRB4RBJFJAVTQCJMSM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAXa9Ga3%2Frvc%2FnaOh6t%2BMFATz0gTtDjA%2BR4546yndz6K4zZuQlzOyVxq5Y1n8MrmPiz6ydRMTIWRdW15UaMD9KXA0IXWxJ%2FqMFAlMzwwYtgxyhDzLKw5MIteB3VV0XULmM01n0WCgUyU%2BkdgQXHlgj3JIhnl%2F3AVPYzljckjHIeNEqjMVD5gIzlNYfoBeZjZ1wbWzSmy%2BEzfB6tt0trGGQcrNw0I7eme%2FuxOll6bgSUYGonZy0g0LxhB2NWMWYf4m6J0BGAYiDgoM2J8lqeP8pSwsDpMa
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAXa9Ga3%2Frvc%2FnaOh6t%2BMFATz0gTtDjA%2BR4546yndz6K4zZuQlzOyVxq5Y1n8MrmPiz6ydRMTIWRdW15UaMD9KXA0IXWxJ%2FqMFAlMzwwYtgxyhDzLKw5MIteB3VV0XULmM01n0WCgUyU%2BkdgQXHlgj3JIhnl%2F3AVPYzljckjHIeNEqjMVD5gIzlNYfoBeZjZ1wbWzSmy%2BEzfB6tt0trGGQcrNw0I7eme%2FuxOll6bgSUYGonZy0g0LxhB2NWMWYf4m6J0BGAYiDgoM2J8lqeP8pSwsDpMa
 📺  TV:             https://www.netflix.com/tv2
@@ -305,6 +343,9 @@ Netflix COOKIE :👇
 .netflix.com	TRUE	/	FALSE	1789207749	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1789207749	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1789207749	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
 
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal

@@ -17,6 +17,44 @@
 ➕  Extra Slots:    0
 
 💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          095285 82543
+✅  Phone Verified: No
+
+👥  Profiles (1):  harshitnainwal
+🆔  User GUID:      CLRN34XDCFBDXLXP2WG5XRDBTE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAfZh4gtD55ljFO39X3ejGFxt6cOQ7wBm6iPMx2exS9CchE%2FIXYBtQk7Gu0NFJgRwM4CpxMkqKdw3hE8%2BbWQhp26lzLlvnjBPJWUkSfEBZcKu5I2tbiL4bxvkDqLmA%2BhZzjkAXNmW%2BdDqUlP0x4e%2FxydGfSdAM4tcMsiTyVmXGTRg4tZbYsEU0Sapj%2BWLo3vXXdoLdjM0dQlaXtFDn%2F1NnWX8nnoAKAfx3Nqi7uIk7T%2BAGMd7zddIWTJKOnJ4CJ5oUBqJGAYiDgoM2jjZusvNEqAemILQ
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAfZh4gtD55ljFO39X3ejGFxt6cOQ7wBm6iPMx2exS9CchE%2FIXYBtQk7Gu0NFJgRwM4CpxMkqKdw3hE8%2BbWQhp26lzLlvnjBPJWUkSfEBZcKu5I2tbiL4bxvkDqLmA%2BhZzjkAXNmW%2BdDqUlP0x4e%2FxydGfSdAM4tcMsiTyVmXGTRg4tZbYsEU0Sapj%2BWLo3vXXdoLdjM0dQlaXtFDn%2F1NnWX8nnoAKAfx3Nqi7uIk7T%2BAGMd7zddIWTJKOnJ4CJ5oUBqJGAYiDgoM2jjZusvNEqAemILQ
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           harshitnainwal
+📧  Email:          harshitnainwal8@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Basic
+💰  Price:          ₹199
+📅  Member Since:   June 2026
+📅  Next Billing:   22 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
 🔢  Card Last 4:    h\x2A\x2A\x2A\x40okicici
 💳  Pay Method:     UPI
 
@@ -82,6 +120,9 @@
 .netflix.com	TRUE	/	FALSE	1792238154	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1792238154	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1788793485	profilesNewSession	0
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

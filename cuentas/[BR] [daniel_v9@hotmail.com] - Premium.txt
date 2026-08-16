@@ -2,6 +2,44 @@
               NETFLIX PREMIUM ACCOUNT
 ======================================================================
 
+👤  Name:           Carlos
+📧  Email:          daniel_v9@hotmail.com
+🌍  Country:        Brazil (BR)
+
+📋  Plan:           Premium
+💰  Price:          BRL 59.90
+📅  Member Since:   May 2023
+📅  Next Billing:   September 1, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    0157
+💳  Pay Method:     CC
+
+📞  Phone:          (31) 98872-3079
+✅  Phone Verified: No
+
+👥  Profiles (1):  Carlos
+🆔  User GUID:      F52KN5UUP5D2VPAMIES3JITGZU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAbOx%2F%2F429Nok9CiqO2VEAtR6%2F7KJH8Xu5bKXAQV1Jhj%2BjtR4dwB9IXwzCwUrX1qS99T%2FrEDMBt0uMXE2FZ5UqKXNfgEbzauhcbmXWckzG9Yc9t62PjCyV5OFiEN0gZ5jf2eydsqdGdBoAvwr3xdAZjDCaBSFgTuL9LUs3QPJ%2B2%2BPzX7Cn1lFkhJfc9MRfN6pGK2Y34U02I2TPcVdirLpg%2F4SvnJjgQU%2FK0hno7%2FnTAqJyN%2FvO%2FxajNpug0oviZCpkVtqGAYiDgoMh4cU8LGT0IhLpYvJ
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAbOx%2F%2F429Nok9CiqO2VEAtR6%2F7KJH8Xu5bKXAQV1Jhj%2BjtR4dwB9IXwzCwUrX1qS99T%2FrEDMBt0uMXE2FZ5UqKXNfgEbzauhcbmXWckzG9Yc9t62PjCyV5OFiEN0gZ5jf2eydsqdGdBoAvwr3xdAZjDCaBSFgTuL9LUs3QPJ%2B2%2BPzX7Cn1lFkhJfc9MRfN6pGK2Y34U02I2TPcVdirLpg%2F4SvnJjgQU%2FK0hno7%2FnTAqJyN%2FvO%2FxajNpug0oviZCpkVtqGAYiDgoMh4cU8LGT0IhLpYvJ
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
 👤  Name:           jkt
 📧  Email:          daniel_v9@hotmail.com
 🌍  Country:        Brazil (BR)
@@ -85,6 +123,9 @@
 .netflix.com	TRUE	/	FALSE	1793567482	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1793567482	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1788772917	profilesNewSession	0
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

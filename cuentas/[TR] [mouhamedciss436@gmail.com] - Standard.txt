@@ -9,6 +9,44 @@
 📋  Plan:           Standard
 💰  Price:          289.99 TL
 📅  Member Since:   May 2023
+📅  Next Billing:   September 15, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    3869
+💳  Pay Method:     CC
+
+📞  Phone:          0535 573 74 41
+✅  Phone Verified: No
+
+👥  Profiles (1):  mk
+🆔  User GUID:      HUW45L5I2JFZVCGHFSABUD5KXE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLEAVtWlJxbsTRYEuQgGhu3EbCWCRKd5mGD6bzkjBIrgnPiEYCm2i8zfTohhvn5%2FqwyKhRoOJQm5AmaKSLI7VoE7DiTGf8XMZvCgQl5wJlNyZSuZCaPj6rWsyhjz%2Fu1WcScOG%2BpJ8pQkKQALB9Xj3PWEkbOeKGkeA8zoA%2BcyKalOmmVjNyqLD4W8svUy3WgHKCJq7kf%2FmU6iNKm1%2BUpi%2F9JG5AemevEL2jajZVt%2FJE6b9Nzt%2FhltfzcF2k3bN7cYg02rPWL63IYBiIOCgwdt9LjNPTUQcizhRA%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLEAVtWlJxbsTRYEuQgGhu3EbCWCRKd5mGD6bzkjBIrgnPiEYCm2i8zfTohhvn5%2FqwyKhRoOJQm5AmaKSLI7VoE7DiTGf8XMZvCgQl5wJlNyZSuZCaPj6rWsyhjz%2Fu1WcScOG%2BpJ8pQkKQALB9Xj3PWEkbOeKGkeA8zoA%2BcyKalOmmVjNyqLD4W8svUy3WgHKCJq7kf%2FmU6iNKm1%2BUpi%2F9JG5AemevEL2jajZVt%2FJE6b9Nzt%2FhltfzcF2k3bN7cYg02rPWL63IYBiIOCgwdt9LjNPTUQcizhRA%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           mk
+📧  Email:          mouhamedciss436@gmail.com
+🌍  Country:        Turkey (TR)
+
+📋  Plan:           Standard
+💰  Price:          289.99 TL
+📅  Member Since:   May 2023
 📅  Next Billing:   August 15, 2026
 🎁  Free Trial:     No
 
@@ -100,6 +138,9 @@
 .netflix.com	TRUE	/	FALSE	1797462368	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Dec+16+2025+23%3A06%3A08+GMT%2B0000+(heure+moyenne+de+Greenwich)&version=202510.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=e3e69024-4851-4b21-aec0-a74fc5703a77&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
 .netflix.com	TRUE	/	FALSE	1780078886	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1780078886	netflix-sans-bold-3-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

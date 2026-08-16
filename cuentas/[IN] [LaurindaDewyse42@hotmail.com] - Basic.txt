@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAWNHF0waQzX1iRx8NOzJ6hq%2FS48LybSrzN3M6kVrC%2BsgSdrA1K7CX%2Fo3lpN8xnmGeLxczp%2B4XszVztxJ1EcUCwaWcyXNL%2FIXVdqPBi3RrhtyAMDjEcm1GjLtZWlkcKAfd9BJg7LIiz%2FDzB0LtHiBwdNwJRmR3oGX4xEAQZQ23KMai8u8FeZXsyNmcP7nhBG0dwffhxnHFheRleDXN6TGGS6bZkuhstMinzdMU3vlipaEsBxd7XiqdfbFwx3FhvZptQCZGAYiDgoMiOtTTdCA870cQ8VH
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAWNHF0waQzX1iRx8NOzJ6hq%2FS48LybSrzN3M6kVrC%2BsgSdrA1K7CX%2Fo3lpN8xnmGeLxczp%2B4XszVztxJ1EcUCwaWcyXNL%2FIXVdqPBi3RrhtyAMDjEcm1GjLtZWlkcKAfd9BJg7LIiz%2FDzB0LtHiBwdNwJRmR3oGX4xEAQZQ23KMai8u8FeZXsyNmcP7nhBG0dwffhxnHFheRleDXN6TGGS6bZkuhstMinzdMU3vlipaEsBxd7XiqdfbFwx3FhvZptQCZGAYiDgoMiOtTTdCA870cQ8VH
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Varun
+📧  Email:          LaurindaDewyse42@hotmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Basic
+💰  Price:          ₹199
+📅  Member Since:   November 2025
+📅  Next Billing:   26 July 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Varun
+🆔  User GUID:      5G47APJUHJDIXM6RGECVLEBY5A
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAdsy35DCjIgEBd%2BzGah8Gbr76ol64Sw%2FLcmh%2FVHMpmMKnwqvlHpXPgIwBM3JFKP2Jt%2FwaOx%2BnVKNfff8T7dyHxkF7YI0HgSqG9dHmgQb7tOIagGylhmKbRkazk25MQg9dG3SiSTlflGJY2gQ9YhDRL6QjpAvZGhSbbFGGFQ1QfhTJcep5%2F3%2FSxeHGNuMI0yyYMo%2Fd86ssspCZKfuUcedxYA8S5dmSHRQ%2BN4d0jUE4Qe8A3fPNZJqj2UIaKmq4B3ov4wvGAYiDgoMzwiPWM%2BXIAOPeCHz
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAdsy35DCjIgEBd%2BzGah8Gbr76ol64Sw%2FLcmh%2FVHMpmMKnwqvlHpXPgIwBM3JFKP2Jt%2FwaOx%2BnVKNfff8T7dyHxkF7YI0HgSqG9dHmgQb7tOIagGylhmKbRkazk25MQg9dG3SiSTlflGJY2gQ9YhDRL6QjpAvZGhSbbFGGFQ1QfhTJcep5%2F3%2FSxeHGNuMI0yyYMo%2Fd86ssspCZKfuUcedxYA8S5dmSHRQ%2BN4d0jUE4Qe8A3fPNZJqj2UIaKmq4B3ov4wvGAYiDgoMzwiPWM%2BXIAOPeCHz
 📺  TV:             https://www.netflix.com/tv2
@@ -303,6 +341,9 @@ Netflix COOKIE :👇
 .netflix.com	TRUE	/	FALSE	1789893270	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1789893270	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1789893270	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
 
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal

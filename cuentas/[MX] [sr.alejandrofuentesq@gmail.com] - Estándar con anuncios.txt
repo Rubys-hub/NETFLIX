@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAZs%2BFA%2FMANB79qPnQD6uAAuVLluxOQ97SWDfpgwunXt5qrdHBatQKuAkfurSorMfRMXBlMDLVps8d14ha7vGuPYO8rVw%2F6m63kodJ3LbsY40xz3cgwry5MRA1PIeVAYGNp0DssOQfYLa1D97PJSp0N4aXn%2FT7fv%2BGwrjE%2BQ4Wy9g8ogfTpxoh0vnlBn77yl7kjlE%2B3RvzQ4D1FGMXACtCOelt1v4y0mXv4pgJJ9EaDEZ%2FtPImqf0sTBDnf4WnbxR%2BjToGAYiDgoMuSfdYqfbjovMbRXF
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAZs%2BFA%2FMANB79qPnQD6uAAuVLluxOQ97SWDfpgwunXt5qrdHBatQKuAkfurSorMfRMXBlMDLVps8d14ha7vGuPYO8rVw%2F6m63kodJ3LbsY40xz3cgwry5MRA1PIeVAYGNp0DssOQfYLa1D97PJSp0N4aXn%2FT7fv%2BGwrjE%2BQ4Wy9g8ogfTpxoh0vnlBn77yl7kjlE%2B3RvzQ4D1FGMXACtCOelt1v4y0mXv4pgJJ9EaDEZ%2FtPImqf0sTBDnf4WnbxR%2BjToGAYiDgoMuSfdYqfbjovMbRXF
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Alex
+📧  Email:          sr.alejandrofuentesq@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   enero de 2025
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          462 305 4343
+✅  Phone Verified: No
+
+👥  Profiles (1):  sr.alejandrofuentesq
+🆔  User GUID:      VS4UD4NXKVBU3DGQOG6WFSVH7U
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAYh7JHEVfJ3FicPZd5hLtTqi%2BcKX1YVwZUPmiBDRlXR8kAzutxWgsAROrngPEQMZXWyZSgnDkxB3D6DwEXHb9wcc9YWues5VVs2cR%2Bq5Hn%2F9kC6rXUnbZsJ253Id9CrGu2SNoUo6WNKthdmP31jbKMYtzhKvd2YQvxQ3GxJwDBTVm0KUjT%2BvqDq34EnQIXfEnFLx%2FaR6%2FPIPcMzVeoOy0vHX%2FTGYqO4wEzDexHdvHwqZRDmtSGfVzM4if4ZC3MC66XA2GAYiDgoMBbLpb%2BhXnpo%2BE3rU
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAYh7JHEVfJ3FicPZd5hLtTqi%2BcKX1YVwZUPmiBDRlXR8kAzutxWgsAROrngPEQMZXWyZSgnDkxB3D6DwEXHb9wcc9YWues5VVs2cR%2Bq5Hn%2F9kC6rXUnbZsJ253Id9CrGu2SNoUo6WNKthdmP31jbKMYtzhKvd2YQvxQ3GxJwDBTVm0KUjT%2BvqDq34EnQIXfEnFLx%2FaR6%2FPIPcMzVeoOy0vHX%2FTGYqO4wEzDexHdvHwqZRDmtSGfVzM4if4ZC3MC66XA2GAYiDgoMBbLpb%2BhXnpo%2BE3rU
 📺  TV:             https://www.netflix.com/tv2
@@ -99,6 +137,9 @@
 .netflix.com	TRUE	/	FALSE	1766054604	flwssn	ba2f073f-98bf-4b24-9380-0caf55ffc919
 .netflix.com	TRUE	/	TRUE	1797579819	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSASALq5gI4apmCDOn8jLl5XsVbvBnfVFE.%26dt%3D1766043818506
 .netflix.com	TRUE	/	TRUE	1797579819	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKEA5rxyDbW7kHOE9BCjpJSJ0dCPjHNqSS7GrsPTfStUWYn9vuTh-1YC4G3K82oG8AMvSFWIBwkS_3SL2oFnXtTWL9G4EHdbAQVLVa7P29IreMN-YikBLlOrVydHpuj35J7NZKrGFMuOCypOIdGZ9jtLyEfy6Lb5ZQw8jXObe9GwL1irdb0V_nwSceC5RJr60kshFJB41_3uzfZbIoaMEssP7sgxQ2Fuo4n0qjAFpcsG3yl31b9J4zlqs6jVFOZFJMCJFjCSr0GL0D7brVf2ty1dJSOuTe6zi4WNaVmMAqSpNHX5qDIFxCMym1wbnt7kvGnmIzu-Pnh-8NsEizndyjS6h9h0ikiqJRfaIyJddkQvgNsFXpx0f7VvTckCqcCMNZK9s8Dkdb5m9BmraZu5FsjkLVnOpWefPRmfFvONTVeRVLHO5BoEazDfX1wuqsfR4RO5ZCSxsHD96dlvkOeUS_38NU3eE6fHzA8gaxm_CCQvlFxFA0RmRXNHL6yT_DPharAbyAo7JgYBiIOCgwGgJM455Dh3Ow_JWs.%26pg%3DVS4UD4NXKVBU3DGQOG6WFSVH7U%26ch%3DAQEAEAABABTxZPHiEsKLDc3JRN5K2Bj4Stq7Nf3irP4.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

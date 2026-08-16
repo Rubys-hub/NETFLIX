@@ -2,6 +2,44 @@
               NETFLIX PREMIUM ACCOUNT
 ======================================================================
 
+👤  Name:           New
+📧  Email:          innocham3@gmail.com
+🌍  Country:        Germany (DE)
+
+📋  Plan:           Premium
+💰  Price:          €19.99
+📅  Member Since:   December 2025
+📅  Next Billing:   20 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    9716
+💳  Pay Method:     CC
+
+📞  Phone:          0682 386 922
+✅  Phone Verified: No
+
+👥  Profiles (1):  New
+🆔  User GUID:      6OGU33LYH5EPRLRNKZAL5BL4NY
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAWJnau%2B2yltS7xBDo1j0zLh%2BEpBehMLltOCIwIqNa3muTPznlRQ9KWnCJQ62wQZoFhEaKP73MnU8B9sfDXUUUEi1b2Lajb2R0fFWc7PLJP3zpf5dcQsgG49rfxb2eys2Yn6N%2BAc%2Bh8L58zfRykcK4QQCRDMngIEZyvIBABwTu%2FRP4i%2F5ZmiTkxqAcTBdlpm9dr1N1OWWylxv6vnQunt1HrzxnT1KBcHkXDyAKZLd6p4GKFY6v%2F4rrghp8FV1ZycjAp3bGAYiDgoM9JN0%2F6lLhjxyiT07
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAWJnau%2B2yltS7xBDo1j0zLh%2BEpBehMLltOCIwIqNa3muTPznlRQ9KWnCJQ62wQZoFhEaKP73MnU8B9sfDXUUUEi1b2Lajb2R0fFWc7PLJP3zpf5dcQsgG49rfxb2eys2Yn6N%2BAc%2Bh8L58zfRykcK4QQCRDMngIEZyvIBABwTu%2FRP4i%2F5ZmiTkxqAcTBdlpm9dr1N1OWWylxv6vnQunt1HrzxnT1KBcHkXDyAKZLd6p4GKFY6v%2F4rrghp8FV1ZycjAp3bGAYiDgoM9JN0%2F6lLhjxyiT07
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
 👤  Name:           Assia
 📧  Email:          innocham3@gmail.com
 🌍  Country:        Germany (DE)
@@ -99,6 +137,9 @@
 .netflix.com	TRUE	/	FALSE	1811097500	OptanonConsent	isGpcEnabled=0&datestamp=Sat+May+23+2026+21%3A38%3A20+GMT%2B0300+(East+Africa+Time)&version=202604.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=95d247d4-f0b7-46c5-803b-8dfc99a288ad&interactionCount=0&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&prevHadToken=0&isDntEnabled=0
 .netflix.com	TRUE	/	TRUE	1811097498	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKfAy6xHUqJKBR8Kn1wviE2fxd4MVgNgDOyVLuCI7wrAHvFZssXhxF01_xrBO5Zy8zEb1Q1EiMlaJE6_lm1M2ZkvfxnNRggZ2z7HQ5yN2kr-NTZn_6t6GPD3WtSDcZs2EAiQllTxBdCyHkuIaIYZZg5GckMysi_f8uv8oa0_xLEFah-8rjUF8jhF3cD7C3jR80ZLkAUZUYXAuf70DQ_idNa3PM-Ei7rM8fWuwib4WMtV3f2y-1NxYduQ_pjTrepWBEME4AVW72IegcE7iCX9l1vaaQdNpij4L6mnklw2qx-_JhMGNLhN6mOB0nlEx3X9G1BDro3UB8bPYwCkjPecgHKvjQB2OpHmw-b6utuZYDjguBrXpoQVpj2ItnFR4bES1A3ni5-u6pJYaH6qoJMr7EcdBx2kdKGh7AKeE5DS_ZuHK0CcUqIcGy4o2QuPy8vp_2RVnsHQU9_9SU9-Sb8abC_P-YAegAEryIaiK5Yd0kWJSW-KdczYxtl22mqTFFx4R9c_nwGwpqDHEzmHzeAIzlVGCeFcjVP4oMz2xLZOyIvB1YYBiIOCgwfYi16wXOrDIbuaBI.%26pg%3D6OGU33LYH5EPRLRNKZAL5BL4NY%26ch%3DAQEAEAABABT_O3MHeHkAQjeGJvaN0oVDJi_udlcMeVo.
 .netflix.com	TRUE	/	TRUE	1811097498	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTiPe69Spk5sTNAmVgOxQTzWWGbvMRAJlg.%26dt%3D1779561497855
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

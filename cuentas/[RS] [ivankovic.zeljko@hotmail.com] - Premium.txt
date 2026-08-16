@@ -2,6 +2,44 @@
               NETFLIX PREMIUM ACCOUNT
 ======================================================================
 
+👤  Name:           Željko
+📧  Email:          ivankovic.zeljko@hotmail.com
+🌍  Country:        Serbia (RS)
+
+📋  Plan:           Premium
+💰  Price:          10,99 EUR
+📅  Member Since:   srpanj 2024.
+📅  Next Billing:   30. kolovoza 2026.
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    8195
+💳  Pay Method:     CC
+
+📞  Phone:          060 3719931
+✅  Phone Verified: No
+
+👥  Profiles (1):  Željko
+🆔  User GUID:      OV4B7Q35OJBD5OAW3AZLYLNUJE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAemAl2ZEgIv8E4G%2FgDolHwAO7CrzjzbMEI4Pkk2ioqBddHndIX80rfHi4CuMMLxOi%2BS1oEVJsXCbBQL31jrEzNgyJ7M9%2BIs0ob8wXD%2FS6WpT26GfFt0V7iAUwcSrid3OIlDoxe3V6VauYCpcVIOIJwe%2BeeCrNWF78Gs6jQvfn9iiPUPVhVkglekvdIOJjzWz8fWr5gC6qllyBtA6phg3ianSVEfxRMQAARmfj%2FJvzJgdFsH8qN6ivxaM%2Bu9QFYevK%2FWYGAYiDgoMBSQdYJ96du2hyqnk
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAemAl2ZEgIv8E4G%2FgDolHwAO7CrzjzbMEI4Pkk2ioqBddHndIX80rfHi4CuMMLxOi%2BS1oEVJsXCbBQL31jrEzNgyJ7M9%2BIs0ob8wXD%2FS6WpT26GfFt0V7iAUwcSrid3OIlDoxe3V6VauYCpcVIOIJwe%2BeeCrNWF78Gs6jQvfn9iiPUPVhVkglekvdIOJjzWz8fWr5gC6qllyBtA6phg3ianSVEfxRMQAARmfj%2FJvzJgdFsH8qN6ivxaM%2Bu9QFYevK%2FWYGAYiDgoMBSQdYJ96du2hyqnk
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
 👤  Name:           Zeljko
 📧  Email:          ivankovic.zeljko@hotmail.com
 🌍  Country:        Serbia (RS)
@@ -79,6 +117,9 @@
 .netflix.com	TRUE	/	TRUE	1816008039	NetflixId	ct%3DBgjHlOvcAxKJBPCH3zPLp9S1_WoeB1m6MX3-4be_Um6WnsjV5oWyW5fYCVY5DAMCyJ5Zgz_CmTDuq3xknQdY4yPMG_m8tfiMzgiMGE-1KZZVuHhT6iDlUco8PrRvQ84P-sIuCE2KWLt97e0hqsD2dwsZJysO82DWtS_0Q0g3Rnib8Kwr3x5f4BzHDtT8mdUknuPomu4Mg91WzKLcKYZ7-x-nI--icVdbrjzTfMzFuQVOpMtqRziI9dRKhrNJWj23F1HzZRnyJavfJ2g6w4tvIlvsqeNkCAFizpbKV0Igp51v0n7UmBZTR-OydbNFv1fPQ_8WO_4eikLewgST6b8ukpDnbKxPzaNUmTbM8_Ljj1F9rluXwhFYTV2nIA9FbD4qQHiR-UoF-GKc3zA6kJr_isYTPC59t3lR56WcMw7Jitgi7wfaEb4wxT6YoZr46sC-u8ToaGANh4CRsuk5cO5h1hW1uTRB3gCnoBgRhcAvJk8ZiO7-3SCvRoBF8tRfBfou33-UPbludpSaKwpetB5_z74AM89a8TkB-tNRa94M8dSlBQzwMJbLVjF_IkrtOf5rHp0wRjeUdA5TUy22NhK0zGStsUmRmC9pvvQf126Q55xPS3xaKQ2YT9TItVY7-PAwNQl4OGBxey-da6_WQLzLMwLFS6xNDedcHQ3WwLW4x_xT0kI7rtoIeEB_j_WYloIeitMxGAYiDgoMIQR0JemCTmH7tt8p%26ch%3DAQEAEAABABShre1WI9RJIdH3NFekFfoj0RKkIrreOZM.%26v%3D3%26pg%3DOV4B7Q35OJBD5OAW3AZLYLNUJE
 .netflix.com	TRUE	/	TRUE	1816008039	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABStqhY_y58cjmiD3UQLHFLoAC7zQ7e3vBw.%26dt%3D1784472039571
 .netflix.com	TRUE	/	FALSE	1792248041	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

@@ -2,6 +2,44 @@
               NETFLIX PREMIUM ACCOUNT
 ======================================================================
 
+👤  Name:           Miag
+📧  Email:          0181218@naver.com
+🌍  Country:        South Korea (KR)
+
+📋  Plan:           Premium
+💰  Price:          KRW 17.000
+📅  Member Since:   marzo de 2026
+📅  Next Billing:   18 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     LOCAL
+🔢  Card Last 4:    4183
+💳  Pay Method:     CC
+
+📞  Phone:          010-8373-1669
+✅  Phone Verified: No
+
+👥  Profiles (1):  Miag
+🆔  User GUID:      OLAQHB3DGFFV3DHCMFYDCLTTLM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAbLjDtcts8OHavg79G62TqU5%2FIMFUX0TueEsZIV1C1tEN2cPl%2FrpcSw4TpmvTKrXXTernEeI8hqE7TFswrEvuFZtBmeeYTHlHCEX%2FJaYnkfvS2F12vjmAkKC6sguxDV6cMbrz0ss%2BO5Tx%2B%2BPZ1oZt8xiD0FRWkD%2FaJpbXaP9ywsKWaYGkKuOvteqKF73uInT4HaslMWMv0722PC8L0AsWKS0bNdZGwMYLB1LSD24exExttCTVYxssFujeVbSsmjlUlQpGAYiDgoM8T7mvdPLjqGgNjSF
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAbLjDtcts8OHavg79G62TqU5%2FIMFUX0TueEsZIV1C1tEN2cPl%2FrpcSw4TpmvTKrXXTernEeI8hqE7TFswrEvuFZtBmeeYTHlHCEX%2FJaYnkfvS2F12vjmAkKC6sguxDV6cMbrz0ss%2BO5Tx%2B%2BPZ1oZt8xiD0FRWkD%2FaJpbXaP9ywsKWaYGkKuOvteqKF73uInT4HaslMWMv0722PC8L0AsWKS0bNdZGwMYLB1LSD24exExttCTVYxssFujeVbSsmjlUlQpGAYiDgoM8T7mvdPLjqGgNjSF
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
 👤  Name:           Abdou
 📧  Email:          0181218@naver.com
 🌍  Country:        South Korea (KR)
@@ -81,6 +119,9 @@
 .netflix.com	TRUE	/	FALSE	1790238437	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1790238437	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1790238437	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

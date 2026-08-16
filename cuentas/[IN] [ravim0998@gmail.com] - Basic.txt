@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAWHcHaet8Uq%2FccjR1%2B2eMgk36V5vRtGgx4w79Sd7qjs%2BVM2PYE6X2pWXxfqaz47bXilfy8LV54V9XsxZFeSofyT6bMUmoFFlmPTwcwqRq%2B7h5ycOFO1SvB30j4cucScV5xm88DOOQ2GafgkXYkF7%2BIVtkwfIWV3byLKcgXtmw%2F7o%2BI2CremSIm0dapnWwVZHdnLZtE0ct1NZywp5p9KdrNi%2FJ3RlPdQUEDdT%2B4riNokHyFpPrt3rMjCRcbEP9eAvgvvMGAYiDgoMGhfHgd6jqQIodLN9
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAWHcHaet8Uq%2FccjR1%2B2eMgk36V5vRtGgx4w79Sd7qjs%2BVM2PYE6X2pWXxfqaz47bXilfy8LV54V9XsxZFeSofyT6bMUmoFFlmPTwcwqRq%2B7h5ycOFO1SvB30j4cucScV5xm88DOOQ2GafgkXYkF7%2BIVtkwfIWV3byLKcgXtmw%2F7o%2BI2CremSIm0dapnWwVZHdnLZtE0ct1NZywp5p9KdrNi%2FJ3RlPdQUEDdT%2B4riNokHyFpPrt3rMjCRcbEP9eAvgvvMGAYiDgoMGhfHgd6jqQIodLN9
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           ravim0998
+📧  Email:          ravim0998@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Basic
+💰  Price:          ₹199
+📅  Member Since:   November 2025
+📅  Next Billing:   27 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    r\x2A\x2A\x2A\x40okicici
+💳  Pay Method:     UPI
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  ravim0998
+🆔  User GUID:      6WNEN4REOJGWZO3Z7G3U4PDRMA
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAW%2BiEelGfZmNwqkR8bZhECzflYnHRFQC3b3N6do6vhpYV7UcQxoxdokcGn%2Fiqsw9l1P0N033oEfOJEDM4jDSlq9KgPPxQjbpnxYiPpR8iWAwmGRiOH17vHX8Xc9BMhP%2Fuhr06DL1wizymY03dFjoXgH6KtfOShUwfyTWgeC1r16dAKcrl8lwpr90aYotBIuDeo4QHZg4WarK26bb5Q74PDaO413A7Hzn3hfSPbgNfflJL3Gw%2FecE7ab%2Fn%2F9dCrEQzLWuGAYiDgoMjNDsHQ2jkVkhF6sh
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAW%2BiEelGfZmNwqkR8bZhECzflYnHRFQC3b3N6do6vhpYV7UcQxoxdokcGn%2Fiqsw9l1P0N033oEfOJEDM4jDSlq9KgPPxQjbpnxYiPpR8iWAwmGRiOH17vHX8Xc9BMhP%2Fuhr06DL1wizymY03dFjoXgH6KtfOShUwfyTWgeC1r16dAKcrl8lwpr90aYotBIuDeo4QHZg4WarK26bb5Q74PDaO413A7Hzn3hfSPbgNfflJL3Gw%2FecE7ab%2Fn%2F9dCrEQzLWuGAYiDgoMjNDsHQ2jkVkhF6sh
 📺  TV:             https://www.netflix.com/tv2
@@ -304,6 +342,9 @@ Netflix COOKIE :👇
 .netflix.com	TRUE	/	FALSE	1786353984	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1786353984	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1785603413	profilesNewSession	0
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
 
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal

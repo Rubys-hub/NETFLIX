@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAUz395mu6BkFQiOUNma0P3t6CHD4QyALb6oym5jAQS6zfarP193bH4jcd%2BHCc6KiKtp1jv6ArTUeFgD2Ucval2er45CDjNT9as3fC%2Bap0IVOchydDep3OTGODhmdY6qu9gsBZcGR%2BL%2FLn77w7IcoSi38syhH0%2BM3kzfitS%2FKqKe0GQPvqMi3uessZVHzrh%2FcC0P4%2FvLm7f7dhSX%2BbsdkeZjteMtnwKBXPi1yUts0Lj7rudKb0%2BbapA2kuBaML19IMAwYGAYiDgoM3IMqSKUF8BHWZf9a
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAUz395mu6BkFQiOUNma0P3t6CHD4QyALb6oym5jAQS6zfarP193bH4jcd%2BHCc6KiKtp1jv6ArTUeFgD2Ucval2er45CDjNT9as3fC%2Bap0IVOchydDep3OTGODhmdY6qu9gsBZcGR%2BL%2FLn77w7IcoSi38syhH0%2BM3kzfitS%2FKqKe0GQPvqMi3uessZVHzrh%2FcC0P4%2FvLm7f7dhSX%2BbsdkeZjteMtnwKBXPi1yUts0Lj7rudKb0%2BbapA2kuBaML19IMAwYGAYiDgoM3IMqSKUF8BHWZf9a
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           excalibur0709d
+📧  Email:          excalibur0709d@gmail.com
+🌍  Country:        Turkey (TR)
+
+📋  Plan:           Basic
+💰  Price:          189.99 TL
+📅  Member Since:   April 2026
+📅  Next Billing:   July 28, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     TROY
+🔢  Card Last 4:    4610
+💳  Pay Method:     CC
+
+📞  Phone:          0551 826 74 92
+✅  Phone Verified: No
+
+👥  Profiles (1):  excalibur0709d
+🆔  User GUID:      6BGZLJ4NU5AJ5BSIN5ZG6KGO7E
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCARpOO48a7T6CDn%2B%2FbRAZWk2pZkfomk0G3OccfkctSs6X%2FoUJERRqtTItktVKNgk1e7cfjmV3oBaFaRpMQu8TpfEzAkK0APa8eBTiYymUPTfbWxoB%2FlqxZ9lNaXgszagrSnvTuTEOIe6Sdu4jew%2Fu0%2Bc%2FtmW7iYqC2cxRZDyuKGdSF6Fdcv3%2BkEWZNqeDUI1wIMzN8vbZoTbWsE6oJ1EFNVBCISyQcklINa0gSVpV3YephMPNnfKu0OlIrwqwdlb6hqOdGAYiDgoM1sj4LajWIgn4HrVb
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCARpOO48a7T6CDn%2B%2FbRAZWk2pZkfomk0G3OccfkctSs6X%2FoUJERRqtTItktVKNgk1e7cfjmV3oBaFaRpMQu8TpfEzAkK0APa8eBTiYymUPTfbWxoB%2FlqxZ9lNaXgszagrSnvTuTEOIe6Sdu4jew%2Fu0%2Bc%2FtmW7iYqC2cxRZDyuKGdSF6Fdcv3%2BkEWZNqeDUI1wIMzN8vbZoTbWsE6oJ1EFNVBCISyQcklINa0gSVpV3YephMPNnfKu0OlIrwqwdlb6hqOdGAYiDgoM1sj4LajWIgn4HrVb
 📺  TV:             https://www.netflix.com/tv2
@@ -268,6 +306,9 @@ Netflix COOKIE :👇
 .netflix.com	TRUE	/	FALSE	1784907428	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1784907428	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1785603413	profilesNewSession	0
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
 
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal

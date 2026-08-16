@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAX4mHH8Tzaj4PQwxKdNCeDQB%2Bgl%2Fk%2FNF6oSDuM9bOBhhL0yyhdRHwST1sBq56yc4xMb8j0JNpMPgUfNvFqiXtzY3H%2B%2Ffxezj1r3LJnabGg6sCMibm6r6TCWvUZzFC4uUdrArgqEoLUT60pb48BT7I8XbxTJ3gyaxuVjOSrnXHoI8Gp25LwuFGBTc%2BDIVOsphIhILwnAXRePIIB%2BcXZHDclhG3FCpoZdYZtPax%2Fh42OF87oL%2F03TdsnBUm1M5kFsaUs8EGAYiDgoMaIQimsjVZntxzoT4
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAX4mHH8Tzaj4PQwxKdNCeDQB%2Bgl%2Fk%2FNF6oSDuM9bOBhhL0yyhdRHwST1sBq56yc4xMb8j0JNpMPgUfNvFqiXtzY3H%2B%2Ffxezj1r3LJnabGg6sCMibm6r6TCWvUZzFC4uUdrArgqEoLUT60pb48BT7I8XbxTJ3gyaxuVjOSrnXHoI8Gp25LwuFGBTc%2BDIVOsphIhILwnAXRePIIB%2BcXZHDclhG3FCpoZdYZtPax%2Fh42OF87oL%2F03TdsnBUm1M5kFsaUs8EGAYiDgoMaIQimsjVZntxzoT4
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Jess
+📧  Email:          jessleigh04@outlook.com
+🌍  Country:        United Kingdom (GB)
+
+📋  Plan:           Standard
+💰  Price:          £12.99
+📅  Member Since:   July 2022
+📅  Next Billing:   31 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          07957 031677
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jess
+🆔  User GUID:      2TOAIRO6BZHNFCVBGBWVJSWHRQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCATqthSuifRpig38P4lZtCoOwTwFYy%2B%2FmDwFtSpCEMZZgo7U593SR5wQHiomEu7FCmmozBdf0g16MZMKINi2eB3oeeFnK%2BDHPNzUrDHX%2FgwBZaLOo9nysnQUwCDwzVpZNE%2FG1N16ZG4JSVAlEaHRDMUL%2B5IOVeepzql8rX1EoKjUZrq%2FyMF%2FRQN178InAdzKvdAy44I0Cfr1F38tNhD%2BJtO6QFoh3yHDbzMZvOJnEzsL3uZX2iUlV9HLgYQpOeeZkqyIUGAYiDgoM61nmw2ggIsrXrxto
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCATqthSuifRpig38P4lZtCoOwTwFYy%2B%2FmDwFtSpCEMZZgo7U593SR5wQHiomEu7FCmmozBdf0g16MZMKINi2eB3oeeFnK%2BDHPNzUrDHX%2FgwBZaLOo9nysnQUwCDwzVpZNE%2FG1N16ZG4JSVAlEaHRDMUL%2B5IOVeepzql8rX1EoKjUZrq%2FyMF%2FRQN178InAdzKvdAy44I0Cfr1F38tNhD%2BJtO6QFoh3yHDbzMZvOJnEzsL3uZX2iUlV9HLgYQpOeeZkqyIUGAYiDgoM61nmw2ggIsrXrxto
 📺  TV:             https://www.netflix.com/tv2
@@ -82,6 +120,9 @@
 .netflix.com	TRUE	/	TRUE	1812458628	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSEpIYcVVWENL2klbC7mA4WkEIcVzodrwc.%26dt%3D1780922627100
 .netflix.com	TRUE	/	FALSE	1788698630	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1788698630	netflix-sans-normal-3-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

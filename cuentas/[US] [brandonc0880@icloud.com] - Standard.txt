@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAdwms2zYXmtYK0roO1huaSn1kyi9zreYga1AQH87SGRE7d6n8OdgTrJhfRiaMXiI6OFCMNSSmDJub3sg1KQCo0HxwWNCFh2b6sZWl2PNZsGKcV5F6DV%2Fr44OgH35r0AgkHiFp2wG4DpGAv4LnZffd8n75NBuy6gLC7TnHPRpXtwTtzH%2FLaLf0N07lDcOHJenqZQD7%2BVe0GqCUk3wV555b67AjN7pZyflUBBZ25cTY4EG%2FYRg8AGTvtJ9XbppZqBNuuGYGAYiDgoMx4xY1E%2BOXsH3TFaM
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAdwms2zYXmtYK0roO1huaSn1kyi9zreYga1AQH87SGRE7d6n8OdgTrJhfRiaMXiI6OFCMNSSmDJub3sg1KQCo0HxwWNCFh2b6sZWl2PNZsGKcV5F6DV%2Fr44OgH35r0AgkHiFp2wG4DpGAv4LnZffd8n75NBuy6gLC7TnHPRpXtwTtzH%2FLaLf0N07lDcOHJenqZQD7%2BVe0GqCUk3wV555b67AjN7pZyflUBBZ25cTY4EG%2FYRg8AGTvtJ9XbppZqBNuuGYGAYiDgoMx4xY1E%2BOXsH3TFaM
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           kantotera
+📧  Email:          brandonc0880@icloud.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard
+💰  Price:          $19.99
+📅  Member Since:   February 2026
+📅  Next Billing:   July 29, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    7990
+💳  Pay Method:     CC
+
+📞  Phone:          (240) 889-7414
+✅  Phone Verified: No
+
+👥  Profiles (1):  kantotera
+🆔  User GUID:      HHC2RPSEQ5GE3D66C626WCGCGM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCActPCRH86PgCuVE1CxLqTyxjQp5vz7Fvls6%2B8w1cCAxiTMC%2BrviXBRMHo5F5Rn%2F4wYHnh64N%2BT9oaiAlJGGDPsPoDgm8GriTb45amOKkkSa%2B0OjWAtJteug27RdKD1hXpyBDpzGww7UQcbrX0EI%2Fz1JSUtHYozowEmiyh2gRLriQHp1QghF9JBIsZ2wSIQy%2F1ZgaZJR1mBnbIvSlmkHkxgdk1XF166bcaHLzKaSdKIQ%2F9G0PP%2FKbsFADt8%2F4q02ZhlthGAYiDgoMtd6ZvOS8xWvsNPr5
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCActPCRH86PgCuVE1CxLqTyxjQp5vz7Fvls6%2B8w1cCAxiTMC%2BrviXBRMHo5F5Rn%2F4wYHnh64N%2BT9oaiAlJGGDPsPoDgm8GriTb45amOKkkSa%2B0OjWAtJteug27RdKD1hXpyBDpzGww7UQcbrX0EI%2Fz1JSUtHYozowEmiyh2gRLriQHp1QghF9JBIsZ2wSIQy%2F1ZgaZJR1mBnbIvSlmkHkxgdk1XF166bcaHLzKaSdKIQ%2F9G0PP%2FKbsFADt8%2F4q02ZhlthGAYiDgoMtd6ZvOS8xWvsNPr5
 📺  TV:             https://www.netflix.com/tv2
@@ -304,6 +342,9 @@ Netflix COOKIE :👇
 .netflix.com	TRUE	/	FALSE	1807480603	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQ8DQAhOnqD2TIXDh9KIMGWa3R881q2WvQ.%26dt%3D1775944628247
 .netflix.com	TRUE	/	FALSE	1783720605	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1783720605	netflix-sans-normal-3-loaded	true
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
 
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal

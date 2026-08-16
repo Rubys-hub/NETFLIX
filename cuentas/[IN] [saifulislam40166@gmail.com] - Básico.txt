@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAVP4TsqYuGQvhPapgvwUkWkMiK6Xqm7DPzo6hvK68fqoLLSNhKdakIX5ombBluITbQhgtfdW0HSP22kzIdykdTK%2BitRe8h5E5zTO3P0z4oeE7sLc3SEZq8jPD5%2FMVAHgkveyj%2FP9eMQcnMJDCjmxxN7%2FXqeMnQNW9gj%2Frl4n9qbNWmaF4096OPL0O0G60MEvwfhdqTM3L62anRFmtTElUqcPsjJSDqLlgsdofprnSy%2F5Cn%2FBVGWRl8q%2B%2BKjsuI5BTazqGAYiDgoMH%2BJG9QDuCy4mDjMV
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAVP4TsqYuGQvhPapgvwUkWkMiK6Xqm7DPzo6hvK68fqoLLSNhKdakIX5ombBluITbQhgtfdW0HSP22kzIdykdTK%2BitRe8h5E5zTO3P0z4oeE7sLc3SEZq8jPD5%2FMVAHgkveyj%2FP9eMQcnMJDCjmxxN7%2FXqeMnQNW9gj%2Frl4n9qbNWmaF4096OPL0O0G60MEvwfhdqTM3L62anRFmtTElUqcPsjJSDqLlgsdofprnSy%2F5Cn%2FBVGWRl8q%2B%2BKjsuI5BTazqGAYiDgoMH%2BJG9QDuCy4mDjMV
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Wasif Ali
+📧  Email:          saifulislam40166@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Básico
+💰  Price:          199 INR
+📅  Member Since:   abril de 2026
+📅  Next Billing:   24 de julio de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          088221 40259
+✅  Phone Verified: No
+
+👥  Profiles (1):  Wasif Ali
+🆔  User GUID:      5EZTPLJEVREHVD4OMZLAWCGWKA
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAZgdFZ9bl3tjpsST7b1ELDPGB4oToFXFUojSEZF59GOrYLoDuBci3gXtCKb2vZDme7KY%2FAJtmqN7O6AH9ksdVzHmBBnWTC9kvd2AyQgYzBhaBx0iWYr7pfaMQ7IluDQoyE22Flile3vxssflwmmM6aoMh3nosPZZmMX0eEOptyCV112RbZ3W1DC%2BOmDhNvCU7YaZm8QyMbgtjaJZPvVVxwLn4fJ7FnZcG3CYJtGCb8BrfUSD2L%2FKk%2FJKM0PeeerpuVzbGAYiDgoMB3Z7VMi5lxYGA3uT
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAZgdFZ9bl3tjpsST7b1ELDPGB4oToFXFUojSEZF59GOrYLoDuBci3gXtCKb2vZDme7KY%2FAJtmqN7O6AH9ksdVzHmBBnWTC9kvd2AyQgYzBhaBx0iWYr7pfaMQ7IluDQoyE22Flile3vxssflwmmM6aoMh3nosPZZmMX0eEOptyCV112RbZ3W1DC%2BOmDhNvCU7YaZm8QyMbgtjaJZPvVVxwLn4fJ7FnZcG3CYJtGCb8BrfUSD2L%2FKk%2FJKM0PeeerpuVzbGAYiDgoMB3Z7VMi5lxYGA3uT
 📺  TV:             https://www.netflix.com/tv2
@@ -304,6 +342,9 @@ www.netflix.com	FALSE	/	FALSE	1783070475	OTSessionTracking	87b6a5c0-0104-4e96-a2
 .netflix.com	TRUE	/	TRUE	1783070454	gsid	eed80f90-f9f9-4738-9131-f6e84f38fff5
 .netflix.com	TRUE	/	FALSE	1790760054	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1790760054	netflix-sans-normal-3-loaded	true
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
 
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal

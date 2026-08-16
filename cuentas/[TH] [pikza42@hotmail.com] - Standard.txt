@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAUIiWIsFj0r%2FZq6VW3kb1W%2BcG%2BfKo28Rvis905rfQN%2BVbG3LoWutdgFGq9ZZVDwew%2FIkHL0t1AYKxjPDdaa73EG0C2HKzFNOFS1gcpkvhf30sM1c8Zw6ktwjUaWv9oP%2FnQ1k8rCD2oHu5RXolu9O4kPVme0nSNHpkIUqxDDOtbe%2BJS7DS6WpI1LG091UMSyPK3NzltYzx%2BY75bTdhl8eG1GKh3wNieVgLNyWIIkzM6zQfJV4hV7DuvVpCqewkaYuAa7CGAYiDgoMkbxw5agR0XqifSnq
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAUIiWIsFj0r%2FZq6VW3kb1W%2BcG%2BfKo28Rvis905rfQN%2BVbG3LoWutdgFGq9ZZVDwew%2FIkHL0t1AYKxjPDdaa73EG0C2HKzFNOFS1gcpkvhf30sM1c8Zw6ktwjUaWv9oP%2FnQ1k8rCD2oHu5RXolu9O4kPVme0nSNHpkIUqxDDOtbe%2BJS7DS6WpI1LG091UMSyPK3NzltYzx%2BY75bTdhl8eG1GKh3wNieVgLNyWIIkzM6zQfJV4hV7DuvVpCqewkaYuAa7CGAYiDgoMkbxw5agR0XqifSnq
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Pixelsz
+📧  Email:          pikza42@hotmail.com
+🌍  Country:        Thailand (TH)
+
+📋  Plan:           Standard
+💰  Price:          THB 349
+📅  Member Since:   July 2026
+📅  Next Billing:   August 31, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          095 724 8706
+✅  Phone Verified: No
+
+👥  Profiles (1):  Pixelsz
+🆔  User GUID:      X4CEKXSI6NCPDLUNR2NPDL4VR4
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAb2Q0behJhbQ%2B7I04aiEZRjyiwuxfQvaHCVXKQ%2BnEFkAGVBERlU93AWzFkQAdqajPghBNtJfZVHMAxgvqVBTluWnUwDkOLqdejfLVIXOcMVjQVgkHwgWqbjQgDTZCGtPELbxXZkrsDgiVZk0bkJGbODsWzyqitEA1A%2FaeOpI5sqeWNauoL9wQLa7uUs9Cz6KBgWCm8sfa7PB92I8GuN4LX2tYURL4SDADULBtYDLQ8mhMV1DpzsdUlKoueOs7Fxxt8t2GAYiDgoMAK3F%2FEPAyK8Qrjfa
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAb2Q0behJhbQ%2B7I04aiEZRjyiwuxfQvaHCVXKQ%2BnEFkAGVBERlU93AWzFkQAdqajPghBNtJfZVHMAxgvqVBTluWnUwDkOLqdejfLVIXOcMVjQVgkHwgWqbjQgDTZCGtPELbxXZkrsDgiVZk0bkJGbODsWzyqitEA1A%2FaeOpI5sqeWNauoL9wQLa7uUs9Cz6KBgWCm8sfa7PB92I8GuN4LX2tYURL4SDADULBtYDLQ8mhMV1DpzsdUlKoueOs7Fxxt8t2GAYiDgoMAK3F%2FEPAyK8Qrjfa
 📺  TV:             https://www.netflix.com/tv2
@@ -83,6 +121,9 @@
 .netflix.com	TRUE	/	FALSE	1792496335	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1792496335	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1792496335	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

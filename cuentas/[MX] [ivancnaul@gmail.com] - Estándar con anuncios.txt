@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLDAeOAlWzzZJGKWQ3%2F6kXdBsOHf3pnEdzaiQLJFSXr3UrJcJYOEeBnJnjFE%2B4bPV9UYt3RK6nuAvW5X50GnTMKQ3gJDDr%2FZ9uyCvKYubP0OAKSvTlGMLQ2%2Fc79PYPu9dAMAgNxLQkvYWQLr72ulIyCVEQ%2F1vO%2B94sDIhxJ1N4vS0B6KswqwyhU13ujPNhrw72QK%2FaZM%2BZ2YdI3GxrvDfqQK8OfHESp98f4x0Dg46mP6WMI9YFnhgNFOs9BzF4f8sSoh9lT%2BRgGIg4KDK7Tpr6jLWDVSB1j8w%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLDAeOAlWzzZJGKWQ3%2F6kXdBsOHf3pnEdzaiQLJFSXr3UrJcJYOEeBnJnjFE%2B4bPV9UYt3RK6nuAvW5X50GnTMKQ3gJDDr%2FZ9uyCvKYubP0OAKSvTlGMLQ2%2Fc79PYPu9dAMAgNxLQkvYWQLr72ulIyCVEQ%2F1vO%2B94sDIhxJ1N4vS0B6KswqwyhU13ujPNhrw72QK%2FaZM%2BZ2YdI3GxrvDfqQK8OfHESp98f4x0Dg46mP6WMI9YFnhgNFOs9BzF4f8sSoh9lT%2BRgGIg4KDK7Tpr6jLWDVSB1j8w%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Ivan
+📧  Email:          ivancnaul@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   junio de 2025
+📅  Next Billing:   5 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    8214
+💳  Pay Method:     CC
+
+📞  Phone:          991 104 6956
+✅  Phone Verified: No
+
+👥  Profiles (1):  Ivan
+🆔  User GUID:      SPPCWY6ZKBAT3F3KTTDQGMERJM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDAdMImzLldK7XMtIioMkvM46kJBEfzO4LdE5Q83jd4GXa7VzRiFYmbOGhZQSSz1n3ZtzgyfR2JyGJ01bQk6hN3peNMDkyJB5FdrpCwpIZd%2BLNQe4WPJuVaNZZGW12JJwacnx8VBd3Q%2F1ahnNxO18t%2BhEs5RPxWc2Cu66SdMmj8IlNCpRsqb1P3r%2FASErCDA%2Fl5EvFBSr06OJmxTYHW65kq7cXoZmjsphvN%2FkdCuqqJfsPnbupp%2B2FgRst66iCdZiXfwyV8xgGIg4KDPIkHP7TOFh6xinYbQ%3D%3D
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDAdMImzLldK7XMtIioMkvM46kJBEfzO4LdE5Q83jd4GXa7VzRiFYmbOGhZQSSz1n3ZtzgyfR2JyGJ01bQk6hN3peNMDkyJB5FdrpCwpIZd%2BLNQe4WPJuVaNZZGW12JJwacnx8VBd3Q%2F1ahnNxO18t%2BhEs5RPxWc2Cu66SdMmj8IlNCpRsqb1P3r%2FASErCDA%2Fl5EvFBSr06OJmxTYHW65kq7cXoZmjsphvN%2FkdCuqqJfsPnbupp%2B2FgRst66iCdZiXfwyV8xgGIg4KDPIkHP7TOFh6xinYbQ%3D%3D
 📺  TV:             https://www.netflix.com/tv2
@@ -99,6 +137,9 @@
 .netflix.com	TRUE	/	TRUE	1790964875	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRU0Iqv5B-_E5eHngXVCmrjS5cAR2XIYNk.%26dt%3D1759428876513
 .netflix.com	TRUE	/	TRUE	1790964875	NetflixId	v%3D3%26ct%3DBgjHlOvcAxL9AvnU0aYTYx3lFGH_tb-xFS9KANAfRtZiPHyZfiNQVZOock-370ivT7_VKnFbqRh_jCNkA5RJpI3VFGc6-SMdgw2lW4Qa-p1q-zJSLSzh18cOEevjt4heDPt3Qh5xetDoeGFDwWPMt-5_UYgJGb3yla54NP5qnP8gzp3v6J8dOdjWKlh87i-XL3FOVLciXj1sfmJ2vEltpi5NsgmbrRPdraD61TXxlLd0X_0VFwcVLS0mTv74jJNhnLTtoCwUboR66eLrjscrm0f9LPTMXqwpY2sahCK6EQKZls9vK4oPn61LHt8rXsI5Iv15wUQgi3CrvV0gjs1zo9IW7zEWwJnNxCEzYfWp6g54FZNA6vwA3ASEPee_QVF2-HIsypLXri1lz2TMo9Zv5Kw7NCwDjKoDz4P9XjQ2N81m95toTI5TYXhU4M5YqhI7b9c5N9yQ3BJqbfMR3qT8cc4P8jfNdmhAaIsCBKwaNHAD-PKpW-OQZga-Jdt4-2YvgM3mjrxrdBgGIg4KDMQWd3CC2qHw3r9N7Q..%26pg%3DSPPCWY6ZKBAT3F3KTTDQGMERJM%26ch%3DAQEAEAABABRTt5WCpN6l_81bWUOQjQ8RYWjLcWfFH90.
 .netflix.com	TRUE	/	FALSE	1759439677	flwssn	f5dd39d3-8d0c-44db-b31f-25712b58dc4b
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

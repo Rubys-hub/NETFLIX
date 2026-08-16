@@ -2,6 +2,44 @@
               NETFLIX PREMIUM ACCOUNT
 ======================================================================
 
+👤  Name:           jonathan
+📧  Email:          notezer00@gmail.com
+🌍  Country:        Thailand (TH)
+
+📋  Plan:           Premium
+💰  Price:          N/A
+📅  Member Since:   January 2026
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TRUE_PI_BILLED
+
+📞  Phone:          098 127 7534
+✅  Phone Verified: No
+
+👥  Profiles (1):  jonathan
+🆔  User GUID:      QUMGFR3DOZEUNAMLQXI2VXOBKM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAWaXAwtCdq8IJ7A8y3A9jhlny6YRIN9cukaK%2B4hMEruJ7BnBstmTs7tf3XCiKcfr1Aq1EZlnSmDKH%2Bk56E0657hlgvRn3niTSJyjz%2FBOBehMMH7k4XtrdgHuB%2B27ZloVZJxvFdYLxkq73RjQw003Cu8uRK5xQkFVuJrg42445V0pGXiDOVL18kuuGxo7RdzR%2Bf9P1VdWCY0ECjUum5n2gd6MS5UhaVVMmdoTuS09krAnTCK4JmoK46MnBXZnaONRJRZZGAYiDgoMZzICvSIqEizOJeXq
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAWaXAwtCdq8IJ7A8y3A9jhlny6YRIN9cukaK%2B4hMEruJ7BnBstmTs7tf3XCiKcfr1Aq1EZlnSmDKH%2Bk56E0657hlgvRn3niTSJyjz%2FBOBehMMH7k4XtrdgHuB%2B27ZloVZJxvFdYLxkq73RjQw003Cu8uRK5xQkFVuJrg42445V0pGXiDOVL18kuuGxo7RdzR%2Bf9P1VdWCY0ECjUum5n2gd6MS5UhaVVMmdoTuS09krAnTCK4JmoK46MnBXZnaONRJRZZGAYiDgoMZzICvSIqEizOJeXq
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
 👤  Name:           shera
 📧  Email:          notezer00@gmail.com
 🌍  Country:        Thailand (TH)
@@ -114,6 +152,9 @@
 .netflix.com	TRUE	/	TRUE	1787596037	sign	475975655a474550463654717047632b354e74713833465266392f474e376a2f6d425971716d685559654e59385343593876496f37327669306352566d533759
 .netflix.com	TRUE	/	FALSE	1787509399	CONSENT	YES+
 .netflix.com	TRUE	/	FALSE	1787509399	mp_49719c4dbff298b1e6c9adca527948b5_mixpanel	%7B%22distinct_id%22%3A%20%22%24device%3A19c603138e29a9-05ff5465f25bd6-26061d51-1fa400-19c603138e29a9%22%2C%22%24device_id%22%3A%20%2219c603138e29a9-05ff5465f25bd6-26061d51-1fa400-19c603138e29a9%22%2C%22%24initial_referrer%22%3A%20%22%24direct%22%2C%22%24initial_referring_domain%22%3A%20%22%24direct%22%2C%22__mps%22%3A%20%7B%7D%2C%22__mpso%22%3A%20%7B%22%24initial_referrer%22%3A%20%22%24direct%22%2C%22%24initial_referring_domain%22%3A%20%22%24direct%22%7D%2C%22__mpus%22%3A%20%7B%7D%2C%22__mpa%22%3A%20%7B%7D%2C%22__mpu%22%3A%20%7B%7D%2C%22__mpr%22%3A%20%5B%5D%2C%22__mpap%22%3A%20%5B%5D%2C%22%24search_engine%22%3A%20%22google%22%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

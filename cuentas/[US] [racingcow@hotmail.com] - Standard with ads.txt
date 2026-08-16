@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLDAUxznN0KXpQccB2%2FHrDB51QKC0FPXdISS6dbqMiLYcXDC12CeHLMS9pDX9cBZ%2BVAFQ7c5tP%2B1z29JRcxAJ1xUmqfFIavg%2BdtdgwUDeukEN5ySNyOhcdB0SleMBAAcmQB9%2FxkJHiE4Xw75VFa5%2Fpqe4%2FeV0RvO48eM%2F3EaLks7v6yDn0OiqxlP%2FudpKKvSY2UuOGV65hIgg3O6NAJNB4VMPVV1srwFHi8N%2BhXoWwh4I%2FiNIQ%2Bt5RqUT9qva2r%2F0cDYuHO2hgGIg4KDHjeB5W7%2FZtuMvYFww%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLDAUxznN0KXpQccB2%2FHrDB51QKC0FPXdISS6dbqMiLYcXDC12CeHLMS9pDX9cBZ%2BVAFQ7c5tP%2B1z29JRcxAJ1xUmqfFIavg%2BdtdgwUDeukEN5ySNyOhcdB0SleMBAAcmQB9%2FxkJHiE4Xw75VFa5%2Fpqe4%2FeV0RvO48eM%2F3EaLks7v6yDn0OiqxlP%2FudpKKvSY2UuOGV65hIgg3O6NAJNB4VMPVV1srwFHi8N%2BhXoWwh4I%2FiNIQ%2Bt5RqUT9qva2r%2F0cDYuHO2hgGIg4KDHjeB5W7%2FZtuMvYFww%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           David
+📧  Email:          racingcow@hotmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          $8.99
+📅  Member Since:   August 2024
+📅  Next Billing:   August 21, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    6571
+💳  Pay Method:     CC
+
+📞  Phone:          (405) 592-6373
+✅  Phone Verified: No
+
+👥  Profiles (1):  David
+🆔  User GUID:      FJBQP3PRH5HHJOAN3JVWPXQIXE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDAXsijNNyxcqgDQwBitI%2FMIULN12jbZoed7DXxTsPykEVZ3fuqii0WdQkS0a76ekdHjqx%2F6PW469MJsEVrKkIH8jec%2FyUEwBrjabNSpLN5Cp45LZkftTjhPMOZoyo7rSopqNN%2ByA2V4WWkaIfDLnSiHjcuezm9ydGDMgE9bfiCSiYMLIj84TS%2FaeMU6seyFmqD8vU0P2rqRwfI6b7iYQZ5hKCn8ny0VVkzbbR%2BpmZVhIajkxXvwWn97%2BNFCf6UZCdB8Qi7hgGIg4KDDKp0jlu6IjdVubaog%3D%3D
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDAXsijNNyxcqgDQwBitI%2FMIULN12jbZoed7DXxTsPykEVZ3fuqii0WdQkS0a76ekdHjqx%2F6PW469MJsEVrKkIH8jec%2FyUEwBrjabNSpLN5Cp45LZkftTjhPMOZoyo7rSopqNN%2ByA2V4WWkaIfDLnSiHjcuezm9ydGDMgE9bfiCSiYMLIj84TS%2FaeMU6seyFmqD8vU0P2rqRwfI6b7iYQZ5hKCn8ny0VVkzbbR%2BpmZVhIajkxXvwWn97%2BNFCf6UZCdB8Qi7hgGIg4KDDKp0jlu6IjdVubaog%3D%3D
 📺  TV:             https://www.netflix.com/tv2
@@ -99,6 +137,9 @@
 .netflix.com	TRUE	/	TRUE	1791313291	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABR7CJbf-ZaqIOSR3AtRyAwpxGLSm5s6l54.%26dt%3D1759777292093
 .netflix.com	TRUE	/	TRUE	1791313291	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKEA_dpg2m9o2f94aFKWcpqEwng5UImwqv4ODJxlcgUpIdqqxpXt93OjXH-kk-WEQzQ5r3gNjgvoozZ7PBdhS7BfFS05LDS2FN3wYOtvyTwF9idYHTET8f7lCRJb09RxNLWDyPOFliBTB27npRMxXlc69uFt6ylLA21BY7KCxM-tHkEzW2ekhNO4wgpzEXuPR-Rx6VmSQbELUApPHBSaAE8E7U_G5x0Zm-9GSeRwZ3PVtsZXdYv1ZhXw_Pii4ZuVjFr_CNmTyurZMMgS5b2FQUhzkISmzE8nrzcL_b-NbElVSZdurNYdYZIkQUoQRQ0u6OQUH1TYhuqPVStTfSlYoXJKEc0gtjcz-nIYkzSP-aqliLwvHgWC3rpRo1Trs527Un0gyzJbRpIq8KknDxgyv7Xa6KoUdB5y_iGS-bJ_onlfSd0wQZn8k5UQvfUcGz8pTPxW_6TPEdZwz6h3TRxldtkNNLNRFYT8d7j2meueqCGwFJEjZ3hPNNBIrEMv06162Ct9lJ_OusYBiIOCgxYzD1QyvVVt1OPdC4.%26pg%3DFJBQP3PRH5HHJOAN3JVWPXQIXE%26ch%3DAQEAEAABABT-36wgDg8zb3sQnWBoua7hEfzUwR_hgNc.
 .netflix.com	TRUE	/	FALSE	1759788093	flwssn	0d73cccf-2594-402b-9518-6535f415363d
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

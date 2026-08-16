@@ -18,6 +18,44 @@
 
 💳  Card Brand:     N/A
 🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          085914 22017
+✅  Phone Verified: No
+
+👥  Profiles (1):  shivramshinde155
+🆔  User GUID:      3KZUJUXFBNFT5D6WWNLBRGS6PE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAWt7V5D4E0B4GPnlTjk6R0QDC56Cqsttjw4Gyxxya9jBWmMDgd6xexqii4y3wuHiRzbOkpzbWNxQ6xiyqGBAt%2BFn42f8m7xGg0l%2BF8p9LPk3z3Wunfc2yd8Q4qdt8HS3sNs5J%2BjHWaIsgGjpKmTyNVHKOUXvAq%2B9zaTJV50hEmSPXG6%2FB3Jnd2kh%2FZrKTRoTf%2B3q9%2BitGRfPIcHbsdjckna5%2FqSesROToveoUupTR1qPEs989PIEyJNCDMyx1RwB2ZJNGAYiDgoMuBXczPZ0z%2BhNqxWh
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAWt7V5D4E0B4GPnlTjk6R0QDC56Cqsttjw4Gyxxya9jBWmMDgd6xexqii4y3wuHiRzbOkpzbWNxQ6xiyqGBAt%2BFn42f8m7xGg0l%2BF8p9LPk3z3Wunfc2yd8Q4qdt8HS3sNs5J%2BjHWaIsgGjpKmTyNVHKOUXvAq%2B9zaTJV50hEmSPXG6%2FB3Jnd2kh%2FZrKTRoTf%2B3q9%2BitGRfPIcHbsdjckna5%2FqSesROToveoUupTR1qPEs989PIEyJNCDMyx1RwB2ZJNGAYiDgoMuBXczPZ0z%2BhNqxWh
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           shivramshinde155
+📧  Email:          shivramshinde155@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Basic
+💰  Price:          ₹199
+📅  Member Since:   July 2026
+📅  Next Billing:   30 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
 💳  Pay Method:     UPI
 
 📞  Phone:          085914 22017
@@ -82,6 +120,9 @@
 .netflix.com	TRUE	/	FALSE	1792467026	nkufi-bold-4-loaded	true
 .netflix.com	TRUE	/	FALSE	1792467026	nkufi-normal-4-loaded	true
 .netflix.com	TRUE	/	FALSE	1792467026	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

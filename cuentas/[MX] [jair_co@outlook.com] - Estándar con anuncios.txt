@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAUEVStHLkdC2%2F0w%2Fux2DRW18WmNe38KjE9uDhR8H5eeFczBkkrfoU33j3RRXCuJjGWvM7ukgKLyyHFSb%2B46klkX5hfLoiRv3cY2WEwFVtPOsWFZQF5HQ%2BmA2zM4wSLjqQ7vF6eT9jdZZudFuV3o%2F6jVCIyRNvem8j5YJtOmKEQUXCoV44koJVgRL3tEdLRZBIWUdgEoLLOEAQ1i7rp13oHwNy6EB3vXVHqrVu0vn5p2t7VCGCj2zTzO%2F0SE%2BPe3%2FcjwRGAYiDgoMmJkFlhugMK0p%2Bwcf
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAUEVStHLkdC2%2F0w%2Fux2DRW18WmNe38KjE9uDhR8H5eeFczBkkrfoU33j3RRXCuJjGWvM7ukgKLyyHFSb%2B46klkX5hfLoiRv3cY2WEwFVtPOsWFZQF5HQ%2BmA2zM4wSLjqQ7vF6eT9jdZZudFuV3o%2F6jVCIyRNvem8j5YJtOmKEQUXCoV44koJVgRL3tEdLRZBIWUdgEoLLOEAQ1i7rp13oHwNy6EB3vXVHqrVu0vn5p2t7VCGCj2zTzO%2F0SE%2BPe3%2FcjwRGAYiDgoMmJkFlhugMK0p%2Bwcf
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           alexis
+📧  Email:          jair_co@outlook.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   octubre de 2024
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          833 351 3416
+✅  Phone Verified: No
+
+👥  Profiles (1):  alexis
+🆔  User GUID:      J25CTK3B7ZAMHK43MNGBVJUDCQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAeLpnXqOFD%2Bwgeapi4nM%2B1Y%2Fnc3SDp69uzekzRdtQh%2FDSWoos%2BnHXcI0TMzDYIkZrNMoytkrZ4ezXOJ4CzshYvgkYjF85CDwZeOftGsAE%2BvfiIM2yayUQjlWNS1hGNnLBxbZ%2FxTj9uwVJHVp%2F2p7qpxefOcG3yDTX81AINF2kbZQASaEJGg72hF4MCslqdnTG6gGyC9wTpDNSNV%2BzVvAn%2FTCCbRSH2VOCG%2BiWFTk9oHe8ueP9swL8S7O6Q3DsdXZWYneGAYiDgoMR82ynE%2Bi4CGVSrlt
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAeLpnXqOFD%2Bwgeapi4nM%2B1Y%2Fnc3SDp69uzekzRdtQh%2FDSWoos%2BnHXcI0TMzDYIkZrNMoytkrZ4ezXOJ4CzshYvgkYjF85CDwZeOftGsAE%2BvfiIM2yayUQjlWNS1hGNnLBxbZ%2FxTj9uwVJHVp%2F2p7qpxefOcG3yDTX81AINF2kbZQASaEJGg72hF4MCslqdnTG6gGyC9wTpDNSNV%2BzVvAn%2FTCCbRSH2VOCG%2BiWFTk9oHe8ueP9swL8S7O6Q3DsdXZWYneGAYiDgoMR82ynE%2Bi4CGVSrlt
 📺  TV:             https://www.netflix.com/tv2
@@ -98,6 +136,9 @@
 .netflix.com	TRUE	/	FALSE	1762215277	nfvdid	BQFmAAEBEDs51HOlDQ5xSaW9ekhgXXtgetnHlfjV1QjNuysEksmO4qLtWhe7XVSWdnDT8Wp7qmgWz3DLtQ97J4Tg3q2WMbZWSb8231wgY3Gs_YgAnpvahXbbDi61BJrCQKTugP-JrZbLMH4qafXEnJS0LNDn8Otf
 .netflix.com	TRUE	/	TRUE	1788627687	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQ9moKbsyBpcKEeZ8-Ch3l4b0wpnRxOANw.%26dt%3D1757091687119
 .netflix.com	TRUE	/	TRUE	1788627687	NetflixId	v%3D3%26ct%3DBgjHlOvcAxL9AgLpavYQdm0Hmj2NuAh80XLZde2JnwfpmQOYyr0ocvNOF2jWu6aePLUmZ352OsM-kKK9NS59P-EUQOihZiPYPdj11ZrOpKTeIgrNZEuTJ2OdiN7RKsLkdwJKODWhjyHojZ8mRBv2MS02N3luUfsPyHxO0kgZwKdWbJ815-MZYmpnwcgJIX01QnPpgtoCqZ1GkkpC-BNhCWDw5Hudj4Q8dDTC4uESpJawvXDUMtPXfvzaX-sH-blrylUHa9Na2EV6EpmUyFHGrVBPN3MZYMjb_UZyEWKxly45ZhV1b7zvfIx-BFXE5rThz7YwuS9981heAVlaaJQDQQCx3L-KKZ7ooiVUrNCqibZgirHctwzluR_xkd2q-CtIfc24mFo-88blDimPUg26idyZNL9cV5utos3B8ke-STuekPdrCoBkHj93GF8TfRl2Rt8_hmHqDiizNtJN1g4cSnM66hinuCltnjc_OtwNeBakdql8_z7zKzhV1LHfJqE9-0JY8KiWRxgGIg4KDIFbTqPzTmfVZ_8BGg..%26pg%3DJ25CTK3B7ZAMHK43MNGBVJUDCQ%26ch%3DAQEAEAABABTuUQFH7ueEFMJUkW2Z8jwAEdm74NCbBbo.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

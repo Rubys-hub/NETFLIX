@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAUg8rr8yXHFnPXDJnDlTSpl%2Fvuj8JIAf8stpq36tzBihwiB%2BffJ53DzVCP94Zy9frs5LCpWaDwZQL5Z11%2F8d6T4RPMi3MQlGxdTPWghRTyrvrD3E2mVyBOXr499iS%2FT4Sh%2Fk1Uv%2FujZctImSu9OgASpt2ddgQdaRvZiNJ%2FAWNhP4v0q9G7K2hFQf2Yis9U2H4ua6Lhn9EUiAii7J61MnMnu9guaUFfoBFke9Z%2BZYcrB3sBIFcjelwPEes2ENKl7hkf9oGAYiDgoMc5LL1XJpBYVLaIa%2F
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAUg8rr8yXHFnPXDJnDlTSpl%2Fvuj8JIAf8stpq36tzBihwiB%2BffJ53DzVCP94Zy9frs5LCpWaDwZQL5Z11%2F8d6T4RPMi3MQlGxdTPWghRTyrvrD3E2mVyBOXr499iS%2FT4Sh%2Fk1Uv%2FujZctImSu9OgASpt2ddgQdaRvZiNJ%2FAWNhP4v0q9G7K2hFQf2Yis9U2H4ua6Lhn9EUiAii7J61MnMnu9guaUFfoBFke9Z%2BZYcrB3sBIFcjelwPEes2ENKl7hkf9oGAYiDgoMc5LL1XJpBYVLaIa%2F
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Bubbles
+📧  Email:          summerpsmith80@yahoo.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   March 2022
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          (580) 465-6731
+✅  Phone Verified: No
+
+👥  Profiles (1):  Momma
+🆔  User GUID:      MMTYMRHFIFA4FLXAKIHP5JDZIY
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAUNtrTQz6wpiFBH0RyEXbiZL0XDQqTSZvV2sB%2FNh2uaiqOv85hpeBBmSeZ9sFQll%2BkDHaPBMkRwnLszjzSZpOsOf52yV4xngjPAoxA7TpRFJie75y5KZhLO9f%2FqJvDMB0T3n%2B3lFFHMqr%2B7BKjMYCo5kV5if3HwSSLE2Az9LrtnwvY8EL0dAlNmen63G9LHyQlpwjgDh8fXzoXJXnEZgzrhGf9daWH1GouHLEYQ30LPYMQ90%2Bl48xsVRdpnr29RNJtiIGAYiDgoMKCOILLXy03PYef01
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAUNtrTQz6wpiFBH0RyEXbiZL0XDQqTSZvV2sB%2FNh2uaiqOv85hpeBBmSeZ9sFQll%2BkDHaPBMkRwnLszjzSZpOsOf52yV4xngjPAoxA7TpRFJie75y5KZhLO9f%2FqJvDMB0T3n%2B3lFFHMqr%2B7BKjMYCo5kV5if3HwSSLE2Az9LrtnwvY8EL0dAlNmen63G9LHyQlpwjgDh8fXzoXJXnEZgzrhGf9daWH1GouHLEYQ30LPYMQ90%2Bl48xsVRdpnr29RNJtiIGAYiDgoMKCOILLXy03PYef01
 📺  TV:             https://www.netflix.com/tv2
@@ -98,6 +136,9 @@
 .netflix.com	TRUE	/	FALSE	1783400270	nfvdid	BQFmAAEBEAeBIE1wruagpCeqbnmIL-FgUfxxgC49I2Ln2P5fcOpQEXh3kXfmIkfr_yclQAs9Dx6uTO2AEp1INkxwnsU2H_vR2nqhVM41qs4mLqsqjeMME2sZ6nwuBp-eMPkVcU45UOBURLTCRbvQW2sHRM4h1yor
 .netflix.com	TRUE	/	TRUE	1788247364	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSUMIWBnBm1AVv-xDnJ76Z9cACG43wxIgY.%26dt%3D1756711364230
 .netflix.com	TRUE	/	TRUE	1788247364	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKIAyKFCXgXDXOYDWZ1lh6G36MdFOSwbEcuCPt4SYtvc9mZh5De_0AXZvEq9iuAQeSOfWbXhoM3M-JoiNJp0-3YxFk7m1vAIljmyE0iHHKYiK5tq9a-94aKeV62U6exz_SiUO1G0e0839N5h6VJ_x29rI5lRvGSSqBoevWnX2Okj_qvya6Y4XMG8bHUtiaBnpn6yASOHm0vYY8j3xDxFy__iKLqYFt_07PLvKQyLMWFYPcPTwyWmS_pxw3-hl5E2npdel-Y5bTgYyjzX8molmOMxlQxiFdp2cNCFOwlnb905oMtMnqtxQICPgK-weUvuOByrg_lBrJKOyhXRhFxB_ikFGY2qFEL9_GVlZoPl9K46tJ1UKWQeX-qFrzBQO17I2xLxNucEqvq3YG74nFkDNMOfXQg5rtoH7ztQ_I9rZ1LBBdOkbDjwNt9Gpb6thpBDfTBqeo2-Ij3Zgu9UKESxcERZ_nt_WkncAcPGxgq9XEtLl2VtyNYXqfFPYNfCvCTEmeXaN3TCU00tfssGAYiDgoMtOFMnLGUGZsH0mwj%26pg%3DMMTYMRHFIFA4FLXAKIHP5JDZIY%26ch%3DAQEAEAABABTY-zoXtvgOL6eVdStm7MsOBj6kEEWtzag.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

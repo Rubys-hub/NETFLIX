@@ -1,0 +1,85 @@
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Oli
+📧  Email:          max89583@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Premium
+💰  Price:          ₹649
+📅  Member Since:   July 2026
+📅  Next Billing:   August 24, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    m\x2A\x2A\x2A\x40okicici
+💳  Pay Method:     UPI
+
+📞  Phone:          098443 89445
+✅  Phone Verified: No
+
+👥  Profiles (1):  Oli
+🆔  User GUID:      GFP7E5CYPRED7MIEACMHFH75PM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAcWVv3pfDGJzzigxeq%2F4Bet8BGk55kJKG9KBN%2BRfcpFVTet1uUY3paQeGslF3ce03HvSlryb5vqyHTInGk8DUN5GtEeLzj%2B9jr9I9T5AUw%2F58JegZi%2Fk70SVSel0MUtjksQVdEvYLdP2lYmbrIRVWWgL9TCzGsiWQs33l3LTgSX5d7BkFqjuI9yGu1OwvK9ZJq6o7GtR2Imvq0RFDKhDm0EX6N1MBkfJkhrncDl7f%2BOR%2FXxyGOexf8VhESAOokmaZYDpGAYiDgoM08xk7R7ROaAPCuGt
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAcWVv3pfDGJzzigxeq%2F4Bet8BGk55kJKG9KBN%2BRfcpFVTet1uUY3paQeGslF3ce03HvSlryb5vqyHTInGk8DUN5GtEeLzj%2B9jr9I9T5AUw%2F58JegZi%2Fk70SVSel0MUtjksQVdEvYLdP2lYmbrIRVWWgL9TCzGsiWQs33l3LTgSX5d7BkFqjuI9yGu1OwvK9ZJq6o7GtR2Imvq0RFDKhDm0EX6N1MBkfJkhrncDl7f%2BOR%2FXxyGOexf8VhESAOokmaZYDpGAYiDgoM08xk7R7ROaAPCuGt
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+════════════════════════════════════════════════════════
+  Sukuna Netflix Cookie Checker  |  Owner: @BaignX
+════════════════════════════════════════════════════════
+
+  Checked At : 2026-08-13 16:48:30
+  Source     : Netflix_o08F85um/Cookies/[Basic] [1 payments] [extra false] [IN] [max89583@gmail.com].txt
+
+════════════════════════════════════════════════════════
+  ACCOUNT INFO
+════════════════════════════════════════════════════════
+
+  NFToken    : BgiQvuvcAxL+AVFP3CV3mkPhdKumEeZ4JGEmZH9G94dqpquOiZhvFW0ZOViKeLCiDx78BpK1AiZTjZ/PGbcZEoZHzcC6vbqJGRNHAlGkwuzQSqAAJG0evIUNGhZaO8uthdtSJa85kfv/kIklWudMZ6rl/m0DQnaoO+mBg0cpAkM46ghJeVaRN2T5pEYAm19sPVNpPHWPte2ZjpSG3DZO9cLZTaEw+Q1nvXHvKcSpDhqEHnCpzCbK30VB/Jy3msCpotJZ1eUABR+lzv3fPNhNXMdMWUunt8PHaLClwSwLrE7S56eoe4gJUYAf+leionAae5sUghZjeOdTuI4CUaAcmwFmzblsEXCiGAYiDgoMUb9dsTvfCJbQtt81
+  Link       : https://netflix.com/?nftoken=BgiQvuvcAxL+AVFP3CV3mkPhdKumEeZ4JGEmZH9G94dqpquOiZhvFW0ZOViKeLCiDx78BpK1AiZTjZ/PGbcZEoZHzcC6vbqJGRNHAlGkwuzQSqAAJG0evIUNGhZaO8uthdtSJa85kfv/kIklWudMZ6rl/m0DQnaoO+mBg0cpAkM46ghJeVaRN2T5pEYAm19sPVNpPHWPte2ZjpSG3DZO9cLZTaEw+Q1nvXHvKcSpDhqEHnCpzCbK30VB/Jy3msCpotJZ1eUABR+lzv3fPNhNXMdMWUunt8PHaLClwSwLrE7S56eoe4gJUYAf+leionAae5sUghZjeOdTuI4CUaAcmwFmzblsEXCiGAYiDgoMUb9dsTvfCJbQtt81
+
+════════════════════════════════════════════════════════
+  COOKIES (Netscape Format)
+════════════════════════════════════════════════════════
+# Netscape HTTP Cookie File
+# Netflix Cookies - Sukuna Checker | Owner: @BaignX
+
+.netflix.com	TRUE	/	TRUE	0	nfvdid	BQFmAAEBEEMEiBgVLgr6oU5GDLRMiX9g1N4JWQ5j_W6B60aeCJ8FVp1RtN33n-wcT96yReh0zL99xazEI35DpW6Z3cnCFoXEiomix9f2BhqluBZpbfbhFj0nOsMBCUIUQghfh2VHUFYP4GMm0adv31NuN7-R58Ll
+.netflix.com	TRUE	/	TRUE	0	NetflixId	ct%3DBgjHlOvcAxK7A4-Vk5SdAa9mr3lmwXjQ4EMRyuOCsXdLp8uOmka1nR9yxg15O6KsKZstZK2VX2jwsThnNfaX6KlO4vhmFAc9N35hpqnktvrUHdI0WMCiQxCjskWZOYpoz1CzLeEzKxpjyVTJfOv5dKWXGy_sPgZFS4aucz6e1YCImMvPsSI7NMqKzrmuH34N1SLtNLhVsJZ4X9X2uRKbK2T6BiqVQjdBMKetu-gO_FBxN4I7gJiEDQddVwxhU4cYSaQDlvhh5gtLGfMcAWVvN_vWXHUscIm42dGtLoVWm7h5B52l7JEwm4CmZFoTrCI43OFJh3i6AMXpT-4fyVUAf42Z8zQwarnhu_KEwCM3GQQbNzgIj3SdY-02QrPyQJZJe5BLCcPuYBM0mIk5qn_3Pi3xzzoc3M0ntwHq78X_j5PCt965-gPmozgPg9Qw4WO4TUpy9sApRpjeEUKEPC_9w9IDbV9V_loXl_9ZWIb1Fg5ZT7YBTXAP3x2JnsbT-C0I-H8Jdyjkq9e-OBmTqCEgoV8K06eu5-p20qHvUnVVpZXD6UmGINOQZk539XryIMis_lL_QQKHzPPi6FbK3hUXEJ_Q5rh9GAYiDgoMFVezh1m1Y-wB4Oak%26ch%3DAQEAEAABABRRUg7pi0em-w4rPtQGSto1u52UjrgBMeM.%26v%3D3%26pg%3DGFP7E5CYPRED7MIEACMHFH75PM
+.netflix.com	TRUE	/	TRUE	0	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTnYV6MQEGjW4QMDFb5xy4fI97PlFEjy8A.%26dt%3D1779791573964
+.netflix.com	TRUE	/	TRUE	0	OptanonConsent	isGpcEnabled=0&datestamp=Tue+May+26+2026+11%3A38%3A11+GMT%2B0100+(West+Africa+Time)&version=202604.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=d425010a-af92-4239-bb0d-2fa9664ca983&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1779727418054&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	0	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	TRUE	0	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	TRUE	0	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+
+════════════════════════════════════════════════════════
+  RAW COOKIES (JSON)
+════════════════════════════════════════════════════════
+{
+  "nfvdid": "BQFmAAEBEEMEiBgVLgr6oU5GDLRMiX9g1N4JWQ5j_W6B60aeCJ8FVp1RtN33n-wcT96yReh0zL99xazEI35DpW6Z3cnCFoXEiomix9f2BhqluBZpbfbhFj0nOsMBCUIUQghfh2VHUFYP4GMm0adv31NuN7-R58Ll",
+  "NetflixId": "ct%3DBgjHlOvcAxK7A4-Vk5SdAa9mr3lmwXjQ4EMRyuOCsXdLp8uOmka1nR9yxg15O6KsKZstZK2VX2jwsThnNfaX6KlO4vhmFAc9N35hpqnktvrUHdI0WMCiQxCjskWZOYpoz1CzLeEzKxpjyVTJfOv5dKWXGy_sPgZFS4aucz6e1YCImMvPsSI7NMqKzrmuH34N1SLtNLhVsJZ4X9X2uRKbK2T6BiqVQjdBMKetu-gO_FBxN4I7gJiEDQddVwxhU4cYSaQDlvhh5gtLGfMcAWVvN_vWXHUscIm42dGtLoVWm7h5B52l7JEwm4CmZFoTrCI43OFJh3i6AMXpT-4fyVUAf42Z8zQwarnhu_KEwCM3GQQbNzgIj3SdY-02QrPyQJZJe5BLCcPuYBM0mIk5qn_3Pi3xzzoc3M0ntwHq78X_j5PCt965-gPmozgPg9Qw4WO4TUpy9sApRpjeEUKEPC_9w9IDbV9V_loXl_9ZWIb1Fg5ZT7YBTXAP3x2JnsbT-C0I-H8Jdyjkq9e-OBmTqCEgoV8K06eu5-p20qHvUnVVpZXD6UmGINOQZk539XryIMis_lL_QQKHzPPi6FbK3hUXEJ_Q5rh9GAYiDgoMFVezh1m1Y-wB4Oak%26ch%3DAQEAEAABABRRUg7pi0em-w4rPtQGSto1u52UjrgBMeM.%26v%3D3%26pg%3DGFP7E5CYPRED7MIEACMHFH75PM",
+  "SecureNetflixId": "v%3D3%26mac%3DAQEAEQABABTnYV6MQEGjW4QMDFb5xy4fI97PlFEjy8A.%26dt%3D1779791573964",
+  "OptanonConsent": "isGpcEnabled=0&datestamp=Tue+May+26+2026+11%3A38%3A11+GMT%2B0100+(West+Africa+Time)&version=202604.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=d425010a-af92-4239-bb0d-2fa9664ca983&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1779727418054&AwaitingReconsent=false",
+  "netflix-sans-bold-3-loaded": "true",
+  "netflix-sans-normal-3-loaded": "true",
+  "pas": "%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D"
+}
+
+════════════════════════════════════════════════════════
+  Owner: @BaignX | Sukuna Netflix Cookie Checker
+════════════════════════════════════════════════════════
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal

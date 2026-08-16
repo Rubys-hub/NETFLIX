@@ -18,6 +18,44 @@
 
 💳  Card Brand:     N/A
 🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Shadow
+🆔  User GUID:      7GI74GDUCVF3NNQ4DFEVBCKGSY
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAY7sHC9JivYxhsvf9TIoBf7X5zQHvzSiAqBMCJuJqWj%2B99ABR12Tu7ieXPpnQHn2SupfEsEZ11iaXtUjY7G76xomY54oK%2BMPMghBtNPB4Omf7tMXDkKvoLH5ox6nft%2BPMybmiECcMRsmIcAgqsAhEX8eZ2PbvsUFZKsIgigGoIujNtKUbPzYjzcM%2BDhGkj3%2FaZaFVanF9zqycpk0UnkiFtmkZiKTgYaPAGD6RPajvBBrio8KfpnPlBIcjFHVWIAnVUJ4GAYiDgoMFBzTkaZ3yXgFo6UF
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAY7sHC9JivYxhsvf9TIoBf7X5zQHvzSiAqBMCJuJqWj%2B99ABR12Tu7ieXPpnQHn2SupfEsEZ11iaXtUjY7G76xomY54oK%2BMPMghBtNPB4Omf7tMXDkKvoLH5ox6nft%2BPMybmiECcMRsmIcAgqsAhEX8eZ2PbvsUFZKsIgigGoIujNtKUbPzYjzcM%2BDhGkj3%2FaZaFVanF9zqycpk0UnkiFtmkZiKTgYaPAGD6RPajvBBrio8KfpnPlBIcjFHVWIAnVUJ4GAYiDgoMFBzTkaZ3yXgFo6UF
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Shadow
+📧  Email:          anandajay253@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Dasar
+💰  Price:          INR 199
+📅  Member Since:   Agustus 2026
+📅  Next Billing:   1 September 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
 💳  Pay Method:     UPI
 
 📞  Phone:          N/A
@@ -192,6 +230,9 @@ Netflix COOKIE :👇
 .netflix.com	TRUE	/	FALSE	1788423243	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1788423243	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
 .netflix.com	TRUE	/	FALSE	1785603411	profilesNewSession	0
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
 
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal

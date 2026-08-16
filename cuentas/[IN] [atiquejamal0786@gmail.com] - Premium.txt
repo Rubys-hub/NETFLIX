@@ -7,6 +7,44 @@
 🌍  Country:        India (IN)
 
 📋  Plan:           Premium
+💰  Price:          INR 649
+📅  Member Since:   Januari 2026
+📅  Next Billing:   18 Agustus 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    7\x2A\x2A\x2A\x40ybl
+💳  Pay Method:     UPI
+
+📞  Phone:          095083 28447
+✅  Phone Verified: No
+
+👥  Profiles (1):  Atique Jamal (AJ)
+🆔  User GUID:      QMDUTEQVZNCLTBEBGV5SFWIX5Q
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAQIS86AjDRC2bYrVYJa5FVNliiurwIz9bsXzB1uTcuqA2mR7r1ukIUXquGR9vS9AvAtCM41E%2FITVzPQi6pL%2BhsDR5b4MG2v6dEbIva%2BRgb%2BGMHV%2B8ccJDzKWeGuWrTt1JPu6tMC2T0vQbAbXbJp5kTpZO%2FbxtutAD2sdcPoiS8H2CBknOYaXgNBuMWeQ1GPz9rceG%2F9wvykc10RTYfT3RQm2TmwaKXOfY8ccmWz3IeTlbxAEidRQqMth518YErSrfqo3GAYiDgoMqUcxt8%2B9lfnrzUhg
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAQIS86AjDRC2bYrVYJa5FVNliiurwIz9bsXzB1uTcuqA2mR7r1ukIUXquGR9vS9AvAtCM41E%2FITVzPQi6pL%2BhsDR5b4MG2v6dEbIva%2BRgb%2BGMHV%2B8ccJDzKWeGuWrTt1JPu6tMC2T0vQbAbXbJp5kTpZO%2FbxtutAD2sdcPoiS8H2CBknOYaXgNBuMWeQ1GPz9rceG%2F9wvykc10RTYfT3RQm2TmwaKXOfY8ccmWz3IeTlbxAEidRQqMth518YErSrfqo3GAYiDgoMqUcxt8%2B9lfnrzUhg
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Atique Jamal (AJ)
+📧  Email:          atiquejamal0786@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Premium
 💰  Price:          ₹649
 📅  Member Since:   January 2026
 📅  Next Billing:   18 August 2026
@@ -80,6 +118,9 @@
 .netflix.com	TRUE	/	TRUE	1816106201	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQ7_T5BBeF0DUmFueoDkkC8qM_kqarzpWY.%26dt%3D1784570195309
 .netflix.com	TRUE	/	FALSE	1792346199	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1792346199	netflix-sans-normal-3-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

@@ -2,6 +2,44 @@
               NETFLIX PREMIUM ACCOUNT
 ======================================================================
 
+👤  Name:           mina
+📧  Email:          reyanshagarwal1018@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Premium
+💰  Price:          INR 649
+📅  Member Since:   marzo de 2026
+📅  Next Billing:   16 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  mina
+🆔  User GUID:      ITUMYYWLR5CPDMPA4ZK2N5AH5Q
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAUlDt3U9GodvKNar%2F2pus2xNMUTOzmtlRDpAzAaPYNZRz5cUotKXx3MAd%2Boii044jvZTfdFuQGx6ufZLDpywOcY3IpXOsUtOljghlhelAT1tmy9LO6V3WB6qcgnNLFoGQa5LsflpTMhYTqLC%2BL28PEq53GFGBwBVOM%2FlwGB7XTh1EINLgt5eEAqJf1PTWxW%2FYePGPbMWU4ohuC58hP%2BL8xQqVMbKrRmQITEOTRf%2BoQhp%2FMvhqba6bzBNjtr2xb%2BIioV1GAYiDgoMUxr%2BtFdQb7eRuu9s
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAUlDt3U9GodvKNar%2F2pus2xNMUTOzmtlRDpAzAaPYNZRz5cUotKXx3MAd%2Boii044jvZTfdFuQGx6ufZLDpywOcY3IpXOsUtOljghlhelAT1tmy9LO6V3WB6qcgnNLFoGQa5LsflpTMhYTqLC%2BL28PEq53GFGBwBVOM%2FlwGB7XTh1EINLgt5eEAqJf1PTWxW%2FYePGPbMWU4ohuC58hP%2BL8xQqVMbKrRmQITEOTRf%2BoQhp%2FMvhqba6bzBNjtr2xb%2BIioV1GAYiDgoMUxr%2BtFdQb7eRuu9s
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
 👤  Name:           Reyansh
 📧  Email:          reyanshagarwal1018@gmail.com
 🌍  Country:        India (IN)
@@ -83,6 +121,9 @@
 .netflix.com	TRUE	/	FALSE	1790707672	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1790707672	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
 .netflix.com	TRUE	/	FALSE	1788772918	profilesNewSession	0
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

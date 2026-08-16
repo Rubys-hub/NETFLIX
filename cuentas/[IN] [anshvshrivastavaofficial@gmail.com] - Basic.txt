@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAW5eNPyxrr6qPz7C%2BwpfVKtUl87SUGPlJchOxsp2asdlMsHxf8sa4FblMemxOUYDfsKPcWpUgplAuB5L8KXh4z4bNvBIzB3x7h%2Bz8WjHk8xxHnbrjoxdhRRkd9FqBX8nWDyPkeCoMWB1CSWIcHXIQ77M50%2FMwU9D%2FuxAauo1OcPlqUn7aqaInTdQF1sAMoV9%2BezoDpLicxek7gQ2HnGre2YWA1ejGLmEaxzz6lz3BzQAXMKlL2sFGWNjkaJ2BQ7NuA5nGAYiDgoMfLAeKa2TpkPG67L8
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAW5eNPyxrr6qPz7C%2BwpfVKtUl87SUGPlJchOxsp2asdlMsHxf8sa4FblMemxOUYDfsKPcWpUgplAuB5L8KXh4z4bNvBIzB3x7h%2Bz8WjHk8xxHnbrjoxdhRRkd9FqBX8nWDyPkeCoMWB1CSWIcHXIQ77M50%2FMwU9D%2FuxAauo1OcPlqUn7aqaInTdQF1sAMoV9%2BezoDpLicxek7gQ2HnGre2YWA1ejGLmEaxzz6lz3BzQAXMKlL2sFGWNjkaJ2BQ7NuA5nGAYiDgoMfLAeKa2TpkPG67L8
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Ansh V Shrivastava
+📧  Email:          anshvshrivastavaofficial@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Basic
+💰  Price:          ₹199
+📅  Member Since:   May 2025
+📅  Next Billing:   29 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    7\x2A\x2A\x2A\x40ybl
+💳  Pay Method:     UPI
+
+📞  Phone:          070001 84686
+✅  Phone Verified: No
+
+👥  Profiles (1):  Ansh V Shrivastava
+🆔  User GUID:      2RW4ENZ7XFGILFHW5UY6EFBKZY
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAVzIUeoUxxekFSSO91AqZ3aL7WsMwUGcqqgv%2F0qMl64HHv%2BhCIAXjrOmAqR9GpeIeISHFJNCvB%2BnYTeMRGXCQLHmYy8dMwUIFtpc4FBRxgDZ%2FvxaCualggfcc0sirYe1Vw%2F6vk4PjZDRkSKIr7NkShCVWt6N9fedoI6BxmU%2FaMgT7%2BQ%2B5uMkjFhNf%2Byyq22hB%2FPfoIhNtSgPL5CcIxMNnFnQgKQBew6qvtPDRtWag8YPuvdJ2yIASc7UBd7HjkY%2F%2FlHFGAYiDgoMZDBybGYjh3w2FxSg
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAVzIUeoUxxekFSSO91AqZ3aL7WsMwUGcqqgv%2F0qMl64HHv%2BhCIAXjrOmAqR9GpeIeISHFJNCvB%2BnYTeMRGXCQLHmYy8dMwUIFtpc4FBRxgDZ%2FvxaCualggfcc0sirYe1Vw%2F6vk4PjZDRkSKIr7NkShCVWt6N9fedoI6BxmU%2FaMgT7%2BQ%2B5uMkjFhNf%2Byyq22hB%2FPfoIhNtSgPL5CcIxMNnFnQgKQBew6qvtPDRtWag8YPuvdJ2yIASc7UBd7HjkY%2F%2FlHFGAYiDgoMZDBybGYjh3w2FxSg
 📺  TV:             https://www.netflix.com/tv2
@@ -99,6 +137,9 @@
 .netflix.com	TRUE	/	FALSE	1794772698	nfvdid	BQFmAAEBEKn_GM640Nvb88hd74RidUtglU2pPNXb7PqP2QCswld34nHN5E_1-hQuDEDLiB6iAufMoulWprmfOwVdfQgy1Yhl4g93Hi5I7kOijXvgWGdCIbrWieP8yJxQSKCajl2BnpO_9K1RB9fE-qKKPTZF52dG
 .netflix.com	TRUE	/	TRUE	1794816580	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRJo2PSvt2NLQxSrJxFEzF8_oGsks_5zUw.%26dt%3D1763280579870
 .netflix.com	TRUE	/	TRUE	1794816580	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKQA57WE6iBthEi2s1tNsXHKLgk1TzFvNWA47b5FtAEUnfNUdbwHYVP9iNIZTU9B6YZO9R8mQdv6Td3BcVxLEH8lpbhw05FcLrj2vu6f-hpO_lTw-h6qPmvVCYCbuQAacR-a9XNishs6Hoq8NFR9m0wElg4JN8pBrU8b7GxSL87DmqyAdfeumOtSV0LZJVw1hS0FD0uMLdgmh8UEYGwpViDDhZ20fzFXKNPXPhvQxOtbepBWDU5FjDAKICBls-blZSn0wl5TK4cF1JiudJOnvNz5VXzp1YhSB3wl6PBHMfkMsbFAHOB-AQ_xOVBDq5h0g2NKMDKa-oSpDAia9QzB9g97GGJBphOc4aLDuzMZ0s60W4l1lKnzwb-TZRXzzX_P7xXvsckV7Tyxgsi4GJ8WPop33DpIwaTPZwl1ZnI5u9JYNnmzQSfWw7xDJzWbEMc3zWTYBDd5lHFpa5B4y60_A9TffM55VBOsqNyq3JYzxLDI1z0B2EikQUDTjBsjeAfQ79Yxndj36rsBHxaFiV3IGJUksgYBiIOCgyg1qQK14rLI2fgY6Q.%26pg%3D2RW4ENZ7XFGILFHW5UY6EFBKZY%26ch%3DAQEAEAABABR7AyZTvKf2_KK5xA31LT2YqUEiJ0F98H4.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

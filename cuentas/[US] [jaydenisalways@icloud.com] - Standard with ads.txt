@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAXsbXr8iiiUwEruZcRmhoniGnUWwIqYBJEr8QMyEvnZqIu4s%2FnbgzGsXTWH4JbC5O%2FEx%2FYAv0ltvTyMZBO2uCqmK5RC5FDV9cuEiTNaqom8dpgP9KIsk0oMYs8gEGeZBDUblPb0QkJ8P6e6%2BW05W71HZfqg6EIiASuEDEAhgSkwYuNNsP4h0PYrV%2FbM59Y%2BpjbFqZr6oKuvW8ptiYpMgaM4sNXUq7ZWfaFAJxc8%2F%2BqbxLbvzj%2BfUOswjTLt0x36wlfgwGAYiDgoMHGdNTJkRsJZnt9WC
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAXsbXr8iiiUwEruZcRmhoniGnUWwIqYBJEr8QMyEvnZqIu4s%2FnbgzGsXTWH4JbC5O%2FEx%2FYAv0ltvTyMZBO2uCqmK5RC5FDV9cuEiTNaqom8dpgP9KIsk0oMYs8gEGeZBDUblPb0QkJ8P6e6%2BW05W71HZfqg6EIiASuEDEAhgSkwYuNNsP4h0PYrV%2FbM59Y%2BpjbFqZr6oKuvW8ptiYpMgaM4sNXUq7ZWfaFAJxc8%2F%2BqbxLbvzj%2BfUOswjTLt0x36wlfgwGAYiDgoMHGdNTJkRsJZnt9WC
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Master
+📧  Email:          jaydenisalways@icloud.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          N/A
+📅  Member Since:   September 2023
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TMOBILE_US_BILLED
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Master
+🆔  User GUID:      KB5KZVDJUVBRFJ5ZQMO6FWF7WU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAYNrN6sVA4DSWFEJLwMY2D941lPtPtGKVKMWRi0w5tRbnqtQYCJ%2FqhzpwY1983aVZS7xvdGKKyH233gD%2F%2FukfXbvZM%2FDoRmwrcvilGU4DbwFJ%2B08yRfJ7OhNwpsfpy4adDNsaD8dMJbfP%2BCwvKirpv5KF%2Fl8m7Tg0golOjI6Vq28UYZjrgRFg%2BJwhRkyUlrPwDwF3B0VbhWo3t7PFekmCNkokSy0n88gynaS8n58LZqmZ5KfCo7NwUlzzyLLAT60izE3GAYiDgoMo2wfSvNCeL7N6WRC
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAYNrN6sVA4DSWFEJLwMY2D941lPtPtGKVKMWRi0w5tRbnqtQYCJ%2FqhzpwY1983aVZS7xvdGKKyH233gD%2F%2FukfXbvZM%2FDoRmwrcvilGU4DbwFJ%2B08yRfJ7OhNwpsfpy4adDNsaD8dMJbfP%2BCwvKirpv5KF%2Fl8m7Tg0golOjI6Vq28UYZjrgRFg%2BJwhRkyUlrPwDwF3B0VbhWo3t7PFekmCNkokSy0n88gynaS8n58LZqmZ5KfCo7NwUlzzyLLAT60izE3GAYiDgoMo2wfSvNCeL7N6WRC
 📺  TV:             https://www.netflix.com/tv2
@@ -99,6 +137,9 @@
 .netflix.com	TRUE	/	TRUE	1796061056	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABS-GS0ImNonUECiVk1Vmg2Xhmg_Ovjk0oI.%26dt%3D1764525056695
 .netflix.com	TRUE	/	TRUE	1796061056	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKIA2j-TZHnOgizWZb6cnd6ZrkZ7If5ChS24ZVEGXLPL2r6NV6xSYGA2i04SjHjcWPo3HO1TyEHREANrQoapjY0swCXLYC2omGJU8-mhHzX2M2gtUamLzHvqScYvGYH-9LFeAt9dnTx6LaGvmdvUQl0vzfqG-hkrMYRFAU0nFcDn8TTHEkHwReYM9z4EQVu_RNRq0k_Odk0Ymy2ozUTng2pTZicqWQLkXptxgyi7ojGCxpOKCAwtgCF1WBLtR44AeK2QqSs6ZI7j98dU82ykeZYAKEu-e21k7Q9POSH4jNIDfYTxr9jhiXzjm2Q_bKSSyhMzIb4b-TdSh3-9WFLjJA3ij6q1eaE25xafhsTOR4yuI902N2WhvijQk27LOKffM5_dKMFLI9lP4pguGM6eUgMKwxP5CI6yiT-70i3PHy1gaa2er3L4cWifKsN_m9UIR2C2h8pd7ifagEQNEm1WCHddRw8e6wurf4QsHKJCKExsEyc_YYBHquBWcWqPpHzu5NfifgD4cS4jsB4GAYiDgoMFupA2Q5U63ENn2PX%26pg%3DKB5KZVDJUVBRFJ5ZQMO6FWF7WU%26ch%3DAQEAEAABABS9lVZiDEopDWCl4cNHewuhiLNLKp_UHuM.
 .netflix.com	TRUE	/	FALSE	1764535859	flwssn	f91b1b60-cb26-4df0-8341-167e0193d3df
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

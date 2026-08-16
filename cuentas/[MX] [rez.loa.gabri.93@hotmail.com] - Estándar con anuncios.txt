@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLDATmTvIycijGeIltHXngGbP41HklX%2FHWlI%2FeXgYVGyadVKFDJeOhE0q6ovHihtGNeszbeG5nbKRPCA%2FvgfdGb4a3rJJUOHnfEY%2FxN9ZueiXZcPpBIS0Yz8XS3u49P5FFB%2FGkhNtahy%2FRRyL8q6tXoT6IXECn%2FCZjOLkn8IuZNwQ6vCj2Z3xNIL4OsCWdoZnxC7e49QSx0ffdHvTOYzI7PS9o3ShuCqX1rtO6gvKhs8ued2oub1ABxiAiy1qeZ4PpACstXSxgGIg4KDPmAebznBsO0tXMfqg%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLDATmTvIycijGeIltHXngGbP41HklX%2FHWlI%2FeXgYVGyadVKFDJeOhE0q6ovHihtGNeszbeG5nbKRPCA%2FvgfdGb4a3rJJUOHnfEY%2FxN9ZueiXZcPpBIS0Yz8XS3u49P5FFB%2FGkhNtahy%2FRRyL8q6tXoT6IXECn%2FCZjOLkn8IuZNwQ6vCj2Z3xNIL4OsCWdoZnxC7e49QSx0ffdHvTOYzI7PS9o3ShuCqX1rtO6gvKhs8ued2oub1ABxiAiy1qeZ4PpACstXSxgGIg4KDPmAebznBsO0tXMfqg%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Mayic
+📧  Email:          rez.loa.gabri.93@hotmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   diciembre de 2023
+📅  Next Billing:   5 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    1370
+💳  Pay Method:     CC
+
+📞  Phone:          55 2141 4302
+✅  Phone Verified: No
+
+👥  Profiles (1):  Gabs
+🆔  User GUID:      BS3G6KFSAVH4HJRDECNSHQ6N5M
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDAd9SPPj%2FFc%2BV3YwAoxQ20DD3J8fIgMPtrRawQMn2XtYpBYChno%2FPpuo3PBhtYFMGcH7mfQaCsz2gOjSzSF%2Bjd%2F29swTbaDZyWPmvhP9D3PVXX0YG%2B4kb1BAfpGs%2FXiyyYdMFkLewkxiLgpHGHSH5W4%2F1V6P0HeA6x65Q8VMiMTLuUXGiIhhjqK5QNvB1AgjOZiLqUULMBNBPIfWLhdjxCxfmz4p9zgu9ceCl%2FkSU61FT2XUnUCtWjI%2B1C3pOQr1%2FD%2FLRwBgGIg4KDJDK1tfBepoyaKyPxA%3D%3D
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDAd9SPPj%2FFc%2BV3YwAoxQ20DD3J8fIgMPtrRawQMn2XtYpBYChno%2FPpuo3PBhtYFMGcH7mfQaCsz2gOjSzSF%2Bjd%2F29swTbaDZyWPmvhP9D3PVXX0YG%2B4kb1BAfpGs%2FXiyyYdMFkLewkxiLgpHGHSH5W4%2F1V6P0HeA6x65Q8VMiMTLuUXGiIhhjqK5QNvB1AgjOZiLqUULMBNBPIfWLhdjxCxfmz4p9zgu9ceCl%2FkSU61FT2XUnUCtWjI%2B1C3pOQr1%2FD%2FLRwBgGIg4KDJDK1tfBepoyaKyPxA%3D%3D
 📺  TV:             https://www.netflix.com/tv2
@@ -98,6 +136,9 @@
 .netflix.com	TRUE	/	FALSE	1788058124	nfvdid	BQFmAAEBEK0vx_bi1CUevxFCjxHl-ohgS-M8XI5rT4uPglSkwiwsLcPC_sXGK1hLFxcN41HJRb9DPMY1QkuQXdMnfdd8lAL2lGZcgHcMbrWaV7rU0cs7lPEmcmVuBNp8-nLEic4UQmvPK0MoTYeuQI_podzBW3ad
 .netflix.com	TRUE	/	TRUE	1788473130	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTQLjyEAdZMY8nzaSY4hjHs-1wZ-B2-dqw.%26dt%3D1756937131219
 .netflix.com	TRUE	/	TRUE	1788473130	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKAA8bG61k1SYkYTd6VU01hoNLykSb6nvpcx8rMafD9M77AHAb9njxXiVNHldfmROPMIBaYiodZ22tOnGQY7ku0nufIZGUwwy8q8CjfMx3S03aygXk1p8-UVYcCGZkaMn2SgyqQ24ZzEeM_rxLrRzKXbN12qq-0zU0u8IJA4Zwe8m8yrH8iuitwVzvyzxmKTp_5_HH02hSsN6TdZYoR_FwPZEcMfLhRogHIJ9OOEXuUs0wgx1DYDPf_Zoigp-FwQlwfytiGq4dg9S_EU0R8mMkvZhamhlk7wI-X7UjE7Qhcb36sQ5rk_lXb3H8Xb_QD6DyZtc69SsteXEgA8lskncR4o_kanjXfoNoGeDqWDk2ZDP7JUOxnHLsnSCSbCe3d7jEyM0Pl4jErTjnIZIQaGkzD3YTOe3Q874iu4aaUIwFJkfVXudaNT1DPiVVfcQUFJeiKmVUTJm1l8pwGlCfY3kzZhDlsSovMJRUFjygIk7J8XDafgS8ayXNzqSXCQGAox48iDBgGIg4KDJbyuLqz_ZbjsBbBzA..%26pg%3DBS3G6KFSAVH4HJRDECNSHQ6N5M%26ch%3DAQEAEAABABR5J3sUKJaSiNHun8XLScXyz_bh0DKQzck.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

@@ -17,6 +17,44 @@
 ➕  Extra Slots:    0
 
 💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          063604 36287
+✅  Phone Verified: No
+
+👥  Profiles (1):  KingHarshit
+🆔  User GUID:      EGZWWECCAVHVNCIBIPKYYSVOYY
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAf1fzfLwZdB9zOgXh5b4R18LcemMtHIuhZyRcucCdmO7lnsaG14BmntrL1fLtORzXEPghf2lrr287mXuLC%2FyhN%2BOzC81tgShndLtxE%2BRRAK9x%2FgOObZHSIdPspAAy2o1wmOYJMS9GjwtqW8uCySGF5%2FUAcnj2fFx0BXm7Lc7Kl4wqZ3rdYfkt67fb6yPedpOrbdd5Qqk%2B%2FG%2F2QUfH4YdR52Nsla7u%2BZ1XABb313zDu%2BhqFX1vIzAe2fw7LOdOw7uu6C2GAYiDgoMT0EE3RXcCBpNMHMt
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAf1fzfLwZdB9zOgXh5b4R18LcemMtHIuhZyRcucCdmO7lnsaG14BmntrL1fLtORzXEPghf2lrr287mXuLC%2FyhN%2BOzC81tgShndLtxE%2BRRAK9x%2FgOObZHSIdPspAAy2o1wmOYJMS9GjwtqW8uCySGF5%2FUAcnj2fFx0BXm7Lc7Kl4wqZ3rdYfkt67fb6yPedpOrbdd5Qqk%2B%2FG%2F2QUfH4YdR52Nsla7u%2BZ1XABb313zDu%2BhqFX1vIzAe2fw7LOdOw7uu6C2GAYiDgoMT0EE3RXcCBpNMHMt
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           KingHarshit
+📧  Email:          taru30325@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Basic
+💰  Price:          ₹199
+📅  Member Since:   May 2026
+📅  Next Billing:   26 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
 🔢  Card Last 4:    6\x2A\x2A\x2A\x40ybl
 💳  Pay Method:     UPI
 
@@ -84,6 +122,9 @@
 .netflix.com	TRUE	/	FALSE	1791641215	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1791641215	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
 .netflix.com	TRUE	/	FALSE	1788198674	profilesNewSession	0
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

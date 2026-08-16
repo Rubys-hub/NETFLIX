@@ -9,6 +9,44 @@
 📋  Plan:           Premium
 💰  Price:          BRL 59.90
 📅  Member Since:   July 2026
+📅  Next Billing:   September 11, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    9261
+💳  Pay Method:     CC
+
+📞  Phone:          (15) 99825-4153
+✅  Phone Verified: No
+
+👥  Profiles (1):  Lívia
+🆔  User GUID:      IFYSWGTFABHSPDOSKLI3YCFOFI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAauqGFx2vVgftwXe71h3CBMKPvfXOtCfck%2FTC0Gqr%2BnZl8Uf175GTh%2FEMm6ej%2BJA275W83vGv3FksHTVFf%2BztQt08Zvk0mleqOOgwXwF8xtN0UeTvZ%2BMcWihU256DsCaQfQNOcdPVeO%2FE5%2FwxwGkroRYH8L5SIhACbysRuO7A5u8I%2B9OZ1GLqOcLBBk8qDwdL9giMR4zLA4kJ3Tya89H9Dn1RoGcd8%2FKBVOs6knAvbpJ8YGnX2%2FiwoK%2FsleSpNsvbkeGGAYiDgoMvnXz1W63q27wr0bM
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAauqGFx2vVgftwXe71h3CBMKPvfXOtCfck%2FTC0Gqr%2BnZl8Uf175GTh%2FEMm6ej%2BJA275W83vGv3FksHTVFf%2BztQt08Zvk0mleqOOgwXwF8xtN0UeTvZ%2BMcWihU256DsCaQfQNOcdPVeO%2FE5%2FwxwGkroRYH8L5SIhACbysRuO7A5u8I%2B9OZ1GLqOcLBBk8qDwdL9giMR4zLA4kJ3Tya89H9Dn1RoGcd8%2FKBVOs6knAvbpJ8YGnX2%2FiwoK%2FsleSpNsvbkeGGAYiDgoMvnXz1W63q27wr0bM
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Lívia
+📧  Email:          Liviatakaw@gmail.com
+🌍  Country:        Brazil (BR)
+
+📋  Plan:           Premium
+💰  Price:          BRL 59.90
+📅  Member Since:   July 2026
 📅  Next Billing:   August 11, 2026
 🎁  Free Trial:     No
 
@@ -193,6 +231,9 @@ Netflix COOKIE :👇
 .netflix.com	TRUE	/	FALSE	1786547561	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1786547561	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1785603405	profilesNewSession	0
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
 
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal

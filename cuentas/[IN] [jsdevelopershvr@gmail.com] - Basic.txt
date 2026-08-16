@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLDAWWeRqfkdYMwqRS8yiLghyM6kkLRaiC19X0Cgyg9XnlIkxVX6%2FxBYF9%2Bjoz%2BsrmOT4CelVnfzOuuYUdeNQl6hpbE5XVLTWyuuuH6YGQqXvHidTNzhXXWJE2qLI8AapYPpd%2BMKh97sB0yPPfKqWY4OybtzVPviWc4KWsH7SsD3ytGXRNItSstf7%2Fg%2BHRll%2BtXBezrins9DDO%2BeNGq3sP0HoTVZo91mxNb2XhTiBCitfcF2gaVWCvKvf1EIHB%2FzOilQchsFxgGIg4KDN8KWsSQQrwE7h017Q%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLDAWWeRqfkdYMwqRS8yiLghyM6kkLRaiC19X0Cgyg9XnlIkxVX6%2FxBYF9%2Bjoz%2BsrmOT4CelVnfzOuuYUdeNQl6hpbE5XVLTWyuuuH6YGQqXvHidTNzhXXWJE2qLI8AapYPpd%2BMKh97sB0yPPfKqWY4OybtzVPviWc4KWsH7SsD3ytGXRNItSstf7%2Fg%2BHRll%2BtXBezrins9DDO%2BeNGq3sP0HoTVZo91mxNb2XhTiBCitfcF2gaVWCvKvf1EIHB%2FzOilQchsFxgGIg4KDN8KWsSQQrwE7h017Q%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Gagan
+📧  Email:          jsdevelopershvr@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Basic
+💰  Price:          N/A
+📅  Member Since:   May 2024
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     RELIANCE_JIO_PI_BILLED
+
+📞  Phone:          087921 25854
+✅  Phone Verified: No
+
+👥  Profiles (1):  jsdevelopershvr
+🆔  User GUID:      SKS36ZXO4ZGQVHK6OTYIUQSXKA
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLDAb9Yfo7%2F8fRjwYoexGfpavNUpDiNtMg4qd15mHvtpnCJbRv2wTXGGMZtnlod%2FFdCLVryfN7SEkCHL6orfaC1CXyaSRVJcMgcTikVyC%2F%2BAgEI46keec%2BStSVJpgTi0yDY3Td3g1E0QJMT%2BHbg9ju40rPn0%2BScIGTJW%2FCiPtycg0xsLNLbUVBu2X4OirRbHCMlWiVP7hZIBZNw%2FC7vj1AowYWboiAH%2F8qXfSuDfLynuQCNwTxDs7MnYUuDexA1f0IqypuglRgGIg4KDHa73m%2BHZHT9SrY5ZQ%3D%3D
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLDAb9Yfo7%2F8fRjwYoexGfpavNUpDiNtMg4qd15mHvtpnCJbRv2wTXGGMZtnlod%2FFdCLVryfN7SEkCHL6orfaC1CXyaSRVJcMgcTikVyC%2F%2BAgEI46keec%2BStSVJpgTi0yDY3Td3g1E0QJMT%2BHbg9ju40rPn0%2BScIGTJW%2FCiPtycg0xsLNLbUVBu2X4OirRbHCMlWiVP7hZIBZNw%2FC7vj1AowYWboiAH%2F8qXfSuDfLynuQCNwTxDs7MnYUuDexA1f0IqypuglRgGIg4KDHa73m%2BHZHT9SrY5ZQ%3D%3D
 📺  TV:             https://www.netflix.com/tv2
@@ -99,6 +137,9 @@
 .netflix.com	TRUE	/	FALSE	1766584743	flwssn	5d7038b2-ed49-478f-8d99-03705f556c59
 .netflix.com	TRUE	/	TRUE	1798109960	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABShesxd7ssaj0ziIJ8ioNmGaKTndqMtodM.%26dt%3D1766573958049
 .netflix.com	TRUE	/	TRUE	1798109960	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKHA4Cz5M2WRHzw_EfJAMS1xJmRgT4l1j0xRvQRIvWRgfLSD51askIHEu7iJyNJnfDuw0Clj3usCjhuEd6lmmkB3OlrXU5KEDWFR8bp4But1SLCF7i7DOe-hWlcO4fP6dpaDYuUcNmGOMLW0H0SLL0-XyUBjkAr2U0RkijFsaAkkNhCDwYteM8GL8kSSYn5iItFk88WYrEDkztEXQ-PUGciWu2B9n693O6j423GAYMVSXpgbqT15DQf6x7-mZjGVIMPHS91fgg99wqs41KCU0GrLGHyhjf0bSjr7C32V-BnJfEOTOhVDeoHYHR83viLIpk5mg611LHMswzZYDwNz6yrIPjHGOcs7upjtPAURdQpX-4ec8sryNORIXj8Eb3FlXR1jN7BxAAgOa20slSPj8kys4679U3XqildPXBjOxGCcI4amgTQxoVX5OvIz5iq9ciHCkZe9wFCO2oPCDW8ZN_-P8AcYg8nlSy2HObZIf6ienOaATFRemyPw8WHoxRyctNCBDkVRXeCkHMYBiIOCgzdwKesnL-FUp-IB5Y.%26pg%3DSKS36ZXO4ZGQVHK6OTYIUQSXKA%26ch%3DAQEAEAABABRup6Ra0yONDvoctpMUmL-BHyc8Tf1s2Ew.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

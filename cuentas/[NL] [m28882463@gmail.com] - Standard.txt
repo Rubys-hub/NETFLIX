@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCARuuMuafRDGDqdx3GkkGOudR75Ovx2Y76vFlseW%2BFDCopCFpoSWm8V9nZXrik3QpsZAgrNT2Vk%2BEvEiTOVsvi%2Bw7DvjeMDO4mu4Wz%2FkGha%2FcUQdR9CCe0VXTyonUQK7FMoS9e2k0Vpm1woM4A50r8pNkeFNQ38N5O5zuWjQa89I4GICpP7iEtdTqrJu3nYdJ5LqsS6hg6H6kP1r626m2MhRlVIV33y80%2BKyxChmc37o8VzDdddvPQl7703SarXZQ4BLgGAYiDgoM%2B8vnwb1RuNx6PkbW
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCARuuMuafRDGDqdx3GkkGOudR75Ovx2Y76vFlseW%2BFDCopCFpoSWm8V9nZXrik3QpsZAgrNT2Vk%2BEvEiTOVsvi%2Bw7DvjeMDO4mu4Wz%2FkGha%2FcUQdR9CCe0VXTyonUQK7FMoS9e2k0Vpm1woM4A50r8pNkeFNQ38N5O5zuWjQa89I4GICpP7iEtdTqrJu3nYdJ5LqsS6hg6H6kP1r626m2MhRlVIV33y80%2BKyxChmc37o8VzDdddvPQl7703SarXZQ4BLgGAYiDgoM%2B8vnwb1RuNx6PkbW
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Luigiii
+📧  Email:          m28882463@gmail.com
+🌍  Country:        Netherlands (NL)
+
+📋  Plan:           Standard
+💰  Price:          €15.99
+📅  Member Since:   July 2026
+📅  Next Billing:   27 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     ING
+🔢  Card Last 4:    \x2A\x2A8509
+💳  Pay Method:     EU_DIRECT_DEBIT
+
+📞  Phone:          06 59102776
+✅  Phone Verified: No
+
+👥  Profiles (1):  R6
+🆔  User GUID:      AVW4GGLLPJGX3OF52QD5S2VTUE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAS%2FFDqW6JMAAU6zrYw%2Flnn3ASMoVvzzNRe1xv3qxIXMTAIHEvQCIH31oN%2FyK7jiZC5XX9%2B9kkFedbOPj4tyqzGRqc2WghmTmSnolxzAk%2BDdmD2sw%2FThOMJekjJjvuZzSTeVeavgpvQ0xK%2FDtjINFP9sq2yupWoc%2FpXbUL4OI1aKCmWVQJ1rqemRnS7dXMWZ8NrTZ4gDndoLdL%2BYBjwoLsE2JoiHF7N9%2Bf0MXMOdY%2B%2FVOb4ekwrhKjdRxE6hR%2FMTV7aZqGAYiDgoMU%2B%2Fmdof6H2PASJDo
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAS%2FFDqW6JMAAU6zrYw%2Flnn3ASMoVvzzNRe1xv3qxIXMTAIHEvQCIH31oN%2FyK7jiZC5XX9%2B9kkFedbOPj4tyqzGRqc2WghmTmSnolxzAk%2BDdmD2sw%2FThOMJekjJjvuZzSTeVeavgpvQ0xK%2FDtjINFP9sq2yupWoc%2FpXbUL4OI1aKCmWVQJ1rqemRnS7dXMWZ8NrTZ4gDndoLdL%2BYBjwoLsE2JoiHF7N9%2Bf0MXMOdY%2B%2FVOb4ekwrhKjdRxE6hR%2FMTV7aZqGAYiDgoMU%2B%2Fmdof6H2PASJDo
 📺  TV:             https://www.netflix.com/tv2
@@ -103,6 +141,9 @@
 .netflix.com	TRUE	/	TRUE	1784853253	gsid	5d8194ed-bf37-44be-acb1-d8438bc6f964
 .netflix.com	TRUE	/	FALSE	1784853253	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1784853253	netflix-sans-normal-3-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

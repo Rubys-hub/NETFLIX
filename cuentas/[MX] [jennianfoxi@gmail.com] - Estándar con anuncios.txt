@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAaqXm704zpmd6ZEWFS5GTBW%2B6WLnA5HO8igV%2B6tsypt33Dg%2BiMwyT69m1rP4zRIStVmclaTmS3ylUJ6J7ND0VD88qYj8dnpXLpbV1BhGLP8UTtwlqL5EbC1yecFTBwRUeidmBUZdkOFTu3RdMjGiBiLjjbXw6oEBw%2BK0gMkmFPfJsxuQfPWBcHCjM8TXJZ3BhqyeuZY0nVr129ihO2eeOX9hcsrlDaJt0TQmn2M9cKLZSV4bpZfntg%2Be4fl4cCpS0XzWGAYiDgoMw4iCrUknVY2L0LPc
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAaqXm704zpmd6ZEWFS5GTBW%2B6WLnA5HO8igV%2B6tsypt33Dg%2BiMwyT69m1rP4zRIStVmclaTmS3ylUJ6J7ND0VD88qYj8dnpXLpbV1BhGLP8UTtwlqL5EbC1yecFTBwRUeidmBUZdkOFTu3RdMjGiBiLjjbXw6oEBw%2BK0gMkmFPfJsxuQfPWBcHCjM8TXJZ3BhqyeuZY0nVr129ihO2eeOX9hcsrlDaJt0TQmn2M9cKLZSV4bpZfntg%2Be4fl4cCpS0XzWGAYiDgoMw4iCrUknVY2L0LPc
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Cire
+📧  Email:          jennianfoxi@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          $139
+📅  Member Since:   diciembre de 2022
+📅  Next Billing:   18 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    9681
+💳  Pay Method:     CC
+
+📞  Phone:          81 2933 8296
+✅  Phone Verified: No
+
+👥  Profiles (1):  Jenny Q
+🆔  User GUID:      JVE3OJ323JCOPL2HHTXWJJPX2Q
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAQatRJ4KpjpWMFdw90ryICRc2Cm8gjGc41lvZPknrdq0O3%2Fr0UfSvJla1q82unt7VzWe2oYGJYen%2F45QHNH%2BwVc6NaScrIfwFZwPKJNZxQgaCGWbQqgeOL0sGyZjnaKyh633N%2F3z7n4d81h3TW0yWv%2BU9Vk78WmCTYr2r9jTzJCSOV1Kx%2B%2FuFIkciEBH9VDnf9Z%2Fcr0ZYTPWIagBobNp4j%2BaRp42Ifl3Hf47j0cajhV8CONsbdJ%2FAXVKUC7VEMZvjqhvGAYiDgoM7EfmvTRNQv561eJl
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAQatRJ4KpjpWMFdw90ryICRc2Cm8gjGc41lvZPknrdq0O3%2Fr0UfSvJla1q82unt7VzWe2oYGJYen%2F45QHNH%2BwVc6NaScrIfwFZwPKJNZxQgaCGWbQqgeOL0sGyZjnaKyh633N%2F3z7n4d81h3TW0yWv%2BU9Vk78WmCTYr2r9jTzJCSOV1Kx%2B%2FuFIkciEBH9VDnf9Z%2Fcr0ZYTPWIagBobNp4j%2BaRp42Ifl3Hf47j0cajhV8CONsbdJ%2FAXVKUC7VEMZvjqhvGAYiDgoM7EfmvTRNQv561eJl
 📺  TV:             https://www.netflix.com/tv2
@@ -98,6 +136,9 @@
 .netflix.com	TRUE	/	FALSE	1790889557	nfvdid	BQFmAAEBEN6XOFGKRjiEqqZwhilyYDJg_7gMhwWo5KO0xCgiEMjwyiFnGe98K3c1K6JxOGjQxON2MmQ0ZpBo6Pxz3t5no7JYK0QNYfkBQAU-EQcOz1kWG344DNC9qSH7mP9YWkBxl0hW4UXz8i2P_3rUzwTcbmd8
 .netflix.com	TRUE	/	TRUE	1787865596	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRuzjO5bYRVfSM05kZep8QUdkkSyROm1Q4.%26dt%3D1756329597274
 .netflix.com	TRUE	/	TRUE	1787865596	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKBAwPzRWexhbyLGbjE-36-A_mEVPw3iknW_vD_cxYy9lk_8qgE4ENO-RuXU7Tb7HFG4qRIvMABO1RfqUxiPaoCRRCQDL4pXvNvYrNnojXRR6Jsa9HAvYYFUv30iPJkp9Pein59BoaJGgkT8noIe7oupjAKSyA30V318-Lu3LsaWQAAM30vCuxwxlKeyN2AYUZsf6KMb17Rc7az_w7a6X6KBleoMhY0xNp98ugVwhT8daH73gB86HVOSc9Zyi61nOK5KZvgILcYxqEjRQcL-lLY7jnTJYFVWXBJRCNBtLF65lBcp33QhONnMVN1mVvl1wEFTvEJ8ndNPVYOMhH3eLHfqrr1-F3UZP1k0oNEnTiKzhvPEUt3KqCda28CQgFvUBK9eMsrDFcPzu2XJEbfyygHj6YZ59NS74nfhVBmaAXVZCxsPM-JFaTqb3roA9X8Xp6GnOqQdrj5F3y6dvapSD5fbN12Haqk3B6XPfpXRFxkHc0S-vxqZ2KYJipoH78S3sUkyUcYBiIOCgxkVjrR32ZUfZ0YWiM.%26pg%3DJVE3OJ323JCOPL2HHTXWJJPX2Q%26ch%3DAQEAEAABABSrfCv_hT_iaZTNi1JrwVWgu-IYAhrmuwo.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

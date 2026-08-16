@@ -7,6 +7,44 @@
 🌍  Country:        India (IN)
 
 📋  Plan:           Premium
+💰  Price:          649 INR
+📅  Member Since:   enero de 2026
+📅  Next Billing:   14 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    h\x2A\x2A\x2A\x40okaxis
+💳  Pay Method:     UPI
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  a
+🆔  User GUID:      ZSHB2OEVFRHBZBLH6BZNQW7BDU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCASEm0L3cpRuo9LoeZHazeiyMEa2veQSaRgpJMtEdKSs9%2B0g9Nm81XEZiEl7k055ZzrN06mUPbCte7B8onKaFCiq5k2RIzrq2AaGtRnPSwPxEJ3S%2F0ywuw3DN0RLlQJ8KZTNnZV9KiNqKn4RXnW0Mp6dMOw0yA8RVBvjwXUwtqAQNwKe%2BEmIw5aBEAFmGJz%2B9FDg5M4KA44sObdEipKNBeXkSucEamj5q4IUo3DQFrHao9Dpy2WiGyqD4DUj7sYtakAJKGAYiDgoMyrPVa63LBVeDePko
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCASEm0L3cpRuo9LoeZHazeiyMEa2veQSaRgpJMtEdKSs9%2B0g9Nm81XEZiEl7k055ZzrN06mUPbCte7B8onKaFCiq5k2RIzrq2AaGtRnPSwPxEJ3S%2F0ywuw3DN0RLlQJ8KZTNnZV9KiNqKn4RXnW0Mp6dMOw0yA8RVBvjwXUwtqAQNwKe%2BEmIw5aBEAFmGJz%2B9FDg5M4KA44sObdEipKNBeXkSucEamj5q4IUo3DQFrHao9Dpy2WiGyqD4DUj7sYtakAJKGAYiDgoMyrPVa63LBVeDePko
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           a
+📧  Email:          hornetboys7@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Premium
 💰  Price:          ₹649
 📅  Member Since:   January 2026
 📅  Next Billing:   8 September 2026
@@ -80,6 +118,9 @@
 .netflix.com	TRUE	/	TRUE	1815512337	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRwL29Hfc1woKCPaYa5MedD5iYnqxPz2HM.%26dt%3D1783976337119
 .netflix.com	TRUE	/	FALSE	1791752339	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1791752339	netflix-sans-normal-3-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

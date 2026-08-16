@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAdK95PSbDEULaDbXIo%2BBvABV3U0qCeh%2BwPXl4ZAnR2JqzjaUWuzO3QSfGJIIFR38qc%2BPtaPYPJnWJtIcfid7Kvecjh7uAdYYIteOcYL36pNMFd%2Bsvzlc7eIL5je9gHEQGlC8G6sHjR3k%2FSvd7IZQ5BCObWmDqrJqUS1nwgGm7Q2nmQp5tWKND%2F6%2Bfy13axWBL2M3wcI6W%2BNADNdur0Hc6HPXL4dWDgCrVirkwNzXWkknvGWviWHvKswizIrhzXk%2Bf1SdGAYiDgoMwAwJfB6p9EVXbzZV
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAdK95PSbDEULaDbXIo%2BBvABV3U0qCeh%2BwPXl4ZAnR2JqzjaUWuzO3QSfGJIIFR38qc%2BPtaPYPJnWJtIcfid7Kvecjh7uAdYYIteOcYL36pNMFd%2Bsvzlc7eIL5je9gHEQGlC8G6sHjR3k%2FSvd7IZQ5BCObWmDqrJqUS1nwgGm7Q2nmQp5tWKND%2F6%2Bfy13axWBL2M3wcI6W%2BNADNdur0Hc6HPXL4dWDgCrVirkwNzXWkknvGWviWHvKswizIrhzXk%2Bf1SdGAYiDgoMwAwJfB6p9EVXbzZV
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           711woncha
+📧  Email:          alexeiromero69@gmail.com
+🌍  Country:        Brazil (BR)
+
+📋  Plan:           Reklam içeren Standart plan
+💰  Price:          BRL 20,90
+📅  Member Since:   Kasım 2025
+📅  Next Billing:   11 Eylül 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  711woncha
+🆔  User GUID:      5HPDQFOLVBB2HHYC7B4ATYM6AU
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAUFxg2cLJFJW3UE6Mrq3d4qYg2sTvVXJOb8UaFYZDi0ThMp7M4I9hs2cLlt%2B53sWdAJTgYTY6LcTUfoa0gx7y%2FeFiMR%2BBHTkraOOzjrwUve8x5b%2BqApWtGP1QdX7W2Le15s5DbcB%2FOrMzGdMIq2XuqbZ%2FugcnSecHqxf%2F7kWNudClWuYZxo9KJo6BB4jbWnZOkNP57qLJeL11ujUnMAwRsqOoP2wr3bSrm0WwAJAJSEBpAEWmISbHlgTEKW7BqGHTDyTGAYiDgoMucClBaa2ma9dEexL
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAUFxg2cLJFJW3UE6Mrq3d4qYg2sTvVXJOb8UaFYZDi0ThMp7M4I9hs2cLlt%2B53sWdAJTgYTY6LcTUfoa0gx7y%2FeFiMR%2BBHTkraOOzjrwUve8x5b%2BqApWtGP1QdX7W2Le15s5DbcB%2FOrMzGdMIq2XuqbZ%2FugcnSecHqxf%2F7kWNudClWuYZxo9KJo6BB4jbWnZOkNP57qLJeL11ujUnMAwRsqOoP2wr3bSrm0WwAJAJSEBpAEWmISbHlgTEKW7BqGHTDyTGAYiDgoMucClBaa2ma9dEexL
 📺  TV:             https://www.netflix.com/tv2
@@ -103,6 +141,9 @@
 .netflix.com	TRUE	/	TRUE	1805127509	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSZdMsSiZQdH0YLBgdVZBkMstvlGU0VpnM.%26dt%3D1773591509555
 .netflix.com	TRUE	/	FALSE	1785591648	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1785591648	netflix-sans-normal-3-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

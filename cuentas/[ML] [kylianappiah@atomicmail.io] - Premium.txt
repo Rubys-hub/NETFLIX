@@ -9,6 +9,44 @@
 📋  Plan:           Premium
 💰  Price:          USD 9.99
 📅  Member Since:   January 2026
+📅  Next Billing:   September 11, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     MASTERCARD
+🔢  Card Last 4:    7594
+💳  Pay Method:     CC
+
+📞  Phone:          N/A
+✅  Phone Verified: No
+
+👥  Profiles (1):  Zesh
+🆔  User GUID:      6DJP3MLWVJC23BXB77PKPTMURE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCASYZQMHsFtuR8YMwpzakG5tqNXCF8M6wM2WR%2BtSwmHq9v9Kt3fjwrov9lPeZc%2BZJtZmzixhuCLkgHl%2FpwZ7h4dEjNAeFI4rU2m5g5xOGzB6wohRC5iCVL%2BHOGs5gvSR4o2%2BhN1iBVQS0hspUNszPHNltATjZ3925IuxL4CqovXHXeLEauUZmJWk%2F2SjcGTrEoSGPo7JWczz7OwHEH1mXZ76nrtoofoFf0wxvwdMdIrnbBsoCdDlYbEkySBjHg4VjPRRDGAYiDgoM%2FTT7V3XVpFyUaByj
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCASYZQMHsFtuR8YMwpzakG5tqNXCF8M6wM2WR%2BtSwmHq9v9Kt3fjwrov9lPeZc%2BZJtZmzixhuCLkgHl%2FpwZ7h4dEjNAeFI4rU2m5g5xOGzB6wohRC5iCVL%2BHOGs5gvSR4o2%2BhN1iBVQS0hspUNszPHNltATjZ3925IuxL4CqovXHXeLEauUZmJWk%2F2SjcGTrEoSGPo7JWczz7OwHEH1mXZ76nrtoofoFf0wxvwdMdIrnbBsoCdDlYbEkySBjHg4VjPRRDGAYiDgoM%2FTT7V3XVpFyUaByj
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Zesh
+📧  Email:          kylianappiah@atomicmail.io
+🌍  Country:        ML (ML)
+
+📋  Plan:           Premium
+💰  Price:          USD 9.99
+📅  Member Since:   January 2026
 📅  Next Billing:   August 11, 2026
 🎁  Free Trial:     No
 
@@ -102,6 +140,9 @@
 .netflix.com	TRUE	/	FALSE	1812663697	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Jun+10+2026+21%3A41%3A37+GMT%2B0000+(heure+moyenne+de+Greenwich)&version=202604.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=c173d2f2-563d-4301-9148-2fd098c8e214&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1768859011167&AwaitingReconsent=false&prevHadToken=0&isDntEnabled=0
 .netflix.com	TRUE	/	FALSE	1788903681	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1788903681	netflix-sans-normal-3-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

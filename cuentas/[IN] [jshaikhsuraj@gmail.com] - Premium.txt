@@ -2,6 +2,44 @@
               NETFLIX PREMIUM ACCOUNT
 ======================================================================
 
+👤  Name:           SUNNY
+📧  Email:          jshaikhsuraj@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Premium
+💰  Price:          ₹649
+📅  Member Since:   January 2026
+📅  Next Billing:   8 September 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    2170
+💳  Pay Method:     CC
+
+📞  Phone:          077385 68070
+✅  Phone Verified: No
+
+👥  Profiles (1):  SUNNY
+🆔  User GUID:      HPYL65NHEJAMBMGRG3TI54HQWM
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAciy21Jmey6EtCcdo90eHagJJbu97us8a4OtBIi0Mirq9gccPObGzn4jpbEZ%2F0chOK%2Bnwr3xS8TGz4ua5xewtE3%2BzaKmnGgzT5pZrEqpW7n%2FfZ1ZBsPrAYg%2BDwl7Hm2gHi4vWP0tEUKiSXGVvWbaAtXODM1lf%2BTwMPU3sxdi882DuMwMEZGt1okSqhvythbqtMhb3ktPfpyRJUtJne6RAFB0qGm8onTKabQOHxw7U%2Fv4jYpAmmkMxQhR1nddelvi9kVuGAYiDgoMU5dXwzBWCY1qFX8Y
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAciy21Jmey6EtCcdo90eHagJJbu97us8a4OtBIi0Mirq9gccPObGzn4jpbEZ%2F0chOK%2Bnwr3xS8TGz4ua5xewtE3%2BzaKmnGgzT5pZrEqpW7n%2FfZ1ZBsPrAYg%2BDwl7Hm2gHi4vWP0tEUKiSXGVvWbaAtXODM1lf%2BTwMPU3sxdi882DuMwMEZGt1okSqhvythbqtMhb3ktPfpyRJUtJne6RAFB0qGm8onTKabQOHxw7U%2Fv4jYpAmmkMxQhR1nddelvi9kVuGAYiDgoMU5dXwzBWCY1qFX8Y
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
 👤  Name:           mm
 📧  Email:          jshaikhsuraj@gmail.com
 🌍  Country:        India (IN)
@@ -102,6 +140,9 @@
 .netflix.com	TRUE	/	TRUE	1809937909	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSs16lvyEIeuAwpRQh8pBHPb2Ex0c3JPRI.%26dt%3D1778401909667
 .netflix.com	TRUE	/	FALSE	1786177908	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1786177908	netflix-sans-normal-3-loaded	true
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

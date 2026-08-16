@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxK6AR3zCXv%2B2xdDPbhKlP8idWM4drzhP4EmZOvsAxJZqQBVIQi27jrYBuAPP553saMBJfvOhYvEUm771XfFX8wREtinl5YEPpkTgrJE5%2Fk8Ur76VtqMqrSslcBDnpFa%2B%2Bziqe2U6RoJl3nZKHgS9H2qpAqnoMVZoVRPRUTAg8M3eJRo%2Fx83kCDaIRlhmilUaeEgH5WZAFkYFPZj6cDKETq3XO2zfXgPtCnsnAx1YmkoCltLtk1lzSpT37ByShgGIg4KDLCjdzmuNGv1PnznqA%3D%3D
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxK6AR3zCXv%2B2xdDPbhKlP8idWM4drzhP4EmZOvsAxJZqQBVIQi27jrYBuAPP553saMBJfvOhYvEUm771XfFX8wREtinl5YEPpkTgrJE5%2Fk8Ur76VtqMqrSslcBDnpFa%2B%2Bziqe2U6RoJl3nZKHgS9H2qpAqnoMVZoVRPRUTAg8M3eJRo%2Fx83kCDaIRlhmilUaeEgH5WZAFkYFPZj6cDKETq3XO2zfXgPtCnsnAx1YmkoCltLtk1lzSpT37ByShgGIg4KDLCjdzmuNGv1PnznqA%3D%3D
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Juan Manuel
+📧  Email:          jmsisttorres@gmail.com
+🌍  Country:        Mexico (MX)
+
+📋  Plan:           Estándar con anuncios
+💰  Price:          N/A
+📅  Member Since:   octubre de 2025
+📅  Next Billing:   N/A
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     TELMEX_BILLED
+
+📞  Phone:          351 108 3402
+✅  Phone Verified: No
+
+👥  Profiles (1):  Juan Manuel
+🆔  User GUID:      KYVH7V5J2FBFBKFCRNUJJALDQE
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxK6AViqgQENOphQkaTCEZhDnkHHfhITbe6BHNcq091QsA8KhWY4UX1Jv1w%2F5b7c8fp12oiq9YURxSidaQlB%2B9XDUwGn5AYAm69Y8zDno9GOvgHLsorPQYViVCrHj3zDUr3Qw9G%2FWI7o5CQoPa510cHqsc8Z6TMnHhR%2Fs6V07tG%2FBO3uJ5fWbCPg3MKQCodY%2BwJkx5Z9xit2op%2FGB8QvuvU5T3opBBQJKerKHZdMGHBW%2FrlfrvzwgqVZPUn77hgGIg4KDDBYXhf4P2YLX%2FHgUw%3D%3D
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxK6AViqgQENOphQkaTCEZhDnkHHfhITbe6BHNcq091QsA8KhWY4UX1Jv1w%2F5b7c8fp12oiq9YURxSidaQlB%2B9XDUwGn5AYAm69Y8zDno9GOvgHLsorPQYViVCrHj3zDUr3Qw9G%2FWI7o5CQoPa510cHqsc8Z6TMnHhR%2Fs6V07tG%2FBO3uJ5fWbCPg3MKQCodY%2BwJkx5Z9xit2op%2FGB8QvuvU5T3opBBQJKerKHZdMGHBW%2FrlfrvzwgqVZPUn77hgGIg4KDDBYXhf4P2YLX%2FHgUw%3D%3D
 📺  TV:             https://www.netflix.com/tv2
@@ -99,6 +137,9 @@
 .netflix.com	TRUE	/	TRUE	1793651557	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSt4H8MIMfv8xugB3cKVHLdLIe4bVHI0G4.%26dt%3D1762115557671
 .netflix.com	TRUE	/	TRUE	1793651557	NetflixId	v%3D3%26ct%3DBgjHlOvcAxL_Ag1_03onmEsZHvToXNTehGJZcGU21emNmQgsuGa7QGdOpNhtEHBR6yJ5vDRdNxWBYhTtA7vqdRhkW5fLI4vyFpYY7wCohZ30UpYEDmsfA8z2k_GAvZdTHVRYnv9B9adfDjzyMclZdhZcuvaWR80HPhZtDcmW3hBqzLps7-ZZeYe-ek1ZIMw8QwkGfUfJwE5eZpSrlomzk0cb4DgOhG1SBXfcy_WqoMctVwXQRlS_SSR9IC2Q9nnscjkVlaCXyeNBQiaqqjPZZfYD99uBWbGrzXrKWJz6Jhr525SWw0SRFVt6i95R8pVNLTYtzUIaHSF50JQmD-7k5jz2Q8ReUUQpCDuTWAYf3uos3YJf-aLnQ7RGkY1KbaDnv-qwOLVTlkzWi-ZfgYJCQ746RpnOVsfY74lHX7oyDtYJ29-aHMw1Ve0rOkIf_DR9FhLyKOMm-Cr2wSWF6nmbYTtzSghkyRLCWS0rxinfv9si8A_LTyfKBU5eeG4yM-vpVDqGl_QXSuFTGAYiDgoMkjZP73u7LJFiDujq%26pg%3DKYVH7V5J2FBFBKFCRNUJJALDQE%26ch%3DAQEAEAABABRBODP49ROOqKoD0ul0wI1klCOKTW3CjYw.
 .netflix.com	TRUE	/	FALSE	1762126359	flwssn	35676bb3-5004-4032-b0e9-433ff17c452e
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

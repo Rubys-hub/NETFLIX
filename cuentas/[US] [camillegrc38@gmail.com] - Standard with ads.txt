@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAemTc1f%2F4%2FMP9gJWsfSNOJdy0wBl3w%2Fy%2BilDwyLa45OdDHojaZZjwE2GzfXHjWWlktxZga85iJ82NZiDedsVaR2ZJxOKu9Ma9tMSa8ve9HgMW3SLpGez5%2BwbFYUR2279Sb6I4VMz3Nn%2Fq%2FfE0a7OtCiS0AWywEBepUNfsjUinar68hDqHbSVjf1Rywo5PDz%2BNR13thNVROvT0P4L0EIRf33a1mSDOaBJNhMqJZ0ZBRKbgp2nUbLM9NB9JNd0T8P6asM%2FGAYiDgoMNMb1XCddEEAsZM%2Fo
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAemTc1f%2F4%2FMP9gJWsfSNOJdy0wBl3w%2Fy%2BilDwyLa45OdDHojaZZjwE2GzfXHjWWlktxZga85iJ82NZiDedsVaR2ZJxOKu9Ma9tMSa8ve9HgMW3SLpGez5%2BwbFYUR2279Sb6I4VMz3Nn%2Fq%2FfE0a7OtCiS0AWywEBepUNfsjUinar68hDqHbSVjf1Rywo5PDz%2BNR13thNVROvT0P4L0EIRf33a1mSDOaBJNhMqJZ0ZBRKbgp2nUbLM9NB9JNd0T8P6asM%2FGAYiDgoMNMb1XCddEEAsZM%2Fo
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Bros
+📧  Email:          camillegrc38@gmail.com
+🌍  Country:        United States (US)
+
+📋  Plan:           Standard with ads
+💰  Price:          $8.99
+📅  Member Since:   September 2024
+📅  Next Billing:   September 3, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD 720p
+📺  Max Streams:    2
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    6214
+💳  Pay Method:     CC
+
+📞  Phone:          (787) 645-9814
+✅  Phone Verified: No
+
+👥  Profiles (1):  Bros
+🆔  User GUID:      AAT3VDYTEFFD7GX62CHZAJJAFQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAer4LxCl%2Bzre5JXg39AGSqnnUTElKUnTlWE7OdCEg4DqylcHvmG%2B7Axp606%2FbyLwm9WJ7snPzvDQRIm96ccj62e3axWeoNaV4AZLeBR7Erv%2BwB9GNl7RMoWG3wPRaCrMdPSORatuPWcnGUhWJv7dMdQw5y1LX9gTcVTVIlNpi9D8uPZvCcVCHBj4DrE6SwaPXzOThpfeXAcTU6RxeBiCMul%2BYJVbzt2ZH6S1n6MSi3WzL8doHRIzB3jNMNdHziGXy7FsGAYiDgoMW%2FNylS5uVyHGm%2B17
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAer4LxCl%2Bzre5JXg39AGSqnnUTElKUnTlWE7OdCEg4DqylcHvmG%2B7Axp606%2FbyLwm9WJ7snPzvDQRIm96ccj62e3axWeoNaV4AZLeBR7Erv%2BwB9GNl7RMoWG3wPRaCrMdPSORatuPWcnGUhWJv7dMdQw5y1LX9gTcVTVIlNpi9D8uPZvCcVCHBj4DrE6SwaPXzOThpfeXAcTU6RxeBiCMul%2BYJVbzt2ZH6S1n6MSi3WzL8doHRIzB3jNMNdHziGXy7FsGAYiDgoMW%2FNylS5uVyHGm%2B17
 📺  TV:             https://www.netflix.com/tv2
@@ -98,6 +136,9 @@
 .netflix.com	TRUE	/	FALSE	1759155532	nfvdid	BQFmAAEBENzKhvKuzur_QefNY9zcNXlghRWHCjfAl_7684uMrqIzIb82gxxugYv_bFOvcQ8pLP0Dm4OyV8C4yKDNhaICeQ770oNx1usUPOflHY_rtqoW03qQMiHUngvY9qL4AnaIux-21BIKRBW6rfRua1SyxGRK
 .netflix.com	TRUE	/	TRUE	1788944592	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSb-_BTCpXAXl3bVNuLfYB8F8PXrnpID7M.%26dt%3D1757408591077
 .netflix.com	TRUE	/	TRUE	1788944592	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKDA4MyHi6iijyYkix-2D2GPIrUR-CZp1PcGedACp6LlS_OjTX7xSl_Lkiub2p0g4JFkdpNXKy8tnmKdqumr44AGL2_iL2vgMr1Q6TXwPJqDbcWLW6YfIMtE1ynVoDJklX51YzBFxL5kNyXgAsSpxzqqZClBRsqYWHAn6NlbE9qU1G0VR7HLwmIe_dU7L21xrfiAiII8ytospkFyJ5GZKNV-06BzBse_wIl4XuCy_REwvtFo_Pqe1t6_DZnayKhr-LYD7qyzERBma6LS4KS-0qETKCotKOY3XbVow7wbDMasNf7FlbghVJ8joYNWBOXQwsAHvB1pex4zMTl5uBgX2WreNsYkumy_M0IPjAFc2t8qUB8ntei5HQ6Ip43QXAqORFlRzRhBLqw3-CyKWOGMGaB9BtY5izB6K9I3QKqmNjE4hxWVNJn7u64VEGJI3w2IYC4zJ8UHVljmqNJhwguRSjhZweg5h7e8c5hkpEcaFP1xeCtmmiFizOYYchfxSKJ1saAvb--ZhgGIg4KDDZjhBl6mZHasTvXHg..%26pg%3DAAT3VDYTEFFD7GX62CHZAJJAFQ%26ch%3DAQEAEAABABTTq5wVob2h2V_ZGhJpuLlG2HFE45tbW38.
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

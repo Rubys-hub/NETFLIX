@@ -2,6 +2,44 @@
               NETFLIX PREMIUM ACCOUNT
 ======================================================================
 
+👤  Name:           Lau1
+📧  Email:          isishelena049@gmail.com
+🌍  Country:        Brazil (BR)
+
+📋  Plan:           Premium
+💰  Price:          R$59.90
+📅  Member Since:   agosto de 2023
+📅  Next Billing:   15 de septiembre de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    3252
+💳  Pay Method:     CC
+
+📞  Phone:          (37) 99865-5396
+✅  Phone Verified: No
+
+👥  Profiles (1):  Lau1
+🆔  User GUID:      GOLI3RHXLREKDJZO3435T57Q5M
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAXzy05uQOS%2BpXnYoH39fP9WZGGyM9crBeyPG7dcmYVzFCopEwpj6XdtmGi%2FrEiUM2jDZOpKXy3tfJ6msV3%2BrqkY%2BKc6Hgz%2BDPPPv0dPMddDmJjKL3DWrtUUYUHqkCOurC5kEGOiw74pC8c%2Fx%2BwQ1qPOxVEuEaQBGc84209cGPLt0fsiNmihaMHIeNmEhxPkZCYivPVRFr3DdGWnmHwPlCfKpDFLyDM2oLgFlsB53EiIUIXe7YFQrKtErivQVpR7yoBHJGAYiDgoMvuCGKmwP3DhLwR6o
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAXzy05uQOS%2BpXnYoH39fP9WZGGyM9crBeyPG7dcmYVzFCopEwpj6XdtmGi%2FrEiUM2jDZOpKXy3tfJ6msV3%2BrqkY%2BKc6Hgz%2BDPPPv0dPMddDmJjKL3DWrtUUYUHqkCOurC5kEGOiw74pC8c%2Fx%2BwQ1qPOxVEuEaQBGc84209cGPLt0fsiNmihaMHIeNmEhxPkZCYivPVRFr3DdGWnmHwPlCfKpDFLyDM2oLgFlsB53EiIUIXe7YFQrKtErivQVpR7yoBHJGAYiDgoMvuCGKmwP3DhLwR6o
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
 👤  Name:           Ísis
 📧  Email:          isishelena049@gmail.com
 🌍  Country:        Brazil (BR)
@@ -80,6 +118,9 @@
 .netflix.com	TRUE	/	FALSE	1815501417	OptanonConsent	isGpcEnabled=0&datestamp=Mon+Jul+13+2026+14%3A56%3A57+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202604.2.0&isIABGlobal=false&hosts=&consentId=ab86ea5a-0430-4d9f-8a98-677c4aaa7a52&interactionCount=4&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&browserGpcFlag=0&geolocation=BR%3BMG&isAnonUser=1&intType=3&isDntEnabled=0&prevHadToken=0&fclco=&crTime=1779993363975
 .netflix.com	TRUE	/	TRUE	1815501414	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABR-2eiAy-5Ra5RcJ0EOUQ-pNy67HDonu5I.%26dt%3D1783965414033
 .netflix.com	TRUE	/	FALSE	1791741415	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

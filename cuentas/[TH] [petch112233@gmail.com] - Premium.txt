@@ -29,6 +29,44 @@
 ----------------------------------------------------------------------
 🔗  LOGIN LINKS
 ----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAZP9t1PGdepumOud9SsPew%2FLrsFD7q9BTSuKycOfz2ysk3nWizs7le78q%2Fh6j3fFN78X9T1MWTn%2FyCIHVqV8biAj31FIwKfFxM1atf4GIc9xBIfc0svE9D467cfTBiYOUkc6teo3ZI5nfHxYagCxEcTFeORvYKvvMuCz2IVRPjBfqiXv8JgKNGikWdelNpDzjccEof0lkTpaOpIuhQ%2Bzmk1zB975E74SMgPYm%2FmjAJHJXfunR7yP0xf77qzF94l5asLaGAYiDgoM4O2YAh3sdyXFLpZW
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAZP9t1PGdepumOud9SsPew%2FLrsFD7q9BTSuKycOfz2ysk3nWizs7le78q%2Fh6j3fFN78X9T1MWTn%2FyCIHVqV8biAj31FIwKfFxM1atf4GIc9xBIfc0svE9D467cfTBiYOUkc6teo3ZI5nfHxYagCxEcTFeORvYKvvMuCz2IVRPjBfqiXv8JgKNGikWdelNpDzjccEof0lkTpaOpIuhQ%2Bzmk1zB975E74SMgPYm%2FmjAJHJXfunR7yP0xf77qzF94l5asLaGAYiDgoM4O2YAh3sdyXFLpZW
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           petch
+📧  Email:          petch112233@gmail.com
+🌍  Country:        Thailand (TH)
+
+📋  Plan:           Premium
+💰  Price:          THB 419
+📅  Member Since:   July 2026
+📅  Next Billing:   September 5, 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     TRUE_MONEY
+🔢  Card Last 4:    \x2B66\x2A\x2A\x2A\x2A\x2A7128
+💳  Pay Method:     MOBILE_WALLET
+
+📞  Phone:          081 352 7128
+✅  Phone Verified: No
+
+👥  Profiles (1):  petch
+🆔  User GUID:      GWLL5QYBTZHYTFSOMGMRNBKHUQ
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
 💻  PC:             https://netflix.com/?nftoken=Bgj8vOvcAxLCAa%2B1QPPithCZuiFESGrCZEoygJ5PUmbKPERXAith5EPLRbyymE%2FZjTmwOM3EaGuu%2B%2Btp83ddkLU%2B6nDFO4lgFCDS7ofZ4CG1143%2FHZz8PK7yE71NLDY2zQWbKwVUsrqGXGCMPsj%2FeOYrQCtLmp%2FoG3CwW%2BM4BWRu%2B9zGD6OiLPZYOZNyPbET5cXVclN4tTAzxOqdF4j3Gx%2BVmjyPijuPZ0xNDMjdTe52M25iJVgzjT8stSz8Bgd158hM%2F96%2FvlZuDBL9GAYiDgoMJBN5uG3R7i759DGa
 📱  Phone:          https://netflix.com/unsupported?nftoken=Bgj8vOvcAxLCAa%2B1QPPithCZuiFESGrCZEoygJ5PUmbKPERXAith5EPLRbyymE%2FZjTmwOM3EaGuu%2B%2Btp83ddkLU%2B6nDFO4lgFCDS7ofZ4CG1143%2FHZz8PK7yE71NLDY2zQWbKwVUsrqGXGCMPsj%2FeOYrQCtLmp%2FoG3CwW%2BM4BWRu%2B9zGD6OiLPZYOZNyPbET5cXVclN4tTAzxOqdF4j3Gx%2BVmjyPijuPZ0xNDMjdTe52M25iJVgzjT8stSz8Bgd158hM%2F96%2FvlZuDBL9GAYiDgoMJBN5uG3R7i759DGa
 📺  TV:             https://www.netflix.com/tv2
@@ -103,6 +141,9 @@
 .netflix.com	TRUE	/	FALSE	1785591450	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1809351449	nfvdid	BQFmAAEBEA1H9lgRpAEdGWCLhQhriI1g7w33kpmaZmqpr8y5cV4Hu1kUo0xwOjOg4CxvWA0chdBtPXbwNYhVn1TiYj2nE33hzasS0Z24YWIS3vfInpVegYlDdetkrghVtFMmm-wENKvkNnrpyWT7pzgI52I-VEIu
 .netflix.com	TRUE	/	FALSE	1809351482	OptanonConsent	isGpcEnabled=0&datestamp=Sun+May+03+2026+20%3A38%3A02+GMT%2B0700+(%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%82%E0%B8%94%E0%B8%88%E0%B8%B5%E0%B8%99)&version=202604.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=ccce37b3-ea57-41c2-ae14-e3540cce50f5&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&crTime=1777815482987
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 

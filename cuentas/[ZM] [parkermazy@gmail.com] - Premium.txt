@@ -7,6 +7,44 @@
 🌍  Country:        ZM (ZM)
 
 📋  Plan:           Premium
+💰  Price:          9,99 USD
+📅  Member Since:   febrero de 2026
+📅  Next Billing:   27 de agosto de 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        UHD 4K
+📺  Max Streams:    4
+➕  Extra Slots:    0
+
+💳  Card Brand:     VISA
+🔢  Card Last 4:    3868
+💳  Pay Method:     CC
+
+📞  Phone:          096 3881419
+✅  Phone Verified: No
+
+👥  Profiles (1):  Ghshhnb
+🆔  User GUID:      2QFURYGAJFFZ3EGGBJBDJKJTNI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCAZvfetz78ib4ugSnFoggAb7BDhKglbDedvbtZ55SseQoO1MGbYQ9dSqofgoSF%2Bn%2FAAzlAQkmjcQIJ22TqozVjAgPYf%2Fik1ABvkfUZrXT2Rlva5%2Fd4RXiRh8OuGxPKxAdUD7GarFl9nVT9LidljG%2Fdm%2BKSD8gQyvj%2F%2BVD2SWo0MC%2FXq9b50UDdMPDnWq73Skh5VdJqHBvQGU0oR4cpLY6qHolypTw8A2b2QwfkQy7omYL%2BZHc7hkMIKeSzSGSCd94zerYGAYiDgoMaIeDAiCrVqagK5WN
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCAZvfetz78ib4ugSnFoggAb7BDhKglbDedvbtZ55SseQoO1MGbYQ9dSqofgoSF%2Bn%2FAAzlAQkmjcQIJ22TqozVjAgPYf%2Fik1ABvkfUZrXT2Rlva5%2Fd4RXiRh8OuGxPKxAdUD7GarFl9nVT9LidljG%2Fdm%2BKSD8gQyvj%2F%2BVD2SWo0MC%2FXq9b50UDdMPDnWq73Skh5VdJqHBvQGU0oR4cpLY6qHolypTw8A2b2QwfkQy7omYL%2BZHc7hkMIKeSzSGSCd94zerYGAYiDgoMaIeDAiCrVqagK5WN
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           Ghshhnb
+📧  Email:          parkermazy@gmail.com
+🌍  Country:        ZM (ZM)
+
+📋  Plan:           Premium
 💰  Price:          US$9.99
 📅  Member Since:   February 2026
 📅  Next Billing:   27 August 2026
@@ -189,6 +227,9 @@ Netflix COOKIE :👇
 .netflix.com	TRUE	/	FALSE	1785675867	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1785675867	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	TRUE	1809435865	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSbqckmZjgUiJLFtiKlAp03oV3mCjKDyIY.%26dt%3D1777899867655
+
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
 
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal

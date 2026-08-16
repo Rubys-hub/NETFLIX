@@ -17,6 +17,44 @@
 ➕  Extra Slots:    0
 
 💳  Card Brand:     N/A
+🔢  Card Last 4:    N/A
+💳  Pay Method:     N/A
+
+📞  Phone:          095090 03493
+✅  Phone Verified: No
+
+👥  Profiles (1):  manjukanwarrathore442
+🆔  User GUID:      WEN5XWHWAFAKNPPDQ6Q4KZ2EUI
+
+----------------------------------------------------------------------
+🔗  LOGIN LINKS
+----------------------------------------------------------------------
+💻  PC:             https://netflix.com/?nftoken=BgiQvuvcAxLCATwSc28JOFyyni0PeBE%2BZSW3jjXCLUhaeTnSH9EMt0VV%2FhQ15NiAnGHl3fbvJ66nm3DnaB%2BWIOoUw0fJtW5A1Tj9xzHXpQTBzWLm%2Fp%2BmTmQTNsRj3X7lvGa8nikdBw%2FIuH3aymPRgq8Jar9IBvAr%2BMF9wRR5P0ehI%2BKbSYiidYIf5LiuW2xSfytbTHheW%2FHzuoN0vPCV9hFlSYhGRkoo8%2FTMxGL3HBFVOCKRgGpiiF1sB77LvpDqZ8JNMxMxqW%2BjTsARGAYiDgoM9X06TOCW4lEkE3sD
+📱  Phone:          https://netflix.com/unsupported?nftoken=BgiQvuvcAxLCATwSc28JOFyyni0PeBE%2BZSW3jjXCLUhaeTnSH9EMt0VV%2FhQ15NiAnGHl3fbvJ66nm3DnaB%2BWIOoUw0fJtW5A1Tj9xzHXpQTBzWLm%2Fp%2BmTmQTNsRj3X7lvGa8nikdBw%2FIuH3aymPRgq8Jar9IBvAr%2BMF9wRR5P0ehI%2BKbSYiidYIf5LiuW2xSfytbTHheW%2FHzuoN0vPCV9hFlSYhGRkoo8%2FTMxGL3HBFVOCKRgGpiiF1sB77LvpDqZ8JNMxMxqW%2BjTsARGAYiDgoM9X06TOCW4lEkE3sD
+📺  TV:             https://www.netflix.com/tv2
+
+----------------------------------------------------------------------
+🍪  RAW COOKIE
+----------------------------------------------------------------------
+======================================================================
+              NETFLIX PREMIUM ACCOUNT
+======================================================================
+
+👤  Name:           manjukanwarrathore442
+📧  Email:          manjukanwarrathore442@gmail.com
+🌍  Country:        India (IN)
+
+📋  Plan:           Basic
+💰  Price:          ₹199
+📅  Member Since:   April 2026
+📅  Next Billing:   18 August 2026
+🎁  Free Trial:     No
+
+🎥  Quality:        HD720P
+📺  Max Streams:    1
+➕  Extra Slots:    0
+
+💳  Card Brand:     N/A
 🔢  Card Last 4:    9\x2A\x2A\x2A\x40ybl
 💳  Pay Method:     UPI
 
@@ -81,6 +119,9 @@
 .netflix.com	TRUE	/	FALSE	1789982985	netflix-sans-bold-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1789982985	netflix-sans-normal-3-loaded	true
 .netflix.com	TRUE	/	FALSE	1789982985	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+======================================================================
+by @Mr_Hammad00 // https://t.me/accountvaultportal
+
 ======================================================================
 by @Mr_Hammad00 // https://t.me/accountvaultportal
 
